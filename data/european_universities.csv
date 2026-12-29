@@ -1,0 +1,380 @@
+rank,university,country,erc_grants,StG,CoG,AdG,SyG,grants_2016_2026
+1,University of Oxford,UK,357,124,85,132,16,188
+2,University of Cambridge,UK,333,123,71,120,19,151
+3,Weizmann Institute of Science,IL,259,98,74,76,11,154
+4,ETH Zurich,CH,242,91,40,96,15,138
+5,University College London (UCL),UK,229,108,46,69,6,106
+6,Hebrew University of Jerusalem,IL,214,110,43,58,3,119
+7,University of Copenhagen,DK,206,92,55,43,16,148
+8,EPFL,CH,200,81,31,73,15,96
+8,LMU Munich,DE,200,89,41,61,9,144
+10,Tel Aviv University,IL,199,109,49,35,6,144
+11,University of Amsterdam (UvA),NL,175,84,44,41,6,117
+12,KU Leuven,BE,174,73,38,60,3,114
+13,Utrecht University,NL,165,78,51,31,5,122
+14,Technical University of Munich (TUM),DE,159,78,41,35,5,119
+15,Ghent University,BE,153,87,43,22,1,116
+16,Delft University of Technology (TU Delft),NL,150,74,38,33,5,95
+17,University of Edinburgh,UK,147,64,32,48,3,73
+18,Imperial College London,UK,144,74,29,34,7,64
+19,University of Helsinki,FI,140,60,39,38,3,98
+19,University of Vienna,AT,140,58,39,35,8,103
+21,Leiden University,NL,138,70,31,29,8,91
+22,"Radboud University, Nijmegen",NL,128,57,30,30,11,77
+23,University of Oslo,NO,124,52,36,29,7,93
+24,Lund University,SE,122,55,32,30,5,84
+24,Technion – Israel Institute of Technology,IL,122,72,25,23,2,77
+26,University of Zurich,CH,119,48,34,34,3,70
+27,Karolinska Institutet,SE,115,51,24,34,6,75
+28,University of Bristol,UK,108,43,15,45,5,58
+29,Aarhus University,DK,105,47,23,25,10,72
+30,Uppsala University,SE,100,42,25,28,5,64
+30,Vrije Universiteit Amsterdam (VU),NL,100,49,23,24,4,61
+32,Institute of Science and Technology Austria (ISTA),AT,96,49,22,23,2,72
+33,University of Groningen,NL,94,55,17,17,5,62
+34,King’s College London,UK,93,40,22,23,8,52
+35,Heidelberg University,DE,87,38,17,24,8,61
+36,Eindhoven University of Technology (TU/e),NL,85,37,17,28,3,59
+37,University of Manchester,UK,84,31,19,29,5,43
+38,University of Tübingen,DE,83,44,21,11,7,62
+39,Stockholm University,SE,79,34,20,21,4,62
+39,Trinity College Dublin,IE,79,36,24,16,3,52
+39,University College Dublin,IE,79,32,23,19,5,62
+42,University of Geneva,CH,78,26,14,32,6,42
+43,Bocconi University,IT,77,42,11,24,0,50
+44,Pompeu Fabra University (UPF),ES,76,22,24,26,4,52
+45,Technical University of Denmark (DTU),DK,73,27,22,17,7,60
+45,University of Padua,IT,73,38,20,13,2,52
+47,London School of Economics and Political Science (LSE),UK,69,31,16,20,2,38
+47,University of Exeter,UK,69,30,16,20,3,34
+47,University of Warwick,UK,69,31,12,24,2,31
+50,Aalto University,FI,68,29,14,23,2,46
+50,UCLouvain,BE,68,37,13,13,5,49
+52,University of Basel,CH,66,32,14,16,4,38
+52,University of Bonn,DE,66,34,15,11,6,47
+54,University of Bologna,IT,65,28,20,10,7,56
+55,Sapienza University of Rome,IT,64,32,8,20,4,44
+56,KTH Royal Institute of Technology,SE,63,25,17,18,3,36
+57,TU Wien,AT,61,26,18,13,4,45
+58,Autonomous University of Barcelona (UAB),ES,60,18,20,15,7,47
+59,University of Gothenburg,SE,59,25,12,17,5,44
+60,Freie Universität Berlin,DE,57,18,18,18,3,41
+60,University of Bergen,NO,57,17,20,15,5,44
+60,University of Milan,IT,57,20,14,18,5,41
+60,University of Twente,NL,57,27,14,14,2,39
+64,Sorbonne University,FR,56,21,18,14,3,33
+64,University of Glasgow,UK,56,25,14,17,0,29
+66,Goethe University Frankfurt,DE,55,27,9,18,1,35
+67,Ruhr University Bochum,DE,54,22,17,13,2,44
+67,Université libre de Bruxelles (ULB),BE,54,32,11,9,2,35
+69,Chalmers University of Technology,SE,52,24,13,14,1,31
+69,University of Freiburg,DE,52,21,16,9,6,30
+69,University of Lausanne,CH,52,26,11,14,1,31
+72,TU Dresden,DE,51,22,15,10,4,29
+72,University of Barcelona,ES,51,23,14,11,3,32
+72,University of Hamburg,DE,51,17,12,14,8,35
+75,Humboldt-Universität zu Berlin,DE,50,16,12,16,6,36
+75,University of Antwerp,BE,50,28,9,10,3,36
+75,University of Bern,CH,50,22,15,9,4,32
+78,Maastricht University,NL,49,25,12,9,3,35
+78,Politecnico di Milano,IT,49,19,13,13,4,32
+78,University of Birmingham,UK,49,28,13,8,0,30
+81,University of Cologne,DE,46,20,11,12,3,33
+81,University of Erlangen-Nuremberg (FAU),DE,46,14,11,17,4,33
+83,Charité – Universitätsmedizin Berlin,DE,45,25,7,10,3,36
+83,Technical University of Darmstadt,DE,45,21,13,9,2,37
+85,Bar-Ilan University,IL,44,28,8,5,3,26
+86,Karlsruhe Institute of Technology (KIT),DE,43,16,11,11,5,34
+86,University of Würzburg,DE,43,14,11,14,4,29
+86,Vrije Universiteit Brussel (VUB),BE,43,30,9,4,0,31
+86,Wageningen University,NL,43,19,10,14,0,28
+90,RWTH Aachen University,DE,42,17,11,9,5,27
+90,University of Leeds,UK,42,15,9,18,0,18
+90,University of Southampton,UK,42,20,8,13,1,20
+90,University of St Andrews,UK,42,18,9,13,2,21
+94,Johannes Gutenberg University Mainz,DE,41,10,16,10,5,31
+94,Norwegian University of Science and Technology (NTNU),NO,41,14,10,11,6,32
+94,University of Münster,DE,41,14,14,12,1,27
+97,Ben-Gurion University of the Negev,IL,40,30,5,1,4,27
+97,University of Trento,IT,40,17,8,14,1,25
+99,Technische Universität Berlin,DE,39,15,10,12,2,26
+99,University of Sheffield,UK,39,14,4,19,2,11
+101,University of Sussex,UK,38,21,8,8,1,13
+101,University of Warsaw,PL,38,19,12,6,1,28
+103,Durham University,UK,37,17,10,10,0,21
+103,Leibniz University Hannover,DE,37,22,10,3,2,30
+105,University of Innsbruck,AT,36,20,3,9,4,26
+105,University of York,UK,36,10,8,12,6,24
+107,European University Institute (EUI),IT,35,10,3,21,1,18
+108,Queen Mary University of London,UK,34,17,8,7,2,21
+108,University of Santiago de Compostela,ES,34,16,11,3,4,26
+110,Sciences Po,FR,33,18,7,8,0,20
+110,University of Turin,IT,33,14,12,4,3,29
+112,Linköping University,SE,32,16,10,6,0,20
+113,University of Jyväskylä,FI,31,11,16,3,1,21
+114,International School for Advanced Studies (SISSA),IT,30,13,7,9,1,13
+114,Saarland University,DE,30,14,6,8,2,23
+114,University of Konstanz,DE,30,10,9,9,2,16
+114,University of Liège,BE,30,16,10,3,1,19
+118,Charles University,CZ,29,15,9,2,3,27
+118,University of Valencia,ES,29,12,8,6,3,23
+120,Ca’ Foscari University of Venice,IT,28,16,8,4,0,24
+120,Medical University of Vienna,AT,28,11,7,7,3,22
+120,Politecnico di Torino,IT,28,18,7,3,0,21
+120,University of Göttingen,DE,28,11,11,6,0,17
+120,University of Stuttgart,DE,28,10,5,12,1,20
+125,University of Naples Federico II,IT,27,13,8,4,2,20
+125,École Polytechnique,FR,27,14,7,3,3,23
+127,Newcastle University,UK,26,11,5,9,1,9
+127,University of Florence,IT,26,10,6,9,1,20
+127,University of Liverpool,UK,26,6,10,9,1,15
+127,University of Pisa,IT,26,7,5,11,3,20
+127,University of Regensburg,DE,26,10,6,5,5,18
+127,University of Southern Denmark,DK,26,11,5,7,3,18
+127,Université Paris Cité,FR,26,9,9,6,2,16
+127,"École normale supérieure, Paris (ENS-PSL)",FR,26,9,5,10,2,12
+135,Cardiff University,UK,25,11,8,6,0,10
+135,University of Nottingham,UK,25,13,5,5,2,10
+135,University of Pavia,IT,25,11,8,5,1,17
+138,Autonomous University of Madrid (UAM),ES,24,16,4,3,1,16
+138,Erasmus University Rotterdam,NL,24,14,6,3,1,16
+138,University of Bremen,DE,24,8,9,4,3,14
+138,Université Grenoble Alpes,FR,24,5,8,9,2,13
+142,Kiel University,DE,23,9,10,3,1,17
+142,NOVA University Lisbon,PT,23,10,7,4,2,18
+142,TU Dortmund University,DE,23,11,8,3,1,20
+142,Tilburg University,NL,23,13,7,2,1,21
+142,University of Galway,IE,23,15,8,0,0,15
+147,Claude Bernard University Lyon 1,FR,22,12,4,6,0,12
+147,Leipzig University,DE,22,12,6,4,0,16
+147,University of Bayreuth,DE,22,9,5,6,2,15
+147,University of Milano-Bicocca,IT,22,9,9,2,2,15
+147,University of Rome Tor Vergata,IT,22,8,6,8,0,10
+147,University of Turku,FI,22,7,7,6,2,17
+147,University of Zaragoza,ES,22,9,5,6,2,15
+154,Aix-Marseille University,FR,21,4,5,10,2,14
+154,Central European University (CEU),AT,21,7,5,6,3,11
+154,Paris-Saclay University,FR,21,10,3,7,1,13
+154,Tampere University,FI,21,10,8,3,0,15
+158,Heinrich Heine University Düsseldorf,DE,20,4,9,6,1,17
+158,Koç University,TR,20,13,4,3,0,14
+158,University College Cork,IE,20,10,8,2,0,16
+158,University of Graz,AT,20,8,3,6,3,15
+158,University of Marburg,DE,20,10,2,6,2,13
+158,University of Tartu,EE,20,7,8,3,2,17
+164,Universitat Politècnica de Catalunya (UPC),ES,19,9,7,3,0,14
+164,University of Cyprus,CY,19,8,6,4,1,13
+164,University of Haifa,IL,19,7,6,3,3,15
+164,University of Luxembourg,LU,19,5,7,6,1,15
+168,"Goldsmiths, University of London",UK,18,11,4,3,0,4
+168,Graz University of Technology (TU Graz),AT,18,12,4,1,1,14
+168,Umeå University,SE,18,12,3,2,1,13
+171,Complutense University of Madrid,ES,17,7,2,5,3,12
+171,Friedrich Schiller University Jena,DE,17,5,7,4,1,13
+171,Jagiellonian University,PL,17,10,3,4,0,17
+171,"Scuola Normale Superiore, Pisa",IT,17,4,3,10,0,9
+171,Swedish University of Agricultural Sciences (SLU),SE,17,9,5,1,2,16
+171,University Carlos III of Madrid,ES,17,8,9,0,0,15
+171,University of Fribourg,CH,17,9,3,4,1,12
+171,University of the Basque Country (UPV/EHU),ES,17,11,2,3,1,10
+179,London Business School,UK,16,9,5,2,0,5
+179,Masaryk University,CZ,16,7,7,1,1,12
+179,UiT The Arctic University of Norway,NO,16,8,2,3,3,13
+179,Ulm University,DE,16,8,3,3,2,9
+179,University of East Anglia,UK,16,7,3,5,1,7
+179,University of Eastern Finland,FI,16,9,3,4,0,10
+179,University of Lisbon,PT,16,5,5,5,1,8
+179,University of Reading,UK,16,4,1,7,4,9
+187,Lancaster University,UK,15,7,1,5,2,9
+187,University of Dundee,UK,15,6,2,7,0,6
+187,University of Ljubljana,SI,15,6,1,7,1,13
+187,University of Parma,IT,15,8,2,4,1,9
+187,University of Potsdam,DE,15,7,4,3,1,10
+192,"BOKU University, Vienna",AT,14,6,3,2,3,10
+192,Bielefeld University,DE,14,5,6,2,1,12
+192,Heriot-Watt University,UK,14,10,3,1,0,8
+192,RPTU University Kaiserslautern-Landau,DE,14,6,3,5,0,10
+192,University of Genoa,IT,14,8,4,2,0,13
+197,Aalborg University,DK,13,3,5,4,1,10
+197,Eötvös Loránd University (ELTE),HU,13,6,4,2,1,8
+197,Maynooth University,IE,13,4,6,3,0,9
+197,SOAS University of London,UK,13,3,5,4,1,7
+197,University of Bath,UK,13,5,5,2,1,6
+197,University of Duisburg-Essen,DE,13,3,5,3,2,11
+197,University of Seville,ES,13,5,3,5,0,8
+204,Justus Liebig University Giessen,DE,12,5,3,3,1,10
+204,London School of Hygiene & Tropical Medicine (LSHTM),UK,12,7,2,3,0,7
+204,Sant’Anna School of Advanced Studies,IT,12,7,4,0,1,11
+204,Vita-Salute San Raffaele University,IT,12,5,4,2,1,10
+208,Hannover Medical School (MHH),DE,11,2,7,2,0,8
+208,Institut de physique du globe de Paris (IPGP),FR,11,3,3,5,0,3
+208,Medical University of Innsbruck,AT,11,4,0,7,0,10
+208,Queen’s University Belfast,UK,11,5,2,3,1,6
+208,School for Advanced Studies in the Social Sciences (EHESS),FR,11,2,1,8,0,4
+208,University of Mannheim,DE,11,6,5,0,0,7
+208,University of Oulu,FI,11,5,3,2,1,9
+215,Collège de France,FR,10,3,1,5,1,5
+215,Copenhagen Business School,DK,10,7,1,2,0,6
+215,Universidad Politécnica de Madrid (UPM),ES,10,2,4,3,1,6
+215,University of Aberdeen,UK,10,6,1,3,0,3
+215,University of Bordeaux,FR,10,4,3,2,1,6
+215,University of Coimbra,PT,10,9,1,0,0,10
+215,University of Granada,ES,10,6,3,0,1,8
+215,University of Kent,UK,10,4,2,2,2,6
+215,University of Perugia,IT,10,4,3,3,0,5
+215,University of Strasbourg,FR,10,2,3,4,1,7
+215,University of Strathclyde,UK,10,7,1,1,1,2
+215,University of Verona,IT,10,4,2,4,0,6
+215,École Pratique des Hautes Études (EPHE-PSL),FR,10,3,1,4,2,9
+228,Bilkent University,TR,9,4,3,2,0,6
+228,Johannes Kepler University Linz,AT,9,5,1,3,0,6
+228,"Royal Holloway, University of London",UK,9,4,3,2,0,4
+228,Universitat Politècnica de València (UPV),ES,9,1,2,5,1,9
+228,University of Limerick,IE,9,6,1,2,0,9
+228,University of Navarra,ES,9,3,2,4,0,4
+228,University of Oldenburg,DE,9,7,1,0,1,6
+228,University of Salzburg,AT,9,6,1,1,1,7
+228,Università della Svizzera italiana (USI),CH,9,3,2,4,0,5
+228,École normale supérieure de Lyon,FR,9,3,4,2,0,6
+238,"Birkbeck, University of London",UK,8,4,0,2,2,3
+238,Geneva Graduate Institute,CH,8,5,1,2,0,6
+238,Luiss Guido Carli University,IT,8,3,2,3,0,6
+238,Nantes University,FR,8,2,1,4,1,4
+238,National Technical University of Athens (NTUA),GR,8,3,1,4,0,3
+238,Paris School of Economics,FR,8,1,2,4,1,3
+238,Reichman University,IL,8,5,1,1,1,4
+238,Royal College of Surgeons in Ireland (RCSI),IE,8,4,3,1,0,7
+238,Technische Universität Braunschweig,DE,8,4,4,0,0,4
+238,University of Aveiro,PT,8,3,2,2,1,6
+238,University of Iceland,IS,8,3,4,1,0,7
+238,University of Toulouse,FR,8,2,0,3,3,6
+250,Aristotle University of Thessaloniki (AUTH),GR,7,3,2,1,1,5
+250,CY Cergy Paris University,FR,7,5,0,2,0,5
+250,Institut Mines-Télécom,FR,7,2,1,4,0,6
+250,Montanuniversität Leoben,AT,7,4,3,0,0,7
+250,Paderborn University,DE,7,3,2,1,1,7
+250,Roma Tre University,IT,7,3,2,2,0,3
+250,University of A Coruña,ES,7,5,2,0,0,6
+250,University of Girona,ES,7,3,2,1,1,4
+250,University of Leicester,UK,7,1,4,2,0,4
+250,University of Lille,FR,7,0,0,6,1,4
+250,University of Neuchâtel,CH,7,3,2,1,1,5
+250,University of Rennes,FR,7,2,3,2,0,4
+250,University of Trieste,IT,7,5,1,1,0,5
+250,University of Wuppertal,DE,7,5,1,1,0,6
+250,Vilnius University,LT,7,4,2,1,0,7
+250,École nationale des ponts et chaussées (ENPC),FR,7,2,2,1,2,6
+266,Budapest University of Technology and Economics (BME),HU,6,4,1,1,0,2
+266,EURECOM,FR,6,1,3,2,0,5
+266,Hasselt University,BE,6,2,3,1,0,4
+266,Leuphana University Lüneburg,DE,6,3,2,1,0,4
+266,Middle East Technical University (METU),TR,6,2,3,1,0,5
+266,University of Algarve,PT,6,3,2,1,0,6
+266,University of Lorraine,FR,6,4,0,2,0,5
+266,University of Minho,PT,6,1,3,2,0,4
+266,University of Murcia,ES,6,3,1,1,1,5
+266,University of Namur,BE,6,3,1,2,0,4
+266,University of Oviedo,ES,6,4,1,1,0,4
+266,University of Porto,PT,6,2,3,1,0,4
+266,University of Portsmouth,UK,6,4,2,0,0,2
+266,University of Szeged,HU,6,3,1,2,0,2
+266,University of Vigo,ES,6,4,1,0,1,3
+266,Université Côte d’Azur,FR,6,0,0,5,1,4
+282,"Adam Mickiewicz University, Poznań (AMU)",PL,5,4,1,0,0,4
+282,Babeș-Bolyai University,RO,5,3,1,1,0,4
+282,"Catholic University of the Sacred Heart, Milan",IT,5,2,1,0,2,5
+282,ESPCI Paris,FR,5,1,2,0,2,4
+282,Gran Sasso Science Institute,IT,5,4,1,0,0,5
+282,HEC Paris,FR,5,0,2,3,0,4
+282,IMT School for Advanced Studies Lucca,IT,5,2,0,3,0,3
+282,IT University of Copenhagen,DK,5,1,3,1,0,3
+282,Martin Luther University Halle-Wittenberg,DE,5,3,0,1,1,4
+282,NHH Norwegian School of Economics,NO,5,3,0,2,0,5
+282,National and Kapodistrian University of Athens (NKUA),GR,5,4,0,1,0,2
+282,Norwegian University of Life Sciences (NMBU),NO,5,1,2,1,1,4
+282,Otto von Guericke University Magdeburg,DE,5,2,1,1,1,4
+282,Paris Dauphine University (PSL),FR,5,2,1,1,1,4
+282,University of Augsburg,DE,5,2,3,0,0,4
+282,University of Bamberg,DE,5,4,1,0,0,4
+282,University of Essex,UK,5,4,0,1,0,3
+282,University of Kassel,DE,5,4,1,0,0,3
+282,University of Mons,BE,5,3,2,0,0,3
+282,University of Montpellier,FR,5,2,1,1,1,4
+282,University of Naples L’Orientale,IT,5,2,1,0,2,5
+282,University of Rostock,DE,5,2,1,1,1,4
+282,University of Salamanca,ES,5,4,0,1,0,4
+282,University of Technology Nuremberg (UTN),DE,5,5,0,0,0,5
+282,University of Versailles Saint-Quentin (UVSQ),FR,5,1,0,2,2,3
+307,Brno University of Technology,CZ,4,3,0,0,1,4
+307,Chemnitz University of Technology,DE,4,1,2,1,0,4
+307,Czech Technical University in Prague,CZ,4,1,1,2,0,2
+307,Dublin City University,IE,4,2,1,0,1,3
+307,"GENES (ENSAE Paris, ENSAI)",FR,4,2,1,1,0,4
+307,Gustave Eiffel University,FR,4,2,1,1,0,2
+307,Humanitas University,IT,4,3,1,0,0,3
+307,Loughborough University,UK,4,2,1,1,0,3
+307,Osnabrück University,DE,4,1,3,0,0,3
+307,Pablo de Olavide University,ES,4,3,1,0,0,0
+307,Paris 1 Panthéon-Sorbonne University,FR,4,0,0,4,0,1
+307,Public University of Navarre,ES,4,4,0,0,0,4
+307,Royal Veterinary College,UK,4,1,0,3,0,1
+307,Sabancı University,TR,4,3,1,0,0,4
+307,Swansea University,UK,4,2,1,1,0,2
+307,Technical University of Crete,GR,4,0,2,2,0,3
+307,Trier University,DE,4,0,3,1,0,3
+307,University of Alcalá,ES,4,4,0,0,0,2
+307,University of Alicante,ES,4,1,2,1,0,2
+307,University of Cantabria,ES,4,2,2,0,0,3
+307,University of London (central institutes),UK,4,1,2,1,0,2
+307,University of Modena and Reggio Emilia,IT,4,1,2,1,0,4
+307,University of Málaga,ES,4,3,0,1,0,2
+307,University of Orléans,FR,4,1,0,3,0,3
+307,University of Palermo,IT,4,3,0,1,0,2
+307,University of Passau,DE,4,1,2,1,0,2
+307,University of Patras,GR,4,4,0,0,0,2
+307,University of Plymouth,UK,4,0,1,1,2,3
+307,University of Siegen,DE,4,3,1,0,0,0
+307,University of Surrey,UK,4,0,1,2,1,1
+307,University of Veterinary Medicine Vienna,AT,4,2,0,2,0,0
+307,École normale supérieure Paris-Saclay,FR,4,0,1,3,0,3
+339,Aberystwyth University,UK,3,1,0,2,0,0
+339,Bangor University,UK,3,3,0,0,0,2
+339,Grenoble INP,FR,3,1,1,1,0,1
+339,Hertie School,DE,3,3,0,0,0,2
+339,"Institute of Cancer Research, London",UK,3,1,0,2,0,1
+339,Liverpool John Moores University,UK,3,0,3,0,0,2
+339,Lucian Blaga University of Sibiu,RO,3,1,1,1,0,3
+339,Medical University of Graz,AT,3,1,1,1,0,3
+339,Miguel Hernández University of Elche,ES,3,2,1,0,0,2
+339,"National Museum of Natural History, Paris (MNHN)",FR,3,1,1,1,0,1
+339,"Nicolaus Copernicus University, Toruń",PL,3,2,0,0,1,3
+339,Palacký University Olomouc,CZ,3,0,2,1,0,2
+339,Paris 8 University,FR,3,0,0,3,0,3
+339,Paris Observatory,FR,3,0,0,1,2,1
+339,Paris-Est Créteil University,FR,3,2,1,0,0,3
+339,Rey Juan Carlos University,ES,3,2,1,0,0,1
+339,Tallinn University,EE,3,3,0,0,0,3
+339,The Open University,UK,3,0,0,3,0,1
+339,University for Continuing Education Krems,AT,3,2,1,0,0,3
+339,University of Bari,IT,3,1,0,1,1,3
+339,University of Brescia,IT,3,1,1,1,0,3
+339,University of Caen Normandy,FR,3,1,1,1,0,2
+339,University of Castilla-La Mancha,ES,3,1,1,0,1,2
+339,University of Crete,GR,3,2,1,0,0,1
+339,University of Erfurt,DE,3,1,0,2,0,1
+339,University of Gdańsk,PL,3,2,0,1,0,2
+339,University of Greifswald,DE,3,3,0,0,0,1
+339,University of Huddersfield,UK,3,0,1,2,0,2
+339,University of Klagenfurt,AT,3,1,2,0,0,2
+339,University of La Laguna,ES,3,1,2,0,0,1
+339,University of Latvia,LV,3,0,1,1,1,2
+339,University of Lübeck,DE,3,0,2,0,1,1
+339,University of Siena,IT,3,0,0,1,2,2
+339,University of Udine,IT,3,1,0,2,0,1
+339,Vienna University of Economics and Business (WU),AT,3,1,2,0,0,3
+339,Warsaw University of Technology,PL,3,2,0,1,0,3
+339,Wrocław University of Science and Technology,PL,3,2,1,0,0,3
+339,École Centrale de Nantes,FR,3,1,0,1,1,2
+377,Athens University of Economics and Business (AUEB),GR,2,1,0,0,1,1
+377,University of Ioannina,GR,2,1,0,0,1,1
+430,Democritus University of Thrace,GR,1,0,1,0,0,1

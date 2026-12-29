@@ -1,0 +1,24 @@
+name: Send a correction
+description: Correct a grant, a name or a merged institution
+labels: [correction]
+body:
+  - type: input
+    id: university
+    attributes: {label: University}
+    validations: {required: true}
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options: [Missing grant, Grant at the wrong host, Awardee name, Name or merger of the institution, Something else]
+    validations: {required: true}
+  - type: textarea
+    id: fix
+    attributes:
+      label: Correct information
+      description: For a grant, give its CORDIS project number.
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: Link to a public official source}
+    validations: {required: true}
