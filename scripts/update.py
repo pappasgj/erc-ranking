@@ -15,6 +15,7 @@ SETS = ("fp7", "h2020", "HORIZON")
 URL = "https://cordis.europa.eu/data/cordis-%sprojects-csv.zip"
 TYPES = ("StG", "CoG", "AdG", "SyG")
 TOP = 300
+TOP_CENTERS = 100
 POOL = 3        # a university needs this many grants since 2007 to be listed; every Greek one is kept for the national ranking
 DECADE = 10     # "past ten years" = the latest call year and the ten before it
 OUTSIDE = {"US", "AU", "CA", "NZ", "ZA"}   # not ranked
@@ -140,7 +141,7 @@ def main():
             print("downloading", s)
             urllib.request.urlretrieve(URL % s, os.path.join(folder, "cordis-%sprojects-csv.zip" % s))
     merged = cfg("merged_records.json")
-    unis, centers, skip = cfg("universities.json"), cfg("greek_centers.json"), cfg("not_universities.json")
+    unis, centers, skip = cfg("universities.json"), cfg("centers.json"), cfg("not_universities.json")
     grants, hosts = load(folder)
     field_names = fields(folder, grants)
 
@@ -156,13 +157,11 @@ def main():
         held[p].add(pid)
         if org == p or p not in name:
             name[p] = nm
-        if at == "HES":
+        if at == "HES" or p not in act:
             act[p] = at
         if c:
             land[p] = {"EL": "GR"}.get(c, c)
-    host_name = {**centers, **{k: v["name"] for k, v in unis.items()}}
-    review = ["New Greek host, add it to config/universities.json or config/greek_centers.json: %s (CORDIS %s), %d grant(s)." % (name[p], p, len(held[p]))
-              for p in held if land.get(p) == "GR" and p not in host_name]
+    review = []
 
     people = defaultdict(list)
     with open(os.path.join(ROOT, "config", "awardees.csv"), encoding="utf-8") as f:
@@ -182,32 +181,44 @@ def main():
         """Every grant of a host, newest first: [CORDIS id, acronym, type, call year, fields, awardee]."""
         return sorted(([i, grants[i]["acronym"], TYPES.index(grants[i]["type"]), grants[i]["year"], sorted(grants[i].get("fields", ())), awardee(i, p)] for i in held[p]), key=lambda x: (-x[3], x[1]))
 
-    rows = []
-    for p in held:
-        u = unis.get(p, {})
-        if p in skip or (act.get(p) != "HES" or land.get(p) in OUTSIDE or p in centers) and p not in unis:
-            continue
-        rows.append(dict(name=u.get("name", name[p].title()), country=u.get("country", land.get(p, "")), greek=bool(u.get("greek")), known=bool(u),
-                         total=len(held[p]), recent=sum(grants[i]["year"] >= first_recent for i in held[p]), list=listing(p),
-                         types={t: sum(grants[i]["type"] == t for i in held[p]) for t in TYPES}))
-    rows.sort(key=lambda r: (-r["total"], r["name"]))
-    rank(rows, "total")
-    rank(rows, "recent")
-    pool = [r for r in rows if r["total"] >= POOL or r["greek"]]
+    def ranking(members, names, floor):
+        """Ranked rows of one list, the ones shown, and the years and fields of the rest (they only affect ranks)."""
+        rows = []
+        for p in members:
+            u = names.get(p, {})
+            c = u.get("country", land.get(p, ""))
+            rows.append(dict(name=u.get("name", name[p].title()), country=c, kind=u.get("kind", ""), known=bool(u), id=p,
+                             total=len(held[p]), recent=sum(grants[i]["year"] >= first_recent for i in held[p]), list=listing(p),
+                             types={t: sum(grants[i]["type"] == t for i in held[p]) for t in TYPES}))
+        rows.sort(key=lambda r: (-r["total"], r["name"]))
+        rank(rows, "total")
+        rank(rows, "recent")
+        pool = [r for r in rows if r["total"] >= floor or r["country"] == "GR"]
+        return pool, [[[x[3], x[4]] for x in r["list"]] for r in rows if r not in pool]
+
+    open_hosts = [p for p in held if p not in skip and land.get(p) not in OUTSIDE]
+    pool, small = ranking([p for p in open_hosts if p in unis or act.get(p) == "HES" and p not in centers], unis, POOL)
+    cpool, csmall = ranking([p for p in open_hosts if p in centers or act.get(p) not in ("HES", "PRC") and p not in unis], centers, POOL)
     top = [r for r in pool if r["total_rank"] <= TOP]
-    review += ["New university, give it a name in config/universities.json: %s (%s), %d grants." % (r["name"], r["country"], r["total"])
+    review += ["New university, give it a name in config/universities.json: %s (%s), CORDIS %s, %d grants." % (r["name"], r["country"], r["id"], r["total"])
                for r in pool if not r["known"]]
+    review += ["New research center, give it a name in config/centers.json, or list it in config/not_universities.json if it is a hospital: %s (%s), CORDIS %s, %d grants." % (r["name"], r["country"], r["id"], r["total"])
+               for r in cpool if not r["known"]]
+    review += ["Recorded as a company. If it is a research institute, add it to config/centers.json; if not, to config/not_universities.json: %s (%s), CORDIS %s, %d grants." % (name[p], land.get(p), p, len(held[p]))
+               for p in open_hosts if act.get(p) == "PRC" and len(held[p]) >= POOL and p not in centers and p not in unis]
     today = datetime.date.today()
     through = a.data_through or today.strftime("%B %Y")
-    out = dict(updated=today.isoformat(), through=through, grants=len(grants), first=min(g["year"] for g in grants.values()), last=last, top_n=TOP,
-               pool=pool, field_names=field_names, tagged=sum("fields" in g for g in grants.values()), small=[[[x[3], x[4]] for x in r["list"]] for r in rows if r not in pool])
+    out = dict(updated=today.isoformat(), through=through, grants=len(grants), first=min(g["year"] for g in grants.values()), last=last, top_n=TOP, top_centers=TOP_CENTERS,
+               pool=pool, centers=cpool, small_centers=csmall, field_names=field_names, tagged=sum("fields" in g for g in grants.values()), small=small)
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     json.dump(out, open(old_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     write_csv("european_universities.csv", ["rank", "university", "country", "erc_grants", *TYPES, "grants_%d_%d" % (first_recent, last)],
               [[r["total_rank"], r["name"], r["country"], r["total"], *[r["types"][t] for t in TYPES], r["recent"]] for r in pool])
+    write_csv("european_research_centers.csv", ["rank", "research_center", "country", "kind", "erc_grants", *TYPES, "grants_%d_%d" % (first_recent, last)],
+              [[r["total_rank"], r["name"], r["country"], r["kind"], r["total"], *[r["types"][t] for t in TYPES], r["recent"]] for r in cpool])
     with open(os.path.join(ROOT, "data", "review.md"), "w", encoding="utf-8") as f:
         f.write("# To check by hand (%s)\n\n" % today.isoformat() + ("".join("- %s\n" % x for x in review) or "Nothing new.\n"))
-    print("%d grants, %d universities listed, %d items to review" % (len(grants), len(top), len(review)))
+    print("%d grants, %d universities and %d research centers listed, %d items to review" % (len(grants), len(top), sum(r["total_rank"] <= TOP_CENTERS for r in cpool), len(review)))
     import build
     build.main()
 

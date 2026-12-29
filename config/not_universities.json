@@ -1,6 +1,4 @@
 {
- "986324422": "Czech Academy of Sciences institute",
- "999873867": "Czech Academy of Sciences institute",
  "999889969": "Central Institute of Mental Health, Mannheim",
  "999845349": "University hospital shared by Kiel and Lübeck",
  "892057785": "University hospital, a separate host",
@@ -26,7 +24,10 @@
  "999915189": "University hospital, a separate host",
  "999988424": "University hospital, a separate host",
  "999990849": "University hospital, a separate host",
- "999487807": "Institute of Mathematics PAS",
- "999907138": "Empa",
- "994591926": "EFEO"
+ "999909854": "Company",
+ "953176030": "Hospital",
+ "999785015": "Hospital",
+ "999654744": "Regional authority running hospitals",
+ "998129904": "Hospital",
+ "919322739": "University hospital, a separate host"
 }

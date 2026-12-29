@@ -1,0 +1,196 @@
+rank,research_center,country,kind,erc_grants,StG,CoG,AdG,SyG,grants_2016_2026
+1,National Centre for Scientific Research (CNRS),FR,national,921,413,226,222,60,613
+2,Max Planck Society,DE,national,445,187,64,150,44,290
+3,National Institute of Health and Medical Research (Inserm),FR,national,189,78,55,39,17,110
+4,Spanish National Research Council (CSIC),ES,national,182,70,56,42,14,128
+5,French Alternative Energies and Atomic Energy Commission (CEA),FR,national,110,56,18,25,11,50
+6,National Institute for Research in Digital Science and Technology (Inria),FR,national,79,45,9,21,4,37
+7,VIB (Flanders Institute for Biotechnology),BE,,75,28,21,25,1,47
+8,European Molecular Biology Laboratory (EMBL),DE,international,59,23,12,19,5,37
+8,Institut Pasteur,FR,,59,27,13,14,5,24
+8,NWO Institutes (NWO-I),NL,national,59,28,12,18,1,39
+11,Royal Netherlands Academy of Arts and Sciences (KNAW),NL,national,52,18,13,19,2,34
+12,Helmholtz Munich,DE,,50,27,14,8,1,34
+13,German Cancer Research Center (DKFZ),DE,,47,18,13,13,3,35
+14,Italian Institute of Technology (IIT),IT,,45,20,17,6,2,33
+15,National Research Council of Italy (CNR),IT,national,42,24,9,7,2,23
+16,Francis Crick Institute,UK,,40,6,7,24,3,23
+17,Austrian Academy of Sciences (ÖAW),AT,national,35,16,9,8,2,24
+18,Centre for Genomic Regulation (CRG),ES,,33,16,3,9,5,20
+18,Foundation for Research and Technology – Hellas (FORTH),GR,,33,14,9,8,2,22
+18,Institute of Photonic Sciences (ICFO),ES,,33,12,6,14,1,19
+21,Institut Curie,FR,,32,16,4,10,2,9
+22,Forschungszentrum Jülich,DE,,31,16,5,5,5,23
+22,"National Research Institute for Agriculture, Food and Environment (INRAE)",FR,national,31,17,6,8,0,21
+24,Netherlands Cancer Institute (NKI),NL,,30,7,5,15,3,16
+25,Gulbenkian Institute for Molecular Medicine (GIMM),PT,,29,13,11,4,1,13
+25,Max Delbrück Center for Molecular Medicine (MDC),DE,,29,12,4,13,0,17
+27,Friedrich Miescher Institute for Biomedical Research (FMI),CH,,27,11,2,11,3,13
+28,Research Institute of Molecular Pathology (IMP),AT,,26,13,4,9,0,13
+29,Toulouse School of Economics (Jean-Jacques Laffont Foundation),FR,,25,9,3,12,1,13
+29,UK Research and Innovation (including the Medical Research Council),UK,national,25,12,5,7,1,5
+31,DESY,DE,,24,11,8,1,4,16
+32,Champalimaud Foundation,PT,,22,9,10,3,0,13
+33,Institute of Molecular Biotechnology (IMBA),AT,,21,9,4,7,1,9
+34,GFZ Helmholtz Centre for Geosciences,DE,,20,5,8,0,7,17
+34,Institute for Bioengineering of Catalonia (IBEC),ES,,20,9,8,3,0,14
+36,CERN,CH,international,19,8,4,6,1,7
+36,Forschungsverbund Berlin,DE,,19,8,2,9,0,12
+36,Institute for Research in Biomedicine (IRB Barcelona),ES,,19,7,4,8,0,9
+39,National Institute for Nuclear Physics (INFN),IT,national,18,10,2,4,2,10
+40,Alfred Wegener Institute (AWI),DE,,17,10,3,2,2,14
+40,Institute of Chemical Research of Catalonia (ICIQ),ES,,17,8,3,5,1,8
+40,"International Center for Frontier Research in Chemistry (icFRC), Strasbourg",FR,,17,7,1,8,1,10
+43,Centre de Recerca en Economia Internacional (CREI),ES,,16,6,3,7,0,9
+43,German Center for Neurodegenerative Diseases (DZNE),DE,,16,7,6,3,0,11
+43,Spanish National Cancer Research Centre (CNIO),ES,,16,3,4,8,1,5
+46,Spanish National Centre for Cardiovascular Research (CNIC),ES,,15,5,5,5,0,9
+47,CISPA Helmholtz Center for Information Security,DE,,14,5,5,3,1,11
+47,John Innes Centre,UK,,14,5,3,4,2,8
+49,CeMM Research Center for Molecular Medicine,AT,,13,7,2,3,1,8
+49,HUN-REN Alfréd Rényi Institute of Mathematics,HU,,13,1,3,8,1,7
+49,Helmholtz Centre for Infection Research (HZI),DE,,13,10,2,0,1,9
+49,Telethon Foundation,IT,,13,6,0,7,0,6
+53,"European Centre for Research in Biology and Medicine (CERBM), Strasbourg",FR,,12,7,1,4,0,0
+53,National Institute for Astrophysics (INAF),IT,national,12,5,2,2,3,7
+55,Barcelona Supercomputing Center (BSC),ES,,11,2,6,2,1,8
+55,Donostia International Physics Center (DIPC),ES,,11,5,2,2,2,10
+55,HUN-REN Institute of Experimental Medicine,HU,,11,2,4,4,1,7
+55,Research Institute for Development (IRD),FR,national,11,6,2,1,2,10
+55,imec,BE,,11,4,4,3,0,9
+60,ARMINES,FR,,10,7,2,1,0,5
+60,Catalan Institute of Nanoscience and Nanotechnology (ICN2),ES,,10,4,3,2,1,6
+60,GEOMAR Helmholtz Centre for Ocean Research Kiel,DE,,10,4,2,2,2,9
+60,GSI Helmholtz Centre for Heavy Ion Research,DE,,10,2,3,4,1,9
+60,Helmholtz-Zentrum Dresden-Rossendorf (HZDR),DE,,10,5,1,3,1,8
+60,International Institute for Applied Systems Analysis (IIASA),AT,international,10,4,1,3,2,4
+60,Jožef Stefan Institute,SI,,10,3,3,4,0,9
+67,August Pi i Sunyer Biomedical Research Institute (IDIBAPS),ES,,9,4,2,0,3,8
+67,Instituto de Astrofísica de Canarias (IAC),ES,,9,2,1,5,1,8
+67,Princess Máxima Center for Pediatric Oncology,NL,,9,4,4,1,0,8
+70,CIC bioGUNE,ES,,8,4,1,2,1,7
+70,IFOM,IT,,8,1,1,6,0,2
+70,IMDEA Nanoscience,ES,,8,2,2,2,2,5
+70,"Institute of Molecular Biology (IMB), Mainz",DE,,8,4,0,4,0,5
+70,Institute of Organic Chemistry and Biochemistry (IOCB Prague),CZ,,8,4,1,3,0,5
+70,Paul Scherrer Institute (PSI),CH,,8,2,3,1,2,5
+70,Peace Research Institute Oslo (PRIO),NO,,8,4,2,2,0,7
+70,The Sainsbury Laboratory,UK,,8,3,0,5,0,3
+78,Babraham Institute,UK,,7,4,1,2,0,1
+78,"Biology Centre, Czech Academy of Sciences",CZ,,7,1,4,1,1,6
+78,CIC biomaGUNE,ES,,7,1,2,3,1,4
+78,"Centre for Social Studies (CES), Coimbra",PT,,7,2,4,1,0,4
+78,Geisteswissenschaftliche Zentren Berlin,DE,,7,2,3,1,1,6
+78,Gregor Mendel Institute (GMI),AT,,7,3,0,3,1,4
+78,Institute for Research in Biomedicine (IRB Bellinzona),CH,,7,1,1,5,0,3
+78,Leibniz Institute for Astrophysics Potsdam (AIP),DE,,7,1,4,2,0,4
+78,National Institute of Chemistry,SI,,7,2,1,4,0,7
+87,Barcelona Institute for Global Health (ISGlobal),ES,,6,3,1,2,0,4
+87,"Basque Center on Cognition, Brain and Language (BCBL)",ES,,6,1,3,2,0,5
+87,Biomedical Sciences Research Center “Alexander Fleming”,GR,,6,2,1,3,0,3
+87,Center for Monetary and Financial Studies (CEMFI),ES,,6,2,1,3,0,3
+87,Centre for Demographic Studies (CED),ES,,6,5,1,0,0,4
+87,DWI – Leibniz Institute for Interactive Materials,DE,,6,1,1,4,0,2
+87,Finnish Meteorological Institute,FI,,6,3,2,1,0,3
+87,German Aerospace Center (DLR),DE,,6,3,1,1,1,5
+87,"HUN-REN Biological Research Centre, Szeged",HU,,6,2,2,2,0,3
+87,Heidelberg Institute for Theoretical Studies (HITS),DE,,6,3,1,1,1,4
+87,Helmholtz-Zentrum Berlin (HZB),DE,,6,3,1,1,1,5
+87,Human Technopole,IT,,6,1,4,1,0,6
+87,Institut des Hautes Études Scientifiques (IHES),FR,,6,4,0,1,1,4
+87,Institute for Fiscal Studies,UK,,6,1,1,4,0,0
+87,"Institute for Molecular and Cell Biology (IBMC), Porto",PT,,6,5,1,0,0,0
+87,National Centre for Scientific Research “Demokritos”,GR,,6,2,1,3,0,3
+87,Swiss Tropical and Public Health Institute,CH,,6,2,1,3,0,3
+87,Vall d’Hebron Institute of Oncology (VHIO),ES,,6,2,2,2,0,3
+87,Wellcome Sanger Institute,UK,,6,1,1,1,3,3
+106,Danish Cancer Society,DK,,5,1,1,3,0,3
+106,ELTE Research Centre for the Humanities,HU,,5,0,3,0,2,5
+106,European Institute of Oncology (IEO),IT,,5,1,0,4,0,0
+106,European Southern Observatory (ESO),DE,international,5,2,1,0,2,4
+106,Fraunhofer Society,DE,national,5,1,1,1,2,3
+106,Gustave Roussy,FR,,5,3,0,1,1,5
+106,Helmholtz Centre for Environmental Research (UFZ),DE,,5,2,0,3,0,3
+106,Hospital del Mar Research Institute,ES,,5,1,0,3,1,4
+106,IMDEA Software,ES,,5,2,3,0,0,5
+106,"Institute of Ethnology, Czech Academy of Sciences",CZ,,5,2,2,0,1,5
+106,"Institute of Physics, Czech Academy of Sciences",CZ,,5,1,1,2,1,2
+106,Josep Carreras Leukaemia Research Institute,ES,,5,0,2,1,2,4
+106,Leibniz Institute for Solid State and Materials Research Dresden (IFW),DE,,5,2,3,0,0,3
+106,"NOVA.ID.FCT, Lisbon",PT,,5,3,2,0,0,2
+106,National Museum of Denmark,DK,,5,1,1,1,2,5
+106,Paris Brain Institute (ICM),FR,,5,4,0,1,0,2
+106,"UNESCO (includes ICTP, Trieste)",FR,international,5,2,1,2,0,5
+106,"i3S – Institute for Research and Innovation in Health, Porto",PT,,5,1,0,2,2,5
+124,Basque Centre for Climate Change (BC3),ES,,4,1,2,0,1,4
+124,Beatson Institute for Cancer Research,UK,,4,1,2,1,0,1
+124,"Biomedical Research Foundation, Academy of Athens (BRFAA)",GR,,4,3,0,1,0,2
+124,CIC nanoGUNE,ES,,4,3,0,1,0,2
+124,Centre for Research in Agricultural Genomics (CRAG),ES,,4,2,2,0,0,2
+124,Chr. Michelsen Institute (CMI),NO,,4,2,2,0,0,4
+124,Einaudi Institute for Economics and Finance (EIEF),IT,,4,2,0,2,0,0
+124,European Laboratory for Non-Linear Spectroscopy (LENS),IT,,4,2,0,2,0,0
+124,European Synchrotron Radiation Facility (ESRF),FR,international,4,3,0,1,0,4
+124,"FCiências.ID, Lisbon",PT,,4,3,1,0,0,4
+124,Foundation for Applied Medical Research (FIMA),ES,,4,2,1,1,0,3
+124,French Institute for Ocean Science (Ifremer),FR,,4,2,0,1,1,3
+124,Geological Survey of Denmark and Greenland (GEUS),DK,,4,1,0,1,2,3
+124,Institute for High Energy Physics (IFAE),ES,,4,1,1,1,1,3
+124,International Centre for Numerical Methods in Engineering (CIMNE),ES,,4,1,0,3,0,0
+124,International Institute of Molecular and Cell Biology in Warsaw (IIMCB),PL,,4,2,1,1,0,2
+124,Leibniz Institute of Plant Genetics and Crop Plant Research (IPK),DE,,4,3,1,0,0,3
+124,Luxembourg Institute of Science and Technology (LIST),LU,,4,0,2,2,0,4
+124,NORCE Norwegian Research Centre,NO,,4,0,2,0,2,3
+124,Príncipe Felipe Research Centre (CIPF),ES,,4,2,1,1,0,3
+124,Swiss Federal Research Institute WSL,CH,,4,0,2,1,1,4
+145,Basque Center for Applied Mathematics (BCAM),ES,,3,1,1,1,0,1
+145,Biofisika Bizkaia Foundation,ES,,3,0,1,1,1,3
+145,Biogipuzkoa Health Research Institute,ES,,3,1,2,0,0,3
+145,British Museum,UK,,3,0,1,1,1,1
+145,Cancer Research UK,UK,,3,1,0,2,0,0
+145,"Economics Institute, Czech Academy of Sciences",CZ,,3,1,2,0,0,2
+145,Elettra Sincrotrone Trieste,IT,,3,1,0,1,1,2
+145,Empa,CH,,3,1,2,0,0,2
+145,French School of Asian Studies (EFEO),FR,,3,1,1,0,1,2
+145,Georg-Speyer-Haus,DE,,3,2,0,1,0,1
+145,German Primate Center (DPZ),DE,,3,3,0,0,0,3
+145,Helmholtz-Zentrum Hereon,DE,,3,0,2,0,1,3
+145,IMDEA Energy,ES,,3,0,2,1,0,2
+145,IMDEA Materials,ES,,3,1,1,1,0,1
+145,INM – Leibniz Institute for New Materials,DE,,3,1,0,2,0,2
+145,"IST-ID, Lisbon",PT,,3,0,2,1,0,3
+145,Institut de la Vision Foundation,FR,,3,1,1,0,1,1
+145,"Institute of Mathematics, Polish Academy of Sciences",PL,,3,3,0,0,0,2
+145,"Institute of Molecular Genetics, Czech Academy of Sciences",CZ,,3,1,2,0,0,2
+145,Institute of Molecular and Clinical Ophthalmology Basel (IOB),CH,,3,0,1,2,0,2
+145,Instituto de Telecomunicações,PT,,3,2,1,0,0,3
+145,International Iberian Nanotechnology Laboratory (INL),PT,international,3,0,1,2,0,3
+145,"Iscte Conhecimento e Inovação, Lisbon",PT,,3,1,0,2,0,3
+145,James Hutton Institute,UK,,3,1,0,1,1,1
+145,Leibniz Institute of Plant Biochemistry (IPB),DE,,3,2,1,0,0,3
+145,Leibniz Institute of Polymer Research Dresden (IPF),DE,,3,1,2,0,0,2
+145,Marine Biological Association,UK,,3,0,1,2,0,2
+145,National Institute of Geophysics and Volcanology (INGV),IT,,3,2,0,0,1,1
+145,National Institute of Metrological Research (INRIM),IT,,3,3,0,0,0,2
+145,National Oceanography Centre,UK,,3,1,2,0,0,3
+145,Nencki Institute of Experimental Biology,PL,,3,3,0,0,0,2
+145,"New Europe College Foundation, Bucharest",RO,,3,1,1,1,0,2
+145,"Nicolaus Copernicus Astronomical Center, Polish Academy of Sciences",PL,,3,1,0,1,1,1
+145,Norwegian Institute of Public Health,NO,,3,1,1,0,1,2
+145,Observatoire de la Côte d’Azur,FR,,3,1,1,1,0,2
+145,Physikalisch-Technische Bundesanstalt (PTB),DE,,3,1,0,1,1,3
+145,Potsdam Institute for Climate Impact Research (PIK),DE,,3,0,0,1,2,3
+145,Royal Netherlands Institute for Sea Research (NIOZ),NL,,3,1,0,2,0,0
+145,Royal Observatory of Belgium,BE,,3,1,0,1,1,2
+145,Ruđer Bošković Institute,HR,,3,1,1,0,1,2
+145,Sanquin,NL,,3,0,2,0,1,3
+145,Senckenberg Society for Natural Research,DE,,3,0,1,0,2,3
+145,St. Anna Children’s Cancer Research Institute,AT,,3,1,2,0,0,3
+188,Athena Research Center,GR,,2,0,1,1,0,2
+188,National Observatory of Athens,GR,,2,0,2,0,0,2
+254,Academy of Athens,GR,,1,0,0,1,0,1
+254,Centre for Research and Technology Hellas (CERTH),GR,,1,0,0,1,0,0
+254,Computer Technology Institute “Diophantus” (CTI),GR,,1,1,0,0,0,0
+254,Hellenic Foundation for European and Foreign Policy (ELIAMEP),GR,,1,1,0,0,0,0
+254,"Institute of Communication and Computer Systems, NTUA (ICCS)",GR,,1,1,0,0,0,1
+254,National Hellenic Research Foundation (NHRF),GR,,1,0,1,0,0,1

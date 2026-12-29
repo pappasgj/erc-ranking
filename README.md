@@ -1,6 +1,6 @@
 # ERC ranking
 
-Universities ranked by European Research Council grants: the top 300 in Europe and countries associated with the ERC, with national rankings. The method is described on the page itself.
+Universities and research centers ranked by European Research Council grants: the top 300 universities and the top 100 research centers in Europe and countries associated with the ERC, with national rankings. The method is described on the page itself.
 
 GitHub Pages serves the site from the root of `main`.
 
@@ -9,7 +9,7 @@ GitHub Pages serves the site from the root of `main`.
     python3 scripts/update.py     # Python 3 standard library only
 
 1. This downloads the current CORDIS files and rewrites `data/` and `index.html`. It stops without changing anything if the download has clearly fewer grants than last time.
-2. Read `data/review.md`. Name any new institution in `config/universities.json` (or `config/not_universities.json`), then run the script again.
+2. Read `data/review.md`. Name any new institution in `config/universities.json` or `config/centers.json` (or leave it out in `config/not_universities.json`), then run the script again.
 3. Review the changes, commit and push.
 
 ## Corrections
@@ -27,9 +27,9 @@ A grant counts only for its official host in CORDIS.
 | `scripts/update.py`, `scripts/build.py` | Refresh the data; write the page |
 | `config/awardees.csv` | Winners' names by CORDIS project number |
 | `.github/ISSUE_TEMPLATE/correction.yml` | The correction form |
-| `config/greek_centers.json` | Greek research centers, which are not ranked |
-| `config/universities.json` | Names and countries by CORDIS organisation number |
-| `config/not_universities.json` | Hospitals and institutes that CORDIS lists as higher education but that are not ranked |
+| `config/centers.json` | Research centers: name, country and kind (national or international organization) by CORDIS organisation number |
+| `config/universities.json` | Universities: names and countries by CORDIS organisation number |
+| `config/not_universities.json` | Hosts left out of both rankings, such as hospitals and companies |
 | `config/merged_records.json` | Records of the same institution that are added together |
 | `fonts/` | Commissioner (SIL Open Font License), built into the page |
 | `data/` | Results, as CSV and JSON |

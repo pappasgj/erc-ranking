@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ERC Ranking of European Universities</title>
-<meta name="description" content="Universities in Europe and associated countries ranked by European Research Council grants, with national rankings and any range of years.">
+<meta name="description" content="Universities in Europe and associated countries and research centers ranked by European Research Council grants, with national rankings and any range of years.">
 <style>
 __FONT__
 :root{--ink:#10233f;--soft:#4a5b72;--rule:#d5dde8;--blue:#1f6fd6;--pale:#f1f5fa}
@@ -23,6 +23,11 @@ header p{margin:0;color:#c9d6e6}
 header a{color:#fff}
 #ask{padding-top:26px}
 button{font:inherit;color:inherit;cursor:pointer}
+.tabs{display:flex;gap:34px;border-bottom:1px solid var(--rule)}
+.tabs button{min-height:48px;padding:0 0 12px;margin-bottom:-1px;border:0;border-bottom:2px solid transparent;background:none;font-size:clamp(20px,3vw,25px);font-weight:400;letter-spacing:-.01em;color:var(--soft)}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-pressed=true]{color:var(--ink);font-weight:600;border-color:var(--blue)}
+.tabs button:disabled{color:#8b99aa;cursor:not-allowed}
 .bar{display:grid;grid-template-columns:1fr 1.25fr auto 1.15fr;border-bottom:1px solid var(--rule)}
 .bar>*{min-width:0;padding:14px 20px 12px;border-left:1px solid var(--rule)}
 .bar>:first-child{padding-left:0;border-left:0}
@@ -92,7 +97,7 @@ h2{margin:0 0 8px;font-size:clamp(26px,4vw,34px);line-height:1.15;font-weight:75
 footer{background:var(--ink);color:#c9d6e6;padding:26px 0 34px;font-size:16px}
 footer a{color:#fff}
 footer p{margin:0 0 6px}
-@media (max-width:620px){header{padding:26px 0 24px}.bar{grid-template-columns:1fr 1fr}.bar>:nth-child(n){padding:12px 0 8px 16px}.bar>:nth-child(odd){padding-left:0;padding-right:16px;border-left:0}.bar>:nth-child(n+3){border-top:1px solid var(--rule)}.yrs div{gap:6px}.yrs select{width:60px;padding-right:16px}.r{width:44px}.v{width:62px;font-size:17px}th,th.v{font-size:14px}.d td{padding:16px 14px 18px}.method{margin-top:40px;padding:36px 0 24px}.method section{display:block}.method h3{margin-bottom:8px}#ask{padding-top:18px}.note{font-size:16px}}
+@media (max-width:620px){header{padding:26px 0 24px}.tabs{gap:24px}.bar{grid-template-columns:1fr 1fr}.bar>:nth-child(n){padding:12px 0 8px 16px}.bar>:nth-child(odd){padding-left:0;padding-right:16px;border-left:0}.bar>:nth-child(n+3){border-top:1px solid var(--rule)}.yrs div{gap:6px}.yrs select{width:60px;padding-right:16px}.r{width:44px}.v{width:62px;font-size:17px}th,th.v{font-size:14px}.d td{padding:16px 14px 18px}.method{margin-top:40px;padding:36px 0 24px}.method section{display:block}.method h3{margin-bottom:8px}#ask{padding-top:18px}.note{font-size:16px}}
 </style>
 </head>
 <body>
@@ -102,11 +107,12 @@ footer p{margin:0 0 6px}
 </div></header>
 <main>
 <section class="wrap" id="ask" aria-label="Ranking">
+<div class="tabs" role="group" aria-label="Ranking"><button data-l="europe">Universities</button><button data-l="centers">Research centers</button></div>
 <div class="bar">
 <label><span>Country</span><select id="c"></select></label>
 <label><span>Field</span><select id="f"></select></label>
 <div class="yrs" role="group" aria-label="Years"><span>Years</span><div><select id="y0" aria-label="From year"></select><i>to</i><select id="y1" aria-label="To year"></select></div></div>
-<label class="find"><span>University</span><input id="q" type="search" placeholder="Search by name"></label>
+<label class="find"><span id="ql">University</span><input id="q" type="search" placeholder="Search by name"></label>
 </div>
 <div class="under">
 <div class="quick" role="group" aria-label="Years"><button data-y="all">Since __FIRST__</button><button data-y="ten">Past ten years</button></div>
@@ -115,10 +121,10 @@ footer p{margin:0 0 6px}
 <div id="cmp" hidden></div>
 <p class="hide" id="count" aria-live="polite"></p>
 <h2 class="hide" id="title"></h2>
-<table><thead><tr><th class="r">Rank</th><th>University</th><th class="v on">Grants</th></tr></thead><tbody id="rows"></tbody></table>
-<p id="none" hidden>No university matches.</p>
+<table><thead><tr><th class="r">Rank</th><th id="h">University</th><th class="v on">Grants</th></tr></thead><tbody id="rows"></tbody></table>
+<p id="none" hidden></p>
 <button id="more" hidden></button>
-<noscript><p>The rankings need JavaScript to show here. The same numbers are in the <a href="data/european_universities.csv">university</a> file.</p></noscript>
+<noscript><p>The rankings need JavaScript to show here. The same numbers are in the <a href="data/european_universities.csv">university</a> and <a href="data/european_research_centers.csv">research center</a> files.</p></noscript>
 </section>
 <section class="method" id="method"><div class="wrap">
 <h2>Methodology</h2>
@@ -129,10 +135,13 @@ footer p{margin:0 0 6px}
 <ul>
 <li><strong>Included:</strong> Starting, Consolidator, Advanced and Synergy grants since the 2007 call, __GRANTS__ in all. Proof of Concept grants are left out.</li>
 <li><strong>Grants, not people:</strong> if one person wins a Starting and later an Advanced grant, that is two grants.</li>
-<li><strong>One official host:</strong> a grant counts only for the host institution recorded in <a href="https://cordis.europa.eu/">CORDIS</a>. Grants held by a research center (FORTH), a separate university hospital or a linked institute (ICCS at NTUA) do not count for the university, even if the winner teaches there.</li>
+<li><strong>Two rankings:</strong> universities and research centers are ranked separately. They differ in size and role, and some research centers are national organizations with institutes across a country.</li>
+<li><strong>One official host:</strong> a grant counts only for the host institution recorded in <a href="https://cordis.europa.eu/">CORDIS</a>. Grants held by a research center (FORTH), a separate university hospital or a linked institute (ICCS at NTUA) do not count for the university, even if the winner teaches there. They do count for the research center.</li>
 <li><strong>Synergy grants</strong> have several hosts and count once for each.</li>
-<li><strong>Same institution:</strong> earlier names, merged universities and a university’s own schools are added together.</li>
-<li><strong>Who is ranked:</strong> institutions that award degrees, in Europe and in countries associated with the ERC. Ties share a rank, so slightly more than 300 are listed. National rankings go below 300: they list universities with at least three grants since 2007, and in Greece all with a grant.</li>
+<li><strong>Same institution:</strong> earlier names, merged universities and a host’s own schools or institutes are added together.</li>
+<li><strong>Universities:</strong> institutions that award degrees, in Europe and in countries associated with the ERC. The top 300 are listed.</li>
+<li><strong>Research centers:</strong> research organizations that CORDIS records as hosts of their own. The top 100 are listed. National organizations such as CNRS and Max Planck count as one, with all their institutes. University hospitals, other hospitals and companies are left out; cancer centers that mainly do research are included.</li>
+<li><strong>Ties and national rankings:</strong> ties share a rank, so slightly more than 300 or 100 are listed. National rankings go further down: they list hosts with at least three grants since 2007, and in Greece all with a grant.</li>
 <li><strong>Fields</strong> are the labels CORDIS gives each project, unchanged. They describe the topic, not the ERC panel. __TAGGED__ of grants have a label, fewer in the latest call year. A grant with several fields counts once in each.</li>
 <li><strong>Awardee names</strong> come from CORDIS and from the <a href="https://erc.europa.eu/support/document-library">official ERC winner lists</a>, matched by call and project. Where no name could be matched, the project name is shown. The host is the current one in CORDIS, so a winner may have moved from elsewhere.</li>
 <li><strong>Years</strong> are the years of the ERC calls. “Past ten years” moves forward by itself each year: it is the latest call year and the ten before it.</li>
@@ -143,27 +152,26 @@ footer p{margin:0 0 6px}
 <h3>Known gaps</h3>
 <div>
 <ul>
-<li>UK and Swiss universities are undercounted: most of their grants from the 2021–23 calls (Switzerland to 2024) were paid nationally. Swiss numbers are also low for 2014. This matters more in the past-ten-years ranking.</li>
+<li>UK and Swiss hosts are undercounted: most of their grants from the 2021–23 calls (Switzerland to 2024) were paid nationally. Swiss numbers are also low for 2014. This matters more in the past-ten-years ranking.</li>
 <li>Advanced and Consolidator grants from the latest call year may not be in CORDIS yet.</li>
 <li>Many winners in French universities are hosted by CNRS or Inserm.</li>
 <li>Grants that ended early are included.</li>
 <li>Some Synergy grants count for a university that is a partner in CORDIS although the ERC list names no winner there. Those rows show the project name.</li>
-<li>Radboud University includes some older grants of its university hospital. Most university hospitals that are separate hosts are not counted with their university.</li>
-<li>Ranks below 300 are approximate.</li>
+<li>Ranks below 300 for universities, and below 100 for research centers, are approximate.</li>
 </ul>
 </div>
 </section>
 <section>
 <h3>Corrections</h3>
 <div>
-<p>Universities are welcome to correct their numbers. Open your university in the table and choose “Send a correction”, or <a href="https://github.com/pappasgj/erc-ranking/issues/new?template=correction.yml">use this form</a>. Name the grant by its CORDIS project number. Accepted corrections appear in the next update, with their source.</p>
+<p>Universities and research centers are welcome to correct their numbers. Open yours in the table and choose “Send a correction”, or <a href="https://github.com/pappasgj/erc-ranking/issues/new?template=correction.yml">use this form</a>. Name the grant by its CORDIS project number. Accepted corrections appear in the next update, with their source.</p>
 </div>
 </section>
 <section>
 <h3>Data</h3>
 <div>
 <p>Grants come from <a href="https://cordis.europa.eu/">CORDIS</a> and are refreshed every three months.</p>
-<p>Download: <a href="data/european_universities.csv">universities</a>.</p>
+<p>Download: <a href="data/european_universities.csv">universities</a>, <a href="data/european_research_centers.csv">research centers</a>.</p>
 </div>
 </section>
 </div></section>
@@ -175,12 +183,14 @@ footer p{margin:0 0 6px}
 var D=JSON.parse(document.getElementById('data').textContent),$=function(i){return document.getElementById(i)};
 var TEN=D.last-10,S={list:'europe',all:false,y0:D.first,y1:D.last,f:-1},open={};
 var T=['Starting','Consolidator','Advanced','Synergy'];
-var N={AT:'Austria',BE:'Belgium',CH:'Switzerland',CY:'Cyprus',CZ:'Czechia',DE:'Germany',DK:'Denmark',EE:'Estonia',ES:'Spain',FI:'Finland',FR:'France',GR:'Greece',HU:'Hungary',IE:'Ireland',IL:'Israel',IS:'Iceland',LT:'Lithuania',LV:'Latvia',RO:'Romania',IT:'Italy',LU:'Luxembourg',NL:'Netherlands',NO:'Norway',PL:'Poland',PT:'Portugal',SE:'Sweden',SI:'Slovenia',TR:'Türkiye',UK:'United Kingdom'};
+var N={AT:'Austria',BE:'Belgium',CH:'Switzerland',CY:'Cyprus',CZ:'Czechia',DE:'Germany',DK:'Denmark',EE:'Estonia',ES:'Spain',FI:'Finland',FR:'France',HR:'Croatia',GR:'Greece',HU:'Hungary',IE:'Ireland',IL:'Israel',IS:'Iceland',LT:'Lithuania',LV:'Latvia',RO:'Romania',IT:'Italy',LU:'Luxembourg',NL:'Netherlands',NO:'Norway',PL:'Poland',PT:'Portugal',SE:'Sweden',SI:'Slovenia',TR:'Türkiye',UK:'United Kingdom'};
 var cn=function(c){return N[c]||c},nf=function(n){return n.toLocaleString('en-US')},pl=function(n,w){return nf(n)+' '+w+(n===1?'':'s')};
-var U=D.pool.map(function(r){return{name:r[0],country:r[1],list:r[2]}});
+var L={};[['europe',D.pool],['centers',D.centers]].forEach(function(x){L[x[0]]=x[1].map(function(r){return{name:r[0],country:r[1],list:r[2],kind:r[3]}})});
+var U=L.europe,W={europe:['University','university','universities','European universities'],centers:['Research center','research center','research centers','European research centers']},w=W.europe;
 var opt=function(sel,v,t){var o=document.createElement('option');o.value=v;o.textContent=t;$(sel).appendChild(o)};
-opt('c','','All countries');
-Object.keys(U.reduce(function(o,r){o[r.country]=1;return o},{})).sort(function(a,b){return cn(a).localeCompare(cn(b))}).forEach(function(c){opt('c',c,cn(c))});
+function setList(n){S.list=n;U=L[n];w=W[n];open={};picked=[];$('ql').textContent=$('h').textContent=w[0];var c=$('c').value;$('c').textContent='';opt('c','','All countries');
+ Object.keys(U.reduce(function(o,r){o[r.country]=1;return o},{})).sort(function(a,b){return cn(a).localeCompare(cn(b))}).forEach(function(c){opt('c',c,cn(c))});$('c').value=c;if($('c').selectedIndex<0)$('c').value=''}
+var picked=[];setList('europe');
 for(var y=D.first;y<=D.last;y++){opt('y0',y,y);opt('y1',y,y)}
 function cap(t){return t[0].toUpperCase()+t.slice(1)}
 function inField(g){return S.f<0||g[4].indexOf(S.f)>=0}
@@ -191,18 +201,19 @@ D.fields.forEach(function(x,i){var o=document.createElement('option');o.value=i;
  else{o.textContent=cap(x[1]);$('g'+x[0].split('-')[0]).appendChild(o)}});
 function mix(l){var c={};l.forEach(function(g){g[4].forEach(function(i){if(D.fields[i][0].indexOf('-')>0)c[i]=(c[i]||0)+1})});
  return Object.keys(c).sort(function(a,b){return c[b]-c[a]}).slice(0,6).map(function(i){return D.fields[i][1]+' '+c[i]}).join('; ')}
+function TOPN(){return S.list==='europe'?D.top_n:D.top_centers}
 function rank(rows){rows.forEach(function(r){var up=0,same=0;rows.forEach(function(x){if(x.val>r.val)up++;else if(x.val===r.val)same++});r.rank=up+1;r.tied=same>1});return rows}
 function types(l){return T.map(function(t,i){var n=l.filter(function(g){return g[2]===i}).length;return n?n+' '+t:''}).filter(Boolean).join(', ')}
 function view(){
  var v={},rows;
- if(S.list==='europe'){
+ {
   rows=rank(U.map(function(u){var l=within(u.list);return{u:u,l:l,val:l.length}}).filter(function(r){return r.val>0}));
-  D.small.forEach(function(w){var n=w.filter(function(x){return x[0]>=S.y0&&x[0]<=S.y1&&(S.f<0||x[1].indexOf(S.f)>=0)}).length;if(n)rows.forEach(function(r){if(r.val<n)r.rank++;else if(r.val===n)r.tied=true})});
-  rows.forEach(function(r){r.top=r.rank<=D.top_n});
+  (S.list==='europe'?D.small:D.small_centers).forEach(function(w){var n=w.filter(function(x){return x[0]>=S.y0&&x[0]<=S.y1&&(S.f<0||x[1].indexOf(S.f)>=0)}).length;if(n)rows.forEach(function(r){if(r.val<n)r.rank++;else if(r.val===n)r.tied=true})});
+  rows.forEach(function(r){r.top=r.rank<=TOPN()});
   var cc=$('c').value;rows=rows.filter(function(r){return cc?r.u.country===cc:r.top});
-  rows.forEach(function(r){r.name=r.u.name;r.country=r.u.country;r.sub=''});
-  v.title='European universities by total ERC grants';
-  v.about=(cc||S.f>=0?'':'The top '+D.top_n+' in Europe and countries associated with the ERC. ');
+  rows.forEach(function(r){r.name=r.u.name;r.country=r.u.country;r.sub=r.u.kind?', '+r.u.kind+' organization':''});
+  v.title=w[3]+' by total ERC grants';
+  v.about=(cc||S.f>=0?'':'The top '+TOPN()+' in Europe and countries associated with the ERC. ');
   v.uk=S.y0>=2012&&S.y1>=2021&&(!cc||cc==='UK'||cc==='CH');
  }
  rows.sort(function(x,y){return y.val-x.val||x.name.localeCompare(y.name)});v.rows=rows;return v}
@@ -222,7 +233,6 @@ function detail(r){
  if(rest.length){var dt=el('details'),sm=el('summary','',pl(rest.length,named.length?'more grant':'grant')+' without a published name yet');dt.appendChild(sm);dt.appendChild(el('p','s','Shown by project name.'));dt.appendChild(lst(rest));td.appendChild(dt)}
  var cb=el('button','cmp',picked.indexOf(r.name)<0?'Compare':'Remove from comparison');cb.disabled=picked.length>2&&picked.indexOf(r.name)<0;if(cb.disabled)cb.textContent='Comparing three already';cb.onclick=function(){pick(r.name)};td.insertBefore(cb,td.firstChild);
  var fx=el('p','fix'),fa=el('a','','Send a correction');fa.href='https://github.com/pappasgj/erc-ranking/issues/new?template=correction.yml&title='+encodeURIComponent('Correction: '+r.name);fx.appendChild(document.createTextNode('Something wrong for '+r.name+'? '));fx.appendChild(fa);fx.appendChild(document.createTextNode('.'));td.appendChild(fx);return tr}
-var picked=[];
 function pick(n){var i=picked.indexOf(n);if(i<0)picked.push(n);else picked.splice(i,1);draw();if(i<0)$('cmp').scrollIntoView({block:'nearest'})}
 function compare(){
  var box=$('cmp'),mx=1,us=picked.map(function(n){var u=U.filter(function(x){return x.name===n})[0],by={};u.list.filter(inField).forEach(function(g){by[g[3]]=(by[g[3]]||0)+1;mx=Math.max(mx,by[g[3]])});return{u:u,by:by,n:within(u.list).length}});
@@ -233,18 +243,19 @@ function compare(){
   for(k=D.first;k<=D.last;k++){i=el('i',k<S.y0||k>S.y1?'off':'');i.style.height=(x.by[k]||0)/mx*100+'%';i.title=k+': '+pl(x.by[k]||0,'grant');y.appendChild(i)}
   c.appendChild(y);var ax=el('div','ax');ax.appendChild(el('span','',D.first));ax.appendChild(el('span','',D.last));c.appendChild(ax);
   var b=el('button','','Remove');b.setAttribute('aria-label','Remove '+x.u.name);b.onclick=function(){pick(x.u.name)};c.appendChild(b);g.appendChild(c)});
- box.appendChild(el('p','s',us.length<2?'Open another university and choose Compare.':'Grants by call year, all on the same scale: the tallest bar is '+mx+'.'))}
+ box.appendChild(el('p','s',us.length<2?'Open another '+w[1]+' and choose Compare.':'Grants by call year, all on the same scale: the tallest bar is '+mx+'.'))}
 function draw(){
+ var press=function(sel,on){document.querySelectorAll(sel).forEach(function(x){x.setAttribute('aria-pressed',on(x))})};
  compare();
- var v=view(),eu=S.list==='europe',q=$('q').value.trim().toLowerCase(),c=$('c').value,max=v.rows.length?v.rows[0].val:1;
+ var v=view(),eu=true,q=$('q').value.trim().toLowerCase(),c=$('c').value,max=v.rows.length?v.rows[0].val:1;
  var when=S.y0===S.y1?'from the '+S.y0+' calls':'from the '+S.y0+'–'+S.y1+' calls';
  $('title').textContent=v.title+(S.f<0?'':' in '+D.fields[S.f][1])+(S.y0===D.first&&S.y1===D.last?'':', '+(S.y0===S.y1?S.y0:S.y0+'–'+S.y1));
- var ab=$('about');ab.textContent='';ab.appendChild(el('strong','','Counts grants, not people: one person with two grants counts twice.'));if(S.f>=0)ab.appendChild(document.createTextNode(' Field labels are from CORDIS. A grant with several fields counts in each.'));ab.appendChild(document.createTextNode(' '+v.about+(v.uk?' UK and Swiss universities are undercounted in these years.':'')));
+ var ab=$('about');ab.textContent='';ab.appendChild(el('strong','','Counts grants, not people: one person with two grants counts twice.'));if(S.f>=0)ab.appendChild(document.createTextNode(' Field labels are from CORDIS. A grant with several fields counts in each.'));ab.appendChild(document.createTextNode(' '+v.about+(v.uk?' UK and Swiss '+w[2]+' are undercounted in these years.':'')));
  $('f').value=S.f;
  $('y0').value=S.y0;$('y1').value=S.y1;
  var rows=v.rows;if(eu)rows=rows.filter(function(r){return(!c||r.country===c)&&(!q||(r.name+' '+cn(r.country)).toLowerCase().indexOf(q)>=0)});
  if(eu&&c){rows=v.rows.map(function(r){return Object.assign({},r,{eu:r.rank+(r.tied?'=':'')})});rank(rows);if(rows.length)max=rows[0].val;rows=rows.filter(function(r){return !q||r.name.toLowerCase().indexOf(q)>=0});
-  $('title').textContent=$('title').textContent.replace('European universities',cn(c)+': universities')}
+  $('title').textContent=$('title').textContent.replace(w[3],cn(c)+': '+w[2])}
  var filt=eu&&(q||c),cut=eu&&!filt&&!S.all?rows.slice(0,50):rows,b=$('rows');b.textContent='';
  cut.forEach(function(r){
   var tr=el('tr','m'),cell=function(cl,t){var d=el('td',cl,t);tr.appendChild(d);return d};
@@ -254,17 +265,17 @@ function draw(){
   tr.style.setProperty('--w',r.val/max*100+'%');
   cell('v on',r.l.length);b.appendChild(tr);
   if(open[r.name])b.appendChild(detail(r))});
- $('none').hidden=rows.length>0;$('more').hidden=!eu||!!filt||rows.length<=cut.length&&!S.all;
- $('count').textContent=$('title').textContent+'. '+pl(rows.length,'universit').replace(/universit(s?)$/,function(m,x){return x?'universities':'university'})+'.';
- $('more').textContent=S.all?'Show the first 50':'Show all '+rows.length+' universities';
- var press=function(sel,on){document.querySelectorAll(sel).forEach(function(x){x.setAttribute('aria-pressed',on(x))})};
+ $('none').hidden=rows.length>0;$('none').textContent='No '+w[1]+' matches.';press('[data-l]',function(x){return x.dataset.l===S.list});$('more').hidden=!eu||!!filt||rows.length<=cut.length&&!S.all;
+ $('count').textContent=$('title').textContent+'. '+rows.length+' '+(rows.length===1?w[1]:w[2])+'.';
+ $('more').textContent=S.all?'Show the first 50':'Show all '+rows.length+' '+w[2];
  press('[data-y]',function(x){return S.y1===D.last&&S.y0===(x.dataset.y==='ten'?TEN:D.first)})}
-function hash(){var h=location.hash.slice(1).split('/'),m=(h[0]||'').match(/^(europe)(-faculty)?$/);if(!m)return;
- S.list=m[1];S.y0=D.first;S.y1=D.last;S.f=-1;$('c').value='';
+function hash(){var h=location.hash.slice(1).split('/'),m=(h[0]||'').match(/^(europe|centers)(-faculty)?$/);if(!m)return;
+ setList(m[1]);S.y0=D.first;S.y1=D.last;S.f=-1;$('c').value='';
  h.slice(1).forEach(function(x){var y=x.match(/^(\d{4})-(\d{4})$/);if(x==='ten')S.y0=TEN;else if(/^f[\d-]+$/.test(x))D.fields.forEach(function(z,i){if('f'+z[0]===x)S.f=i});else if(y&&+y[1]>=D.first&&+y[2]<=D.last&&+y[1]<=+y[2]){S.y0=+y[1];S.y1=+y[2]}else if(U.some(function(u){return u.country===x}))$('c').value=x})}
 function go(){S.all=false;open={};var c=$('c').value,y=S.y1===D.last&&S.y0===D.first?'':S.y1===D.last&&S.y0===TEN?'/ten':'/'+S.y0+'-'+S.y1;
- try{history.replaceState(null,'','#'+S.list+(S.f<0?'':'/f'+D.fields[S.f][0])+y+(c&&S.list==='europe'?'/'+c:''))}catch(e){}draw()}
+ try{history.replaceState(null,'','#'+S.list+(S.f<0?'':'/f'+D.fields[S.f][0])+y+(c?'/'+c:''))}catch(e){}draw()}
 document.querySelector('[data-y=ten]').textContent='Past ten years ('+TEN+'–'+D.last+')';
+document.querySelectorAll('[data-l]').forEach(function(x){x.onclick=function(){if(x.dataset.l!==S.list){setList(x.dataset.l);$('q').value='';go()}}});
 document.querySelectorAll('[data-y]').forEach(function(x){x.onclick=function(){S.y0=x.dataset.y==='ten'?TEN:D.first;S.y1=D.last;go()}});
 $('y0').onchange=function(){S.y0=+this.value;if(S.y1<S.y0)S.y1=S.y0;go()};$('y1').onchange=function(){S.y1=+this.value;if(S.y0>S.y1)S.y0=S.y1;go()};
 $('q').oninput=draw;$('c').onchange=go;$('f').onchange=function(){S.f=+this.value;go()};$('more').onclick=function(){S.all=!S.all;draw()};

@@ -18,15 +18,15 @@ def main():
     u = date.fromisoformat(d["updated"])
     html = html.replace("__UPDATED__", u.strftime("%B ") + "%d, %d" % (u.day, u.year)).replace("__THROUGH__", d["through"])
     html = html.replace("__TAGGED__", "%d%%" % round(100 * d["tagged"] / d["grants"])).replace("__FIRST__", str(d["first"])).replace("__GRANTS__", format(d["grants"], ","))
-    slim = {k: d[k] for k in ("first", "last", "top_n", "small")}
+    slim = {k: d[k] for k in ("first", "last", "top_n", "top_centers")}
     names = d["field_names"]
     order = sorted(names, key=lambda k: (names[k.split("-")[0]], "-" in k, names[k]))
     slim["fields"] = [[k, names[k]] for k in order]
     code = lambda ks: [order.index(k) for k in ks]
-    slim["small"] = [[[y, code(ks)] for y, ks in w] for w in d["small"]]
-    slim["pool"] = []
-    for r in d["pool"]:
-        slim["pool"].append([r["name"], r["country"], [g[:4] + [code(g[4])] + ([g[5]] if g[5] else []) for g in r["list"]]])
+    rest = lambda l: [[[y, code(ks)] for y, ks in w] for w in l]
+    slim["small"], slim["small_centers"] = rest(d["small"]), rest(d["small_centers"])
+    row = lambda r: [r["name"], r["country"], [g[:4] + [code(g[4])] + ([g[5]] if g[5] else []) for g in r["list"]], r["kind"]]
+    slim["pool"], slim["centers"] = [row(r) for r in d["pool"]], [row(r) for r in d["centers"]]
     html = html.replace("__DATA__", json.dumps(slim, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c"))
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(html)
     print("built index.html")
