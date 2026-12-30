@@ -91,6 +91,7 @@ rank,research_center,country,kind,erc_grants,StG,CoG,AdG,SyG,grants_2016_2026
 87,Center for Monetary and Financial Studies (CEMFI),ES,,6,2,1,3,0,3
 87,Centre for Demographic Studies (CED),ES,,6,5,1,0,0,4
 87,DWI – Leibniz Institute for Interactive Materials,DE,,6,1,1,4,0,2
+87,ELTE Research Centre for the Humanities,HU,,6,0,3,1,2,5
 87,Finnish Meteorological Institute,FI,,6,3,2,1,0,3
 87,German Aerospace Center (DLR),DE,,6,3,1,1,1,5
 87,"HUN-REN Biological Research Centre, Szeged",HU,,6,2,2,2,0,3
@@ -104,24 +105,23 @@ rank,research_center,country,kind,erc_grants,StG,CoG,AdG,SyG,grants_2016_2026
 87,Swiss Tropical and Public Health Institute,CH,,6,2,1,3,0,3
 87,Vall d’Hebron Institute of Oncology (VHIO),ES,,6,2,2,2,0,3
 87,Wellcome Sanger Institute,UK,,6,1,1,1,3,3
-106,Danish Cancer Society,DK,,5,1,1,3,0,3
-106,ELTE Research Centre for the Humanities,HU,,5,0,3,0,2,5
-106,European Institute of Oncology (IEO),IT,,5,1,0,4,0,0
-106,European Southern Observatory (ESO),DE,international,5,2,1,0,2,4
-106,Fraunhofer Society,DE,national,5,1,1,1,2,3
-106,Gustave Roussy,FR,,5,3,0,1,1,5
-106,Helmholtz Centre for Environmental Research (UFZ),DE,,5,2,0,3,0,3
-106,Hospital del Mar Research Institute,ES,,5,1,0,3,1,4
-106,IMDEA Software,ES,,5,2,3,0,0,5
-106,"Institute of Ethnology, Czech Academy of Sciences",CZ,,5,2,2,0,1,5
-106,"Institute of Physics, Czech Academy of Sciences",CZ,,5,1,1,2,1,2
-106,Josep Carreras Leukaemia Research Institute,ES,,5,0,2,1,2,4
-106,Leibniz Institute for Solid State and Materials Research Dresden (IFW),DE,,5,2,3,0,0,3
-106,"NOVA.ID.FCT, Lisbon",PT,,5,3,2,0,0,2
-106,National Museum of Denmark,DK,,5,1,1,1,2,5
-106,Paris Brain Institute (ICM),FR,,5,4,0,1,0,2
-106,"UNESCO (includes ICTP, Trieste)",FR,international,5,2,1,2,0,5
-106,"i3S – Institute for Research and Innovation in Health, Porto",PT,,5,1,0,2,2,5
+107,Danish Cancer Society,DK,,5,1,1,3,0,3
+107,European Institute of Oncology (IEO),IT,,5,1,0,4,0,0
+107,European Southern Observatory (ESO),DE,international,5,2,1,0,2,4
+107,Fraunhofer Society,DE,national,5,1,1,1,2,3
+107,Gustave Roussy,FR,,5,3,0,1,1,5
+107,Helmholtz Centre for Environmental Research (UFZ),DE,,5,2,0,3,0,3
+107,Hospital del Mar Research Institute,ES,,5,1,0,3,1,4
+107,IMDEA Software,ES,,5,2,3,0,0,5
+107,"Institute of Ethnology, Czech Academy of Sciences",CZ,,5,2,2,0,1,5
+107,"Institute of Physics, Czech Academy of Sciences",CZ,,5,1,1,2,1,2
+107,Josep Carreras Leukaemia Research Institute,ES,,5,0,2,1,2,4
+107,Leibniz Institute for Solid State and Materials Research Dresden (IFW),DE,,5,2,3,0,0,3
+107,"NOVA.ID.FCT, Lisbon",PT,,5,3,2,0,0,2
+107,National Museum of Denmark,DK,,5,1,1,1,2,5
+107,Paris Brain Institute (ICM),FR,,5,4,0,1,0,2
+107,"UNESCO (includes ICTP, Trieste)",FR,international,5,2,1,2,0,5
+107,"i3S – Institute for Research and Innovation in Health, Porto",PT,,5,1,0,2,2,5
 124,Basque Centre for Climate Change (BC3),ES,,4,1,2,0,1,4
 124,Beatson Institute for Cancer Research,UK,,4,1,2,1,0,1
 124,"Biomedical Research Foundation, Academy of Athens (BRFAA)",GR,,4,3,0,1,0,2
@@ -186,11 +186,254 @@ rank,research_center,country,kind,erc_grants,StG,CoG,AdG,SyG,grants_2016_2026
 145,Sanquin,NL,,3,0,2,0,1,3
 145,Senckenberg Society for Natural Research,DE,,3,0,1,0,2,3
 145,St. Anna Children’s Cancer Research Institute,AT,,3,1,2,0,0,3
+188,Achucarro Basque Center for Neuroscience,ES,,2,0,2,0,0,2
 188,Athena Research Center,GR,,2,0,1,1,0,2
+188,BIOPOLIS Association,PT,,2,0,2,0,0,2
+188,Bellvitge Biomedical Research Institute (IDIBELL),ES,,2,0,1,1,0,1
+188,Bernhard Nocht Institute for Tropical Medicine,DE,,2,0,1,1,0,2
+188,Biotecnopolo di Siena Foundation,IT,,2,1,0,1,0,2
+188,CREATE Consortium,IT,,2,0,0,1,1,1
+188,Catalan Institute for Water Research (ICRA),ES,,2,1,1,0,0,2
+188,Catalonia Institute for Energy Research (IREC),ES,,2,1,1,0,0,1
+188,"Center for Theoretical Physics, Polish Academy of Sciences",PL,,2,0,0,0,2,2
+188,Centre for Astrophysics of the University of Porto (CAUP),PT,,2,1,0,1,0,1
+188,Centre for Ecological Research and Forestry Applications (CREAF),ES,,2,1,0,0,1,1
+188,Eawag – Swiss Federal Institute of Aquatic Science and Technology,CH,,2,0,1,0,1,1
+188,Euro-Mediterranean Center on Climate Change (CMCC),IT,,2,0,0,1,1,1
+188,Federal Institute for Materials Research and Testing (BAM),DE,,2,1,1,0,0,2
+188,Fight Infections Foundation (FLS),ES,,2,1,1,0,0,2
+188,Forum Transregionale Studien,DE,,2,1,1,0,0,2
+188,French Aerospace Lab (ONERA),FR,,2,2,0,0,0,1
+188,French Agricultural Research Centre for International Development (CIRAD),FR,,2,1,1,0,0,1
+188,German Diabetes Center (DDZ),DE,,2,2,0,0,0,2
+188,German Institute for Economic Research (DIW Berlin),DE,,2,1,1,0,0,2
+188,German Institute of Human Nutrition (DIfE),DE,,2,2,0,0,0,1
+188,German Rheumatism Research Center (DRFZ),DE,,2,0,0,2,0,1
+188,Généthon,FR,,2,0,1,1,0,0
+188,HUN-REN Research Centre for Astronomy and Earth Sciences,HU,,2,1,1,0,0,2
+188,"IBIMA, Málaga",ES,,2,2,0,0,0,2
+188,Institute for Solar Physics (KIS),DE,,2,1,0,1,0,0
+188,"Institute of Biotechnology, Czech Academy of Sciences",CZ,,2,1,0,0,1,2
+188,Institute of Contemporary History,SI,,2,2,0,0,0,2
+188,Institute of Development Studies,UK,,2,0,0,1,1,2
+188,"Institute of Experimental Botany, Czech Academy of Sciences",CZ,,2,0,1,0,1,2
+188,Institute of Labor Economics (IZA),DE,,2,1,0,1,0,2
+188,"Institute of Mathematics, Czech Academy of Sciences",CZ,,2,0,0,2,0,0
+188,"Institute of Microbiology, Czech Academy of Sciences",CZ,,2,0,0,0,2,2
+188,"Institute of Oncology Research (IOR), Bellinzona",CH,,2,0,2,0,0,1
+188,Institute of Physics Belgrade,RS,,2,1,1,0,0,2
+188,Institute of Political Economy and Governance (IPEG),ES,,2,2,0,0,0,1
+188,Institute of Tropical Medicine Antwerp,BE,,2,2,0,0,0,0
+188,Interdisciplinary Centre of Marine and Environmental Research (CIIMAR),PT,,2,1,1,0,0,2
+188,Kiel Institute for the World Economy,DE,,2,0,2,0,0,2
+188,Leibniz Centre for Archaeology (LEIZA),DE,,2,0,0,1,1,2
+188,Leibniz Institute for Natural Product Research and Infection Biology (Hans Knöll Institute),DE,,2,0,1,1,0,2
+188,Leibniz Institute for the Analysis of Biodiversity Change (LIB),DE,,2,1,1,0,0,2
+188,Leibniz Institute of Photonic Technology (IPHT),DE,,2,0,2,0,0,2
+188,Leibniz Institute of Virology (LIV),DE,,2,1,0,1,0,2
+188,Leibniz Institute on Aging – Fritz Lipmann Institute (FLI),DE,,2,0,1,1,0,1
+188,Luxembourg Institute of Health,LU,,2,1,1,0,0,2
+188,Luxembourg Institute of Socio-Economic Research (LISER),LU,,2,2,0,0,0,2
+188,"Markets, Organizations and Votes in Economics (MOVE)",ES,,2,1,0,1,0,0
+188,Materials Physics Center (MPC),ES,,2,1,0,0,1,2
+188,Max Weber Foundation – German Humanities Institutes Abroad,DE,,2,2,0,0,0,1
+188,Museum für Naturkunde Berlin,DE,,2,2,0,0,0,2
+188,National Institute for Agricultural and Food Research and Technology (INIA),ES,,2,2,0,0,0,0
 188,National Observatory of Athens,GR,,2,0,2,0,0,2
-254,Academy of Athens,GR,,1,0,0,1,0,1
-254,Centre for Research and Technology Hellas (CERTH),GR,,1,0,0,1,0,0
-254,Computer Technology Institute “Diophantus” (CTI),GR,,1,1,0,0,0,0
-254,Hellenic Foundation for European and Foreign Policy (ELIAMEP),GR,,1,1,0,0,0,0
-254,"Institute of Communication and Computer Systems, NTUA (ICCS)",GR,,1,1,0,0,0,1
-254,National Hellenic Research Foundation (NHRF),GR,,1,0,1,0,0,1
+188,National Research Center on Human Evolution (CENIEH),ES,,2,1,0,1,0,2
+188,Naturalis Biodiversity Center,NL,,2,0,1,0,1,2
+188,Norwegian Institute of International Affairs (NUPI),NO,,2,2,0,0,0,2
+188,Orpheus Institute,BE,,2,1,0,1,0,1
+188,Parmenides Foundation,DE,,2,0,0,1,1,1
+188,REQUIMTE,PT,,2,1,1,0,0,2
+188,Research Centre of the Slovenian Academy of Sciences and Arts (ZRC SAZU),SI,,2,0,1,0,1,2
+188,Sant Joan de Déu Research Foundation,ES,,2,2,0,0,0,2
+188,Simula Research Laboratory,NO,,2,1,0,1,0,2
+188,The Cyprus Institute of Neurology and Genetics,CY,,2,2,0,0,0,2
+188,WZB Berlin Social Science Center,DE,,2,2,0,0,0,2
+188,Wyss Center for Bio and Neuroengineering,CH,,2,1,0,1,0,2
+188,"Zentrum für Telematik, Würzburg",DE,,2,0,0,1,1,1
+188,von Karman Institute for Fluid Dynamics,BE,,2,2,0,0,0,1
+256,AIT Austrian Institute of Technology,AT,,1,1,0,0,0,1
+256,AITHYRA – Research Institute for Biomedical Artificial Intelligence,AT,,1,0,1,0,0,1
+256,Academy of Athens,GR,,1,0,0,1,0,1
+256,Aragon Institute of Health Sciences,ES,,1,1,0,0,0,1
+256,Armagh Observatory and Planetarium,UK,,1,0,0,1,0,1
+256,"Arnold Bergstraesser Institute, Freiburg",DE,,1,1,0,0,0,1
+256,BCMaterials,ES,,1,0,1,0,0,1
+256,Barcelona Science Park,ES,,1,0,0,0,1,0
+256,BarcelonaBeta Brain Research Center,ES,,1,1,0,0,0,1
+256,Bavarian Academy of Sciences and Humanities,DE,,1,0,1,0,0,1
+256,BioSense Institute,RS,,1,1,0,0,0,0
+256,Biomedical Primate Research Centre (BPRC),NL,,1,0,0,0,1,1
+256,Botnar Institute of Immune Engineering,CH,,1,0,0,0,1,1
+256,British Institute in Eastern Africa,UK,,1,0,0,0,1,1
+256,British Library,UK,,1,0,0,0,1,0
+256,Cancer Research Foundation of the University of Salamanca,ES,,1,1,0,0,0,1
+256,Catalan Institute of Human Paleoecology and Social Evolution (IPHES),ES,,1,0,0,1,0,1
+256,"Center for Neuroscience and Cell Biology (CNC), Coimbra",PT,,1,1,0,0,0,0
+256,Centre for Advanced Study Sofia,BG,,1,1,0,0,0,0
+256,Centre for East European and International Studies (ZOiS),DE,,1,1,0,0,0,1
+256,"Centre for Energy, Environmental and Technological Research (CIEMAT)",ES,,1,1,0,0,0,1
+256,Centre for Research and Technology Hellas (CERTH),GR,,1,0,0,1,0,0
+256,Centre for Research in Anthropology (CRIA),PT,,1,1,0,0,0,1
+256,Collegio Carlo Alberto,IT,,1,0,1,0,0,0
+256,Complexity Science Hub Vienna,AT,,1,0,0,1,0,1
+256,Computer Technology Institute “Diophantus” (CTI),GR,,1,1,0,0,0,0
+256,Curt Engelhorn Center for Archaeometry,DE,,1,0,0,0,1,1
+256,Cyprus Cancer Research Institute,CY,,1,0,0,0,1,1
+256,Danish Institute for International Studies,DK,,1,1,0,0,0,1
+256,Danish Meteorological Institute,DK,,1,0,0,0,1,0
+256,Deusto Foundation,ES,,1,0,0,1,0,0
+256,Deutsches Museum,DE,,1,0,1,0,0,0
+256,Diamond Light Source,UK,,1,0,0,1,0,1
+256,Dublin Institute for Advanced Studies,IE,,1,0,0,1,0,1
+256,Earlham Institute,UK,,1,1,0,0,0,1
+256,Ernst Strüngmann Institute for Neuroscience,DE,,1,1,0,0,0,1
+256,European Centre for Medium-Range Weather Forecasts (ECMWF),UK,,1,0,0,1,0,0
+256,"FISABIO, Valencia",ES,,1,1,0,0,0,1
+256,FUNDECYT Science and Technology Park of Extremadura,ES,,1,1,0,0,0,1
+256,Federal Institute for Population Research (BiB),DE,,1,1,0,0,0,1
+256,Federal Institute of Hydrology (BfG),DE,,1,0,0,1,0,0
+256,Finnish Environment Institute (Syke),FI,,1,1,0,0,0,1
+256,Flanders Marine Institute (VLIZ),BE,,1,0,0,0,1,1
+256,Fondazione Bruno Kessler,IT,,1,1,0,0,0,1
+256,Fondazione Eni Enrico Mattei,IT,,1,1,0,0,0,0
+256,Fondazione Giangiacomo Feltrinelli,IT,,1,0,0,0,1,1
+256,"Foundation for Advanced Biomedical Research, Padua",IT,,1,1,0,0,0,0
+256,Foundation for Health Training and Research of the Region of Murcia (FFIS),ES,,1,0,1,0,0,0
+256,"Foundation of Admirers and Mavens of Economics (FAME), Warsaw",PL,,1,1,0,0,0,1
+256,French Institute for Demographic Studies (INED),FR,,1,1,0,0,0,1
+256,French Network of Institutes for Advanced Study,FR,,1,0,0,1,0,1
+256,French Space Agency (CNES),FR,,1,0,0,0,1,1
+256,GeoSphere Austria,AT,,1,0,1,0,0,1
+256,German Archaeological Institute (DAI),DE,,1,0,0,1,0,1
+256,HUN-REN Centre for Energy Research,HU,,1,1,0,0,0,0
+256,HUN-REN Institute for Computer Science and Control (SZTAKI),HU,,1,1,0,0,0,0
+256,HUN-REN Institute for Nuclear Research (ATOMKI),HU,,1,1,0,0,0,0
+256,HUN-REN Research Centre for Natural Sciences,HU,,1,1,0,0,0,0
+256,HUN-REN Wigner Research Centre for Physics,HU,,1,1,0,0,0,0
+256,Hasso Plattner Institute,DE,,1,0,1,0,0,1
+256,Hellenic Foundation for European and Foreign Policy (ELIAMEP),GR,,1,1,0,0,0,0
+256,Horia Hulubei National Institute for Physics and Nuclear Engineering (IFIN-HH),RO,,1,0,0,0,1,1
+256,Hungarian Natural History Museum,HU,,1,0,0,0,1,1
+256,IFP Energies nouvelles,FR,,1,0,0,0,1,1
+256,IMDEA Networks,ES,,1,0,1,0,0,0
+256,IMDEA Water,ES,,1,0,1,0,0,1
+256,INEGI – Institute of Science and Innovation in Mechanical and Industrial Engineering,PT,,1,0,0,1,0,1
+256,INESC Microsystems and Nanotechnologies (INESC MN),PT,,1,1,0,0,0,1
+256,"INESC-ID, Lisbon",PT,,1,1,0,0,0,0
+256,"ISI Foundation, Turin",IT,,1,1,0,0,0,0
+256,Institut de Radioastronomie Millimétrique (IRAM),FR,,1,0,0,0,1,0
+256,Institute for Futures Studies,SE,,1,0,0,1,0,1
+256,Institute for Research and Coordination in Acoustics/Music (IRCAM),FR,,1,0,0,1,0,1
+256,Institute for Social Research in Zagreb,HR,,1,0,1,0,0,1
+256,Institute for Social-Ecological Research (ISOE),DE,,1,0,0,0,1,1
+256,"Institute for South-East European Studies, Bucharest",RO,,1,0,0,1,0,1
+256,Institute of Agrifood Research and Technology (IRTA),ES,,1,0,1,0,0,1
+256,"Institute of Art History, Zagreb",HR,,1,0,1,0,0,1
+256,"Institute of Biochemistry and Biophysics, Polish Academy of Sciences",PL,,1,1,0,0,0,0
+256,"Institute of Biodiversity Research and Action for Nature, Climate and Humanity",CH,,1,0,1,0,0,1
+256,"Institute of Biophysics, Czech Academy of Sciences",CZ,,1,1,0,0,0,1
+256,"Institute of Botany, Czech Academy of Sciences",CZ,,1,1,0,0,0,0
+256,"Institute of Chemistry, Slovak Academy of Sciences",SK,,1,1,0,0,0,0
+256,"Institute of Communication and Computer Systems, NTUA (ICCS)",GR,,1,1,0,0,0,1
+256,"Institute of Criminology at the Faculty of Law, Ljubljana",SI,,1,1,0,0,0,1
+256,"Institute of Ethnology and Folklore Studies, Bulgarian Academy of Sciences",BG,,1,0,0,0,1,1
+256,"Institute of Geography and Spatial Organization, Polish Academy of Sciences",PL,,1,0,0,0,1,1
+256,"Institute of Geophysics, Czech Academy of Sciences",CZ,,1,1,0,0,0,1
+256,"Institute of High Pressure Physics, Polish Academy of Sciences",PL,,1,0,0,1,0,1
+256,"Institute of History, Polish Academy of Sciences",PL,,1,1,0,0,0,1
+256,"Institute of Inorganic Chemistry, Czech Academy of Sciences",CZ,,1,1,0,0,0,1
+256,Institute of International Relations Prague,CZ,,1,0,0,0,1,1
+256,Institute of Marine Research,NO,,1,0,0,0,1,1
+256,"Institute of Nuclear Physics, Polish Academy of Sciences",PL,,1,1,0,0,0,1
+256,"Institute of Organic Chemistry, Polish Academy of Sciences",PL,,1,0,0,1,0,1
+256,"Institute of Philosophy and Sociology, Polish Academy of Sciences",PL,,1,0,1,0,0,1
+256,"Institute of Philosophy, Czech Academy of Sciences",CZ,,1,1,0,0,0,1
+256,"Institute of Physical Chemistry, Polish Academy of Sciences",PL,,1,1,0,0,0,0
+256,"Institute of Physics, Polish Academy of Sciences",PL,,1,0,0,1,0,0
+256,"Institute of Plasma Physics, Czech Academy of Sciences",CZ,,1,0,1,0,0,1
+256,"Institute of Political History, Budapest",HU,,1,0,1,0,0,1
+256,"Institute of Slavic Studies, Polish Academy of Sciences",PL,,1,1,0,0,0,1
+256,"Institute of Sociology, Czech Academy of Sciences",CZ,,1,0,0,0,1,1
+256,"Institute of Systematics and Evolution of Animals, Polish Academy of Sciences",PL,,1,0,1,0,0,1
+256,International Agency for Research on Cancer (IARC),FR,,1,0,0,0,1,1
+256,International Centre for Genetic Engineering and Biotechnology (ICGEB),IT,,1,0,0,1,0,0
+256,Israel Antiquities Authority,IL,,1,0,0,0,1,1
+256,Israel Democracy Institute,IL,,1,0,0,1,0,0
+256,Izmir Biomedicine and Genome Center,TR,,1,0,1,0,0,1
+256,Joint Institute for VLBI (JIVE),NL,,1,0,0,0,1,0
+256,KWR Water Research Institute,NL,,1,0,0,0,1,1
+256,Kassák Foundation,HU,,1,1,0,0,0,1
+256,Laboratory of Instrumentation and Experimental Particle Physics (LIP),PT,,1,1,0,0,0,1
+256,Large Heavy Ion National Accelerator (GANIL),FR,,1,1,0,0,0,0
+256,Leibniz Centre for Contemporary History Potsdam (ZZF),DE,,1,0,0,1,0,1
+256,Leibniz Centre for Tropical Marine Research (ZMT),DE,,1,0,1,0,0,1
+256,Leibniz Institute for Baltic Sea Research Warnemünde (IOW),DE,,1,0,0,0,1,1
+256,Leibniz Institute for Catalysis (LIKAT),DE,,1,0,0,1,0,0
+256,Leibniz Institute for East and Southeast European Studies (IOS),DE,,1,0,1,0,0,1
+256,Leibniz Institute for Food Systems Biology,DE,,1,1,0,0,0,1
+256,Leibniz Institute for Immunotherapy (LIT),DE,,1,1,0,0,0,1
+256,Leibniz Institute for Materials Engineering (IWT),DE,,1,0,0,1,0,0
+256,Leibniz Institute for Neurobiology (LIN),DE,,1,0,1,0,0,1
+256,Leibniz Institute for Plasma Science and Technology (INP),DE,,1,1,0,0,0,1
+256,Leibniz Institute for the History and Culture of Eastern Europe (GWZO),DE,,1,0,0,0,1,1
+256,Leibniz Institute of Vegetable and Ornamental Crops (IGZ),DE,,1,0,0,1,0,1
+256,"Leibniz-Institut für Wissensmedien (IWM), Tübingen",DE,,1,1,0,0,0,0
+256,Lower Saxony Institute for Historical Coastal Research,DE,,1,0,0,0,1,1
+256,MIGAL Galilee Research Institute,IL,,1,0,1,0,0,0
+256,"Maison des Sciences de l’Homme Ange-Guépin, Nantes",FR,,1,0,0,1,0,0
+256,Mario Negri Institute for Pharmacological Research,IT,,1,0,0,1,0,0
+256,"Masaryk Institute and Archives, Czech Academy of Sciences",CZ,,1,0,1,0,0,1
+256,Materials Center Leoben,AT,,1,1,0,0,0,1
+256,Mercator Research Institute on Global Commons and Climate Change (MCC),DE,,1,0,0,0,1,1
+256,Moesgaard Museum,DK,,1,0,0,0,1,1
+256,"Mossakowski Medical Research Institute, Polish Academy of Sciences",PL,,1,1,0,0,0,1
+256,Météo-France,FR,,1,1,0,0,0,1
+256,NEIKER – Basque Institute for Agricultural Research and Development,ES,,1,0,1,0,0,0
+256,NILU – Climate and Environmental Research Institute,NO,,1,0,0,1,0,0
+256,National Center for Geographic Information (CNIG),ES,,1,0,0,0,1,0
+256,National Centre for Genomic Analysis (CNAG),ES,,1,0,0,0,1,1
+256,National Hellenic Research Foundation (NHRF),GR,,1,0,1,0,0,1
+256,National Institute for Bioprocessing Research and Training (NIBRT),IE,,1,1,0,0,0,1
+256,National Institute for Research and Development in Microtechnologies (IMT Bucharest),RO,,1,1,0,0,0,1
+256,National Institute of Aerospace Technology (INTA),ES,,1,0,0,1,0,0
+256,National Institute of Chemical Physics and Biophysics (KBFI),EE,,1,0,0,1,0,1
+256,National Institute of Geographic and Forest Information (IGN),FR,,1,0,1,0,0,1
+256,National Institute of Molecular Genetics (INGM),IT,,1,0,0,1,0,1
+256,National Inter-University Consortium for Telecommunications (CNIT),IT,,1,1,0,0,0,0
+256,National Interuniversity Consortium of Materials Science and Technology (INSTM),IT,,1,0,0,0,1,1
+256,National Library of Israel,IL,,1,0,0,0,1,1
+256,"National Museum of Antiquities, Leiden",NL,,1,0,0,0,1,1
+256,Natural History Museum Vienna,AT,,1,0,0,0,1,1
+256,"Natural History Museum, London",UK,,1,1,0,0,0,0
+256,Natural Resources Institute Finland (Luke),FI,,1,1,0,0,0,1
+256,Netherlands Organisation for Applied Scientific Research (TNO),NL,,1,0,0,0,1,1
+256,Norwegian Institute for Cultural Heritage Research (NIKU),NO,,1,0,1,0,0,1
+256,"Oriental Institute, Czech Academy of Sciences",CZ,,1,0,0,0,1,1
+256,POLYMAT,ES,,1,0,0,1,0,1
+256,Paris Institute for Advanced Study,FR,,1,1,0,0,0,0
+256,"Progress and Health Foundation, Andalusia",ES,,1,1,0,0,0,0
+256,Prussian Cultural Heritage Foundation,DE,,1,1,0,0,0,0
+256,Quadram Institute,UK,,1,1,0,0,0,1
+256,Ragnar Frisch Centre for Economic Research,NO,,1,0,0,1,0,1
+256,Ri.MED Foundation,IT,,1,0,1,0,0,1
+256,Royal Danish Library,DK,,1,0,0,0,1,1
+256,SKA Observatory,UK,,1,0,0,0,1,0
+256,SOLEIL Synchrotron,FR,,1,0,0,1,0,0
+256,SRON Space Research Organisation Netherlands,NL,,1,1,0,0,0,0
+256,Science and Research Centre Koper,SI,,1,0,0,1,0,1
+256,Silicon Austria Labs,AT,,1,0,1,0,0,1
+256,State Office for Heritage Management and Archaeology Saxony-Anhalt,DE,,1,0,0,0,1,1
+256,Statens Serum Institut,DK,,1,1,0,0,0,0
+256,Stichting STUIM,NL,,1,0,0,0,1,1
+256,Study Centre for National Reconciliation,SI,,1,1,0,0,0,1
+256,Swedish Museum of Natural History,SE,,1,1,0,0,0,1
+256,Swedish National Archives,SE,,1,0,0,0,1,1
+256,"TRON – Translational Oncology, Mainz",DE,,1,0,0,1,0,1
+256,TWINCORE Centre for Experimental and Clinical Infection Research,DE,,1,1,0,0,0,0
+256,Toscana Life Sciences Foundation,IT,,1,0,0,1,0,1
+256,Université Côte d’Azur Foundation,FR,,1,0,0,1,0,1
+256,VTT Technical Research Centre of Finland,FI,,1,1,0,0,0,0
+256,briq – Institute on Behavior and Inequality,DE,,1,0,0,1,0,0

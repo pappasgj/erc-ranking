@@ -801,5 +801,977 @@
  "898797054": {
   "name": "National Oceanography Centre",
   "country": "UK"
+ },
+ "999883276": {
+  "name": "Institute of Tropical Medicine Antwerp",
+  "country": "BE"
+ },
+ "951109154": {
+  "name": "Institute of Ethnology and Folklore Studies, Bulgarian Academy of Sciences",
+  "country": "BG"
+ },
+ "999642522": {
+  "name": "The Cyprus Institute of Neurology and Genetics",
+  "country": "CY"
+ },
+ "955758170": {
+  "name": "Institute for Social Research in Zagreb",
+  "country": "HR"
+ },
+ "999869890": {
+  "name": "HUN-REN Institute for Nuclear Research (ATOMKI)",
+  "country": "HU"
+ },
+ "999847386": {
+  "name": "Dublin Institute for Advanced Studies",
+  "country": "IE"
+ },
+ "999649603": {
+  "name": "National Inter-University Consortium for Telecommunications (CNIT)",
+  "country": "IT"
+ },
+ "998140477": {
+  "name": "Collegio Carlo Alberto",
+  "country": "IT"
+ },
+ "998829274": {
+  "name": "Institute of Physical Chemistry, Polish Academy of Sciences",
+  "country": "PL"
+ },
+ "999483054": {
+  "name": "Institute of Philosophy and Sociology, Polish Academy of Sciences",
+  "country": "PL"
+ },
+ "999850490": {
+  "name": "Mossakowski Medical Research Institute, Polish Academy of Sciences",
+  "country": "PL"
+ },
+ "999614683": {
+  "name": "Institute of High Pressure Physics, Polish Academy of Sciences",
+  "country": "PL"
+ },
+ "999860384": {
+  "name": "Institute of Development Studies",
+  "country": "UK"
+ },
+ "983532180": {
+  "name": "Orpheus Institute",
+  "country": "BE"
+ },
+ "999599939": {
+  "name": "Flanders Marine Institute (VLIZ)",
+  "country": "BE"
+ },
+ "999698006": {
+  "name": "von Karman Institute for Fluid Dynamics",
+  "country": "BE"
+ },
+ "999529711": {
+  "name": "Centre for Advanced Study Sofia",
+  "country": "BG"
+ },
+ "897541001": {
+  "name": "Cyprus Cancer Research Institute",
+  "country": "CY"
+ },
+ "999509438": {
+  "name": "Danish Meteorological Institute",
+  "country": "DK"
+ },
+ "950983927": {
+  "name": "Danish Institute for International Studies",
+  "country": "DK"
+ },
+ "998190044": {
+  "name": "Royal Danish Library",
+  "country": "DK"
+ },
+ "998518680": {
+  "name": "Moesgaard Museum",
+  "country": "DK"
+ },
+ "999937402": {
+  "name": "Statens Serum Institut",
+  "country": "DK"
+ },
+ "999605856": {
+  "name": "National Institute of Chemical Physics and Biophysics (KBFI)",
+  "country": "EE"
+ },
+ "934887262": {
+  "name": "Natural Resources Institute Finland (Luke)",
+  "country": "FI"
+ },
+ "999478010": {
+  "name": "Finnish Environment Institute (Syke)",
+  "country": "FI"
+ },
+ "999901706": {
+  "name": "VTT Technical Research Centre of Finland",
+  "country": "FI"
+ },
+ "939602626": {
+  "name": "Institute of Art History, Zagreb",
+  "country": "HR"
+ },
+ "954460407": {
+  "name": "HUN-REN Research Centre for Astronomy and Earth Sciences",
+  "country": "HU"
+ },
+ "954721919": {
+  "name": "HUN-REN Centre for Energy Research",
+  "country": "HU"
+ },
+ "999651252": {
+  "name": "HUN-REN Institute for Computer Science and Control (SZTAKI)",
+  "country": "HU"
+ },
+ "999875807": {
+  "name": "HUN-REN Research Centre for Natural Sciences",
+  "country": "HU"
+ },
+ "954722113": {
+  "name": "HUN-REN Wigner Research Centre for Physics",
+  "country": "HU"
+ },
+ "876476966": {
+  "name": "Kassák Foundation",
+  "country": "HU"
+ },
+ "997295510": {
+  "name": "Hungarian Natural History Museum",
+  "country": "HU"
+ },
+ "949694506": {
+  "name": "Institute of Political History, Budapest",
+  "country": "HU"
+ },
+ "998470180": {
+  "name": "National Institute for Bioprocessing Research and Training (NIBRT)",
+  "country": "IE"
+ },
+ "997939493": {
+  "name": "Israel Antiquities Authority",
+  "country": "IL"
+ },
+ "953689257": {
+  "name": "Israel Democracy Institute",
+  "country": "IL"
+ },
+ "897683979": {
+  "name": "National Library of Israel",
+  "country": "IL"
+ },
+ "999738358": {
+  "name": "MIGAL Galilee Research Institute",
+  "country": "IL"
+ },
+ "997516864": {
+  "name": "Luxembourg Institute of Socio-Economic Research (LISER)",
+  "country": "LU"
+ },
+ "998331858": {
+  "name": "Luxembourg Institute of Health",
+  "country": "LU"
+ },
+ "999548432": {
+  "name": "Institute of Marine Research",
+  "country": "NO"
+ },
+ "986303470": {
+  "name": "Norwegian Institute of International Affairs (NUPI)",
+  "country": "NO"
+ },
+ "995915976": {
+  "name": "Simula Research Laboratory",
+  "country": "NO"
+ },
+ "994857415": {
+  "name": "Ragnar Frisch Centre for Economic Research",
+  "country": "NO"
+ },
+ "999654162": {
+  "name": "NILU – Climate and Environmental Research Institute",
+  "country": "NO"
+ },
+ "997736084": {
+  "name": "Norwegian Institute for Cultural Heritage Research (NIKU)",
+  "country": "NO"
+ },
+ "996434053": {
+  "name": "Center for Theoretical Physics, Polish Academy of Sciences",
+  "country": "PL"
+ },
+ "923125527": {
+  "name": "Foundation of Admirers and Mavens of Economics (FAME), Warsaw",
+  "country": "PL"
+ },
+ "999487710": {
+  "name": "Institute of Organic Chemistry, Polish Academy of Sciences",
+  "country": "PL"
+ },
+ "998586871": {
+  "name": "Institute of Biochemistry and Biophysics, Polish Academy of Sciences",
+  "country": "PL"
+ },
+ "998800271": {
+  "name": "Institute of Physics, Polish Academy of Sciences",
+  "country": "PL"
+ },
+ "986335868": {
+  "name": "Institute of Geography and Spatial Organization, Polish Academy of Sciences",
+  "country": "PL"
+ },
+ "862810539": {
+  "name": "Institute of History, Polish Academy of Sciences",
+  "country": "PL"
+ },
+ "913137049": {
+  "name": "Institute of Systematics and Evolution of Animals, Polish Academy of Sciences",
+  "country": "PL"
+ },
+ "999561818": {
+  "name": "Institute of Slavic Studies, Polish Academy of Sciences",
+  "country": "PL"
+ },
+ "999611579": {
+  "name": "Institute of Nuclear Physics, Polish Academy of Sciences",
+  "country": "PL"
+ },
+ "898547764": {
+  "name": "Institute for South-East European Studies, Bucharest",
+  "country": "RO"
+ },
+ "999488777": {
+  "name": "Horia Hulubei National Institute for Physics and Nuclear Engineering (IFIN-HH)",
+  "country": "RO"
+ },
+ "999617690": {
+  "name": "National Institute for Research and Development in Microtechnologies (IMT Bucharest)",
+  "country": "RO"
+ },
+ "928575472": {
+  "name": "BioSense Institute",
+  "country": "RS"
+ },
+ "999584904": {
+  "name": "Institute of Physics Belgrade",
+  "country": "RS"
+ },
+ "999599745": {
+  "name": "Swedish Museum of Natural History",
+  "country": "SE"
+ },
+ "999618466": {
+  "name": "Swedish National Archives",
+  "country": "SE"
+ },
+ "968639382": {
+  "name": "Institute for Futures Studies",
+  "country": "SE"
+ },
+ "972221204": {
+  "name": "Institute of Criminology at the Faculty of Law, Ljubljana",
+  "country": "SI"
+ },
+ "998672328": {
+  "name": "Institute of Contemporary History",
+  "country": "SI"
+ },
+ "877149273": {
+  "name": "Study Centre for National Reconciliation",
+  "country": "SI"
+ },
+ "913138019": {
+  "name": "Science and Research Centre Koper",
+  "country": "SI"
+ },
+ "999867950": {
+  "name": "Research Centre of the Slovenian Academy of Sciences and Arts (ZRC SAZU)",
+  "country": "SI"
+ },
+ "998082277": {
+  "name": "Institute of Chemistry, Slovak Academy of Sciences",
+  "country": "SK"
+ },
+ "906758620": {
+  "name": "Izmir Biomedicine and Genome Center",
+  "country": "TR"
+ },
+ "999584128": {
+  "name": "AIT Austrian Institute of Technology",
+  "country": "AT"
+ },
+ "915982156": {
+  "name": "Complexity Science Hub Vienna",
+  "country": "AT"
+ },
+ "883926178": {
+  "name": "GeoSphere Austria",
+  "country": "AT"
+ },
+ "998806867": {
+  "name": "Materials Center Leoben",
+  "country": "AT"
+ },
+ "998250863": {
+  "name": "Natural History Museum Vienna",
+  "country": "AT"
+ },
+ "901837907": {
+  "name": "Silicon Austria Labs",
+  "country": "AT"
+ },
+ "875605421": {
+  "name": "AITHYRA – Research Institute for Biomedical Artificial Intelligence",
+  "country": "AT"
+ },
+ "998124569": {
+  "name": "Eawag – Swiss Federal Institute of Aquatic Science and Technology",
+  "country": "CH"
+ },
+ "933168325": {
+  "name": "Institute of Oncology Research (IOR), Bellinzona",
+  "country": "CH"
+ },
+ "867955225": {
+  "name": "Botnar Institute of Immune Engineering",
+  "country": "CH"
+ },
+ "866484802": {
+  "name": "Institute of Biodiversity Research and Action for Nature, Climate and Humanity",
+  "country": "CH"
+ },
+ "893972177": {
+  "name": "Wyss Center for Bio and Neuroengineering",
+  "country": "CH"
+ },
+ "985708375": {
+  "name": "Institute of Biophysics, Czech Academy of Sciences",
+  "country": "CZ"
+ },
+ "998451750": {
+  "name": "Institute of Biotechnology, Czech Academy of Sciences",
+  "country": "CZ"
+ },
+ "999551633": {
+  "name": "Institute of Botany, Czech Academy of Sciences",
+  "country": "CZ"
+ },
+ "998921424": {
+  "name": "Institute of Philosophy, Czech Academy of Sciences",
+  "country": "CZ"
+ },
+ "996757160": {
+  "name": "Institute of Geophysics, Czech Academy of Sciences",
+  "country": "CZ"
+ },
+ "933042807": {
+  "name": "Masaryk Institute and Archives, Czech Academy of Sciences",
+  "country": "CZ"
+ },
+ "998912888": {
+  "name": "Institute of Mathematics, Czech Academy of Sciences",
+  "country": "CZ"
+ },
+ "999463460": {
+  "name": "Institute of Microbiology, Czech Academy of Sciences",
+  "country": "CZ"
+ },
+ "934031625": {
+  "name": "Oriental Institute, Czech Academy of Sciences",
+  "country": "CZ"
+ },
+ "999511960": {
+  "name": "Institute of Sociology, Czech Academy of Sciences",
+  "country": "CZ"
+ },
+ "999564631": {
+  "name": "Institute of Inorganic Chemistry, Czech Academy of Sciences",
+  "country": "CZ"
+ },
+ "999535240": {
+  "name": "Institute of Experimental Botany, Czech Academy of Sciences",
+  "country": "CZ"
+ },
+ "998809001": {
+  "name": "Institute of Plasma Physics, Czech Academy of Sciences",
+  "country": "CZ"
+ },
+ "905331459": {
+  "name": "Institute of International Relations Prague",
+  "country": "CZ"
+ },
+ "902962040": {
+  "name": "Arnold Bergstraesser Institute, Freiburg",
+  "country": "DE"
+ },
+ "999580054": {
+  "name": "Bavarian Academy of Sciences and Humanities",
+  "country": "DE"
+ },
+ "918621720": {
+  "name": "briq – Institute on Behavior and Inequality",
+  "country": "DE"
+ },
+ "999468795": {
+  "name": "Bernhard Nocht Institute for Tropical Medicine",
+  "country": "DE"
+ },
+ "999507692": {
+  "name": "Federal Institute for Materials Research and Testing (BAM)",
+  "country": "DE"
+ },
+ "955904446": {
+  "name": "Federal Institute for Population Research (BiB)",
+  "country": "DE"
+ },
+ "996893445": {
+  "name": "Federal Institute of Hydrology (BfG)",
+  "country": "DE"
+ },
+ "962214490": {
+  "name": "Curt Engelhorn Center for Archaeometry",
+  "country": "DE"
+ },
+ "998144939": {
+  "name": "German Diabetes Center (DDZ)",
+  "country": "DE"
+ },
+ "998543415": {
+  "name": "German Archaeological Institute (DAI)",
+  "country": "DE"
+ },
+ "999509632": {
+  "name": "German Institute of Human Nutrition (DIfE)",
+  "country": "DE"
+ },
+ "999508953": {
+  "name": "German Institute for Economic Research (DIW Berlin)",
+  "country": "DE"
+ },
+ "998803666": {
+  "name": "Deutsches Museum",
+  "country": "DE"
+ },
+ "989201927": {
+  "name": "German Rheumatism Research Center (DRFZ)",
+  "country": "DE"
+ },
+ "989024029": {
+  "name": "Ernst Strüngmann Institute for Neuroscience",
+  "country": "DE"
+ },
+ "983480382": {
+  "name": "Institute of Labor Economics (IZA)",
+  "country": "DE"
+ },
+ "904516271": {
+  "name": "Forum Transregionale Studien",
+  "country": "DE"
+ },
+ "991100023": {
+  "name": "Hasso Plattner Institute",
+  "country": "DE"
+ },
+ "998028636": {
+  "name": "Kiel Institute for the World Economy",
+  "country": "DE"
+ },
+ "997916213": {
+  "name": "Institute for Social-Ecological Research (ISOE)",
+  "country": "DE"
+ },
+ "910139458": {
+  "name": "State Office for Heritage Management and Archaeology Saxony-Anhalt",
+  "country": "DE"
+ },
+ "998314980": {
+  "name": "Leibniz Institute for Catalysis (LIKAT)",
+  "country": "DE"
+ },
+ "904062990": {
+  "name": "Leibniz Institute for Food Systems Biology",
+  "country": "DE"
+ },
+ "998500056": {
+  "name": "Leibniz Institute for Neurobiology (LIN)",
+  "country": "DE"
+ },
+ "999619048": {
+  "name": "Leibniz Institute of Photonic Technology (IPHT)",
+  "country": "DE"
+ },
+ "990193946": {
+  "name": "Leibniz Institute on Aging – Fritz Lipmann Institute (FLI)",
+  "country": "DE"
+ },
+ "968896432": {
+  "name": "Leibniz Institute of Vegetable and Ornamental Crops (IGZ)",
+  "country": "DE"
+ },
+ "883485216": {
+  "name": "Leibniz Institute for the History and Culture of Eastern Europe (GWZO)",
+  "country": "DE"
+ },
+ "999539120": {
+  "name": "Leibniz Institute for Natural Product Research and Infection Biology (Hans Knöll Institute)",
+  "country": "DE"
+ },
+ "950506687": {
+  "name": "Leibniz Institute for Baltic Sea Research Warnemünde (IOW)",
+  "country": "DE"
+ },
+ "998962746": {
+  "name": "Leibniz Institute for Plasma Science and Technology (INP)",
+  "country": "DE"
+ },
+ "991028049": {
+  "name": "Leibniz Institute of Virology (LIV)",
+  "country": "DE"
+ },
+ "995374037": {
+  "name": "Leibniz Institute for Materials Engineering (IWT)",
+  "country": "DE"
+ },
+ "984222238": {
+  "name": "Leibniz Institute for the Analysis of Biodiversity Change (LIB)",
+  "country": "DE"
+ },
+ "986197255": {
+  "name": "Leibniz Centre for Archaeology (LEIZA)",
+  "country": "DE"
+ },
+ "986128094": {
+  "name": "Leibniz Centre for Tropical Marine Research (ZMT)",
+  "country": "DE"
+ },
+ "986960063": {
+  "name": "Max Weber Foundation – German Humanities Institutes Abroad",
+  "country": "DE"
+ },
+ "998443020": {
+  "name": "Leibniz-Institut für Wissensmedien (IWM), Tübingen",
+  "country": "DE"
+ },
+ "922465927": {
+  "name": "Mercator Research Institute on Global Commons and Climate Change (MCC)",
+  "country": "DE"
+ },
+ "996854451": {
+  "name": "Museum für Naturkunde Berlin",
+  "country": "DE"
+ },
+ "914437140": {
+  "name": "Lower Saxony Institute for Historical Coastal Research",
+  "country": "DE"
+ },
+ "998280545": {
+  "name": "Parmenides Foundation",
+  "country": "DE"
+ },
+ "999534464": {
+  "name": "Institute for Solar Physics (KIS)",
+  "country": "DE"
+ },
+ "899127048": {
+  "name": "Leibniz Institute for Immunotherapy (LIT)",
+  "country": "DE"
+ },
+ "998517031": {
+  "name": "Prussian Cultural Heritage Foundation",
+  "country": "DE"
+ },
+ "953115696": {
+  "name": "Leibniz Institute for East and Southeast European Studies (IOS)",
+  "country": "DE"
+ },
+ "959576381": {
+  "name": "TRON – Translational Oncology, Mainz",
+  "country": "DE"
+ },
+ "997470595": {
+  "name": "TWINCORE Centre for Experimental and Clinical Infection Research",
+  "country": "DE"
+ },
+ "999502357": {
+  "name": "WZB Berlin Social Science Center",
+  "country": "DE"
+ },
+ "899228025": {
+  "name": "Centre for East European and International Studies (ZOiS)",
+  "country": "DE"
+ },
+ "997649366": {
+  "name": "Zentrum für Telematik, Würzburg",
+  "country": "DE"
+ },
+ "986304925": {
+  "name": "Leibniz Centre for Contemporary History Potsdam (ZZF)",
+  "country": "DE"
+ },
+ "952920144": {
+  "name": "Achucarro Basque Center for Neuroscience",
+  "country": "ES"
+ },
+ "906071957": {
+  "name": "Materials Physics Center (MPC)",
+  "country": "ES"
+ },
+ "953100079": {
+  "name": "POLYMAT",
+  "country": "ES"
+ },
+ "998880005": {
+  "name": "Centre for Ecological Research and Forestry Applications (CREAF)",
+  "country": "ES"
+ },
+ "999614877": {
+  "name": "Centre for Energy, Environmental and Technological Research (CIEMAT)",
+  "country": "ES"
+ },
+ "997731622": {
+  "name": "National Center for Geographic Information (CNIG)",
+  "country": "ES"
+ },
+ "986579241": {
+  "name": "National Research Center on Human Evolution (CENIEH)",
+  "country": "ES"
+ },
+ "882802433": {
+  "name": "National Centre for Genomic Analysis (CNAG)",
+  "country": "ES"
+ },
+ "947481451": {
+  "name": "BarcelonaBeta Brain Research Center",
+  "country": "ES"
+ },
+ "997459052": {
+  "name": "Catalan Institute for Water Research (ICRA)",
+  "country": "ES"
+ },
+ "999600618": {
+  "name": "Bellvitge Biomedical Research Institute (IDIBELL)",
+  "country": "ES"
+ },
+ "996435993": {
+  "name": "Catalonia Institute for Energy Research (IREC)",
+  "country": "ES"
+ },
+ "999420780": {
+  "name": "Barcelona Science Park",
+  "country": "ES"
+ },
+ "967062453": {
+  "name": "Catalan Institute of Human Paleoecology and Social Evolution (IPHES)",
+  "country": "ES"
+ },
+ "999565601": {
+  "name": "Sant Joan de Déu Research Foundation",
+  "country": "ES"
+ },
+ "968564401": {
+  "name": "Fight Infections Foundation (FLS)",
+  "country": "ES"
+ },
+ "928273511": {
+  "name": "BCMaterials",
+  "country": "ES"
+ },
+ "999525734": {
+  "name": "Cancer Research Foundation of the University of Salamanca",
+  "country": "ES"
+ },
+ "996823508": {
+  "name": "Deusto Foundation",
+  "country": "ES"
+ },
+ "951026025": {
+  "name": "FUNDECYT Science and Technology Park of Extremadura",
+  "country": "ES"
+ },
+ "992925951": {
+  "name": "IMDEA Water",
+  "country": "ES"
+ },
+ "999651058": {
+  "name": "IMDEA Networks",
+  "country": "ES"
+ },
+ "951714046": {
+  "name": "FISABIO, Valencia",
+  "country": "ES"
+ },
+ "962632463": {
+  "name": "Foundation for Health Training and Research of the Region of Murcia (FFIS)",
+  "country": "ES"
+ },
+ "998029218": {
+  "name": "IBIMA, Málaga",
+  "country": "ES"
+ },
+ "998619463": {
+  "name": "Progress and Health Foundation, Andalusia",
+  "country": "ES"
+ },
+ "933779037": {
+  "name": "Markets, Organizations and Votes in Economics (MOVE)",
+  "country": "ES"
+ },
+ "999506819": {
+  "name": "Institute of Agrifood Research and Technology (IRTA)",
+  "country": "ES"
+ },
+ "938049947": {
+  "name": "Institute of Political Economy and Governance (IPEG)",
+  "country": "ES"
+ },
+ "998462032": {
+  "name": "Aragon Institute of Health Sciences",
+  "country": "ES"
+ },
+ "999462587": {
+  "name": "National Institute for Agricultural and Food Research and Technology (INIA)",
+  "country": "ES"
+ },
+ "999583546": {
+  "name": "National Institute of Aerospace Technology (INTA)",
+  "country": "ES"
+ },
+ "998784072": {
+  "name": "NEIKER – Basque Institute for Agricultural Research and Development",
+  "country": "ES"
+ },
+ "998217883": {
+  "name": "Généthon",
+  "country": "FR"
+ },
+ "950543353": {
+  "name": "Paris Institute for Advanced Study",
+  "country": "FR"
+ },
+ "999993565": {
+  "name": "French Agricultural Research Centre for International Development (CIRAD)",
+  "country": "FR"
+ },
+ "999520496": {
+  "name": "International Agency for Research on Cancer (IARC)",
+  "country": "FR"
+ },
+ "999599163": {
+  "name": "French Space Agency (CNES)",
+  "country": "FR"
+ },
+ "897428093": {
+  "name": "Université Côte d’Azur Foundation",
+  "country": "FR"
+ },
+ "999957481": {
+  "name": "Large Heavy Ion National Accelerator (GANIL)",
+  "country": "FR"
+ },
+ "999993371": {
+  "name": "IFP Energies nouvelles",
+  "country": "FR"
+ },
+ "999594216": {
+  "name": "Institute for Research and Coordination in Acoustics/Music (IRCAM)",
+  "country": "FR"
+ },
+ "999497119": {
+  "name": "French Institute for Demographic Studies (INED)",
+  "country": "FR"
+ },
+ "999646111": {
+  "name": "National Institute of Geographic and Forest Information (IGN)",
+  "country": "FR"
+ },
+ "999578890": {
+  "name": "Météo-France",
+  "country": "FR"
+ },
+ "987104011": {
+  "name": "Maison des Sciences de l’Homme Ange-Guépin, Nantes",
+  "country": "FR"
+ },
+ "999994438": {
+  "name": "French Aerospace Lab (ONERA)",
+  "country": "FR"
+ },
+ "991661459": {
+  "name": "French Network of Institutes for Advanced Study",
+  "country": "FR"
+ },
+ "998721507": {
+  "name": "SOLEIL Synchrotron",
+  "country": "FR"
+ },
+ "996480322": {
+  "name": "Institut de Radioastronomie Millimétrique (IRAM)",
+  "country": "FR"
+ },
+ "954718427": {
+  "name": "CREATE Consortium",
+  "country": "IT"
+ },
+ "999991237": {
+  "name": "National Interuniversity Consortium of Materials Science and Technology (INSTM)",
+  "country": "IT"
+ },
+ "999625450": {
+  "name": "Fondazione Bruno Kessler",
+  "country": "IT"
+ },
+ "999419422": {
+  "name": "Euro-Mediterranean Center on Climate Change (CMCC)",
+  "country": "IT"
+ },
+ "999771144": {
+  "name": "Fondazione Eni Enrico Mattei",
+  "country": "IT"
+ },
+ "938798787": {
+  "name": "Fondazione Giangiacomo Feltrinelli",
+  "country": "IT"
+ },
+ "998645168": {
+  "name": "National Institute of Molecular Genetics (INGM)",
+  "country": "IT"
+ },
+ "997305889": {
+  "name": "Foundation for Advanced Biomedical Research, Padua",
+  "country": "IT"
+ },
+ "933814927": {
+  "name": "Ri.MED Foundation",
+  "country": "IT"
+ },
+ "998436424": {
+  "name": "Toscana Life Sciences Foundation",
+  "country": "IT"
+ },
+ "882554016": {
+  "name": "Biotecnopolo di Siena Foundation",
+  "country": "IT"
+ },
+ "999470444": {
+  "name": "International Centre for Genetic Engineering and Biotechnology (ICGEB)",
+  "country": "IT"
+ },
+ "999661146": {
+  "name": "Mario Negri Institute for Pharmacological Research",
+  "country": "IT"
+ },
+ "999953116": {
+  "name": "ISI Foundation, Turin",
+  "country": "IT"
+ },
+ "999418549": {
+  "name": "Joint Institute for VLBI (JIVE)",
+  "country": "NL"
+ },
+ "998279769": {
+  "name": "KWR Water Research Institute",
+  "country": "NL"
+ },
+ "999988909": {
+  "name": "Netherlands Organisation for Applied Scientific Research (TNO)",
+  "country": "NL"
+ },
+ "998530320": {
+  "name": "Biomedical Primate Research Centre (BPRC)",
+  "country": "NL"
+ },
+ "999603043": {
+  "name": "Naturalis Biodiversity Center",
+  "country": "NL"
+ },
+ "997901663": {
+  "name": "SRON Space Research Organisation Netherlands",
+  "country": "NL"
+ },
+ "880282373": {
+  "name": "Stichting STUIM",
+  "country": "NL"
+ },
+ "868280466": {
+  "name": "National Museum of Antiquities, Leiden",
+  "country": "NL"
+ },
+ "892844164": {
+  "name": "BIOPOLIS Association",
+  "country": "PT"
+ },
+ "998213324": {
+  "name": "Centre for Astrophysics of the University of Porto (CAUP)",
+  "country": "PT"
+ },
+ "998200617": {
+  "name": "Center for Neuroscience and Cell Biology (CNC), Coimbra",
+  "country": "PT"
+ },
+ "942259456": {
+  "name": "Centre for Research in Anthropology (CRIA)",
+  "country": "PT"
+ },
+ "997223536": {
+  "name": "Interdisciplinary Centre of Marine and Environmental Research (CIIMAR)",
+  "country": "PT"
+ },
+ "996840968": {
+  "name": "INEGI – Institute of Science and Innovation in Mechanical and Industrial Engineering",
+  "country": "PT"
+ },
+ "999613325": {
+  "name": "INESC-ID, Lisbon",
+  "country": "PT"
+ },
+ "998133590": {
+  "name": "INESC Microsystems and Nanotechnologies (INESC MN)",
+  "country": "PT"
+ },
+ "999661534": {
+  "name": "Laboratory of Instrumentation and Experimental Particle Physics (LIP)",
+  "country": "PT"
+ },
+ "959077801": {
+  "name": "REQUIMTE",
+  "country": "PT"
+ },
+ "998279187": {
+  "name": "Armagh Observatory and Planetarium",
+  "country": "UK"
+ },
+ "998475612": {
+  "name": "Diamond Light Source",
+  "country": "UK"
+ },
+ "987496085": {
+  "name": "Earlham Institute",
+  "country": "UK"
+ },
+ "999916741": {
+  "name": "European Centre for Medium-Range Weather Forecasts (ECMWF)",
+  "country": "UK"
+ },
+ "999642037": {
+  "name": "Natural History Museum, London",
+  "country": "UK"
+ },
+ "999456185": {
+  "name": "Quadram Institute",
+  "country": "UK"
+ },
+ "935186313": {
+  "name": "SKA Observatory",
+  "country": "UK"
+ },
+ "999643395": {
+  "name": "British Library",
+  "country": "UK"
+ },
+ "995999978": {
+  "name": "British Institute in Eastern Africa",
+  "country": "UK"
  }
 }

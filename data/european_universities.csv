@@ -306,6 +306,7 @@ rank,university,country,erc_grants,StG,CoG,AdG,SyG,grants_2016_2026
 282,University of Technology Nuremberg (UTN),DE,5,5,0,0,0,5
 282,University of Versailles Saint-Quentin (UVSQ),FR,5,1,0,2,2,3
 307,Brno University of Technology,CZ,4,3,0,0,1,4
+307,CentraleSupélec,FR,4,2,1,1,0,2
 307,Chemnitz University of Technology,DE,4,1,2,1,0,4
 307,Czech Technical University in Prague,CZ,4,1,1,2,0,2
 307,Dublin City University,IE,4,2,1,0,1,3
@@ -337,44 +338,210 @@ rank,university,country,erc_grants,StG,CoG,AdG,SyG,grants_2016_2026
 307,University of Surrey,UK,4,0,1,2,1,1
 307,University of Veterinary Medicine Vienna,AT,4,2,0,2,0,0
 307,École normale supérieure Paris-Saclay,FR,4,0,1,3,0,3
-339,Aberystwyth University,UK,3,1,0,2,0,0
-339,Bangor University,UK,3,3,0,0,0,2
-339,Grenoble INP,FR,3,1,1,1,0,1
-339,Hertie School,DE,3,3,0,0,0,2
-339,"Institute of Cancer Research, London",UK,3,1,0,2,0,1
-339,Liverpool John Moores University,UK,3,0,3,0,0,2
-339,Lucian Blaga University of Sibiu,RO,3,1,1,1,0,3
-339,Medical University of Graz,AT,3,1,1,1,0,3
-339,Miguel Hernández University of Elche,ES,3,2,1,0,0,2
-339,"National Museum of Natural History, Paris (MNHN)",FR,3,1,1,1,0,1
-339,"Nicolaus Copernicus University, Toruń",PL,3,2,0,0,1,3
-339,Palacký University Olomouc,CZ,3,0,2,1,0,2
-339,Paris 8 University,FR,3,0,0,3,0,3
-339,Paris Observatory,FR,3,0,0,1,2,1
-339,Paris-Est Créteil University,FR,3,2,1,0,0,3
-339,Rey Juan Carlos University,ES,3,2,1,0,0,1
-339,Tallinn University,EE,3,3,0,0,0,3
-339,The Open University,UK,3,0,0,3,0,1
-339,University for Continuing Education Krems,AT,3,2,1,0,0,3
-339,University of Bari,IT,3,1,0,1,1,3
-339,University of Brescia,IT,3,1,1,1,0,3
-339,University of Caen Normandy,FR,3,1,1,1,0,2
-339,University of Castilla-La Mancha,ES,3,1,1,0,1,2
-339,University of Crete,GR,3,2,1,0,0,1
-339,University of Erfurt,DE,3,1,0,2,0,1
-339,University of Gdańsk,PL,3,2,0,1,0,2
-339,University of Greifswald,DE,3,3,0,0,0,1
-339,University of Huddersfield,UK,3,0,1,2,0,2
-339,University of Klagenfurt,AT,3,1,2,0,0,2
-339,University of La Laguna,ES,3,1,2,0,0,1
-339,University of Latvia,LV,3,0,1,1,1,2
-339,University of Lübeck,DE,3,0,2,0,1,1
-339,University of Siena,IT,3,0,0,1,2,2
-339,University of Udine,IT,3,1,0,2,0,1
-339,Vienna University of Economics and Business (WU),AT,3,1,2,0,0,3
-339,Warsaw University of Technology,PL,3,2,0,1,0,3
-339,Wrocław University of Science and Technology,PL,3,2,1,0,0,3
-339,École Centrale de Nantes,FR,3,1,0,1,1,2
-377,Athens University of Economics and Business (AUEB),GR,2,1,0,0,1,1
-377,University of Ioannina,GR,2,1,0,0,1,1
+340,Aberystwyth University,UK,3,1,0,2,0,0
+340,Bangor University,UK,3,3,0,0,0,2
+340,Clermont Auvergne University,FR,3,2,1,0,0,1
+340,Grenoble INP,FR,3,1,1,1,0,1
+340,Hertie School,DE,3,3,0,0,0,2
+340,"Institute of Cancer Research, London",UK,3,1,0,2,0,1
+340,Liverpool John Moores University,UK,3,0,3,0,0,2
+340,Lucian Blaga University of Sibiu,RO,3,1,1,1,0,3
+340,Medical University of Graz,AT,3,1,1,1,0,3
+340,Miguel Hernández University of Elche,ES,3,2,1,0,0,2
+340,"National Museum of Natural History, Paris (MNHN)",FR,3,1,1,1,0,1
+340,"Nicolaus Copernicus University, Toruń",PL,3,2,0,0,1,3
+340,Palacký University Olomouc,CZ,3,0,2,1,0,2
+340,Paris 8 University,FR,3,0,0,3,0,3
+340,Paris Observatory,FR,3,0,0,1,2,1
+340,Paris-Est Créteil University,FR,3,2,1,0,0,3
+340,Rey Juan Carlos University,ES,3,2,1,0,0,1
+340,Tallinn University,EE,3,3,0,0,0,3
+340,The Open University,UK,3,0,0,3,0,1
+340,University for Continuing Education Krems,AT,3,2,1,0,0,3
+340,University of Bari,IT,3,1,0,1,1,3
+340,University of Brescia,IT,3,1,1,1,0,3
+340,University of Caen Normandy,FR,3,1,1,1,0,2
+340,University of Castilla-La Mancha,ES,3,1,1,0,1,2
+340,University of Crete,GR,3,2,1,0,0,1
+340,University of Erfurt,DE,3,1,0,2,0,1
+340,University of Gdańsk,PL,3,2,0,1,0,2
+340,University of Greifswald,DE,3,3,0,0,0,1
+340,University of Huddersfield,UK,3,0,1,2,0,2
+340,University of Klagenfurt,AT,3,1,2,0,0,2
+340,University of La Laguna,ES,3,1,2,0,0,1
+340,University of Latvia,LV,3,0,1,1,1,2
+340,University of Lübeck,DE,3,0,2,0,1,1
+340,University of Rijeka,HR,3,1,1,1,0,2
+340,University of Siena,IT,3,0,0,1,2,2
+340,University of Udine,IT,3,1,0,2,0,1
+340,Vienna University of Economics and Business (WU),AT,3,1,2,0,0,3
+340,Warsaw University of Technology,PL,3,2,0,1,0,3
+340,Wrocław University of Science and Technology,PL,3,2,1,0,0,3
+340,École Centrale de Nantes,FR,3,1,0,1,1,2
+380,AGH University of Krakow,PL,2,1,1,0,0,2
+380,Aga Khan University (UK),UK,2,0,1,1,0,2
+380,Aston University,UK,2,0,1,1,0,0
+380,Athens University of Economics and Business (AUEB),GR,2,1,0,0,1,1
+380,BI Norwegian Business School,NO,2,1,0,1,0,2
+380,Campus Bio-Medico University of Rome,IT,2,1,1,0,0,1
+380,Catholic University of Portugal,PT,2,0,2,0,0,2
+380,Chimie ParisTech,FR,2,0,1,1,0,1
+380,"City St George’s, University of London",UK,2,0,0,2,0,0
+380,"Constructor University, Bremen",DE,2,1,0,0,1,1
+380,ESSEC Business School,FR,2,1,1,0,0,2
+380,Estonian University of Life Sciences,EE,2,0,0,2,0,1
+380,IE University,ES,2,1,1,0,0,2
+380,Iscte – University Institute of Lisbon,PT,2,2,0,0,0,2
+380,Istanbul Technical University,TR,2,2,0,0,0,2
+380,"MF Norwegian School of Theology, Religion and Society",NO,2,1,1,0,0,2
+380,National University of Distance Education (UNED),ES,2,1,0,1,0,1
+380,Northeastern University London,UK,2,0,1,1,0,2
+380,Nottingham Trent University,UK,2,0,2,0,0,2
+380,Paul-Valéry University of Montpellier,FR,2,0,0,2,0,1
+380,Politehnica University of Bucharest,RO,2,2,0,0,0,2
+380,Polytechnic University of Bari,IT,2,2,0,0,0,2
+380,Rovira i Virgili University,ES,2,1,0,0,1,2
+380,Sofia University “St. Kliment Ohridski”,BG,2,0,0,2,0,1
+380,Stockholm School of Economics,SE,2,1,0,1,0,2
+380,Tallinn University of Technology,EE,2,1,0,1,0,1
+380,Technische Universität Ilmenau,DE,2,1,0,1,0,1
+380,The Cyprus Institute,CY,2,1,0,1,0,1
+380,"Universitat Jaume I, Castellón",ES,2,1,1,0,0,2
+380,University of Bradford,UK,2,0,0,1,1,1
+380,University of Bucharest,RO,2,2,0,0,0,1
+380,University of Burgos,ES,2,1,0,1,0,2
+380,University of Cagliari,IT,2,0,2,0,0,1
+380,University of Chieti-Pescara “G. d’Annunzio”,IT,2,0,0,1,1,2
+380,University of Ferrara,IT,2,2,0,0,0,2
+380,University of Greenwich,UK,2,1,1,0,0,1
+380,University of Hohenheim,DE,2,1,0,0,1,2
+380,University of Insubria,IT,2,1,1,0,0,2
+380,University of Ioannina,GR,2,1,0,0,1,1
+380,University of Lancashire,UK,2,1,0,1,0,0
+380,University of Lucerne,CH,2,1,1,0,0,2
+380,University of Malta,MT,2,1,1,0,0,1
+380,University of Pardubice,CZ,2,1,0,1,0,1
+380,University of St. Gallen,CH,2,1,1,0,0,2
+380,University of Stavanger,NO,2,1,0,1,0,2
+380,University of Stirling,UK,2,1,1,0,0,0
+380,University of Westminster,UK,2,2,0,0,0,0
+380,University of Zagreb,HR,2,1,0,0,1,1
+380,University of Łódź,PL,2,1,0,1,0,2
+380,Åbo Akademi University,FI,2,0,1,0,1,2
+430,Barcelona Institute of International Studies (IBEI),ES,1,0,1,0,0,1
+430,Barcelona School of Economics,ES,1,1,0,0,0,1
+430,Bauhaus-Universität Weimar,DE,1,0,1,0,0,0
+430,Bordeaux INP,FR,1,0,0,1,0,1
+430,Bordeaux Montaigne University,FR,1,1,0,0,0,1
+430,Boğaziçi University,TR,1,0,1,0,0,1
+430,Catholic University of Murcia (UCAM),ES,1,1,0,0,0,1
+430,Centrale Lille Institut,FR,1,0,0,0,1,1
+430,Comenius University Bratislava,SK,1,1,0,0,0,1
+430,Comillas Pontifical University,ES,1,0,0,0,1,1
+430,Conservatoire national des arts et métiers (Cnam),FR,1,1,0,0,0,0
+430,Cranfield University,UK,1,1,0,0,0,1
+430,Cyprus University of Technology,CY,1,0,1,0,0,0
+430,Czech University of Life Sciences Prague,CZ,1,0,1,0,0,1
+430,De Montfort University,UK,1,0,0,0,1,1
 430,Democritus University of Thrace,GR,1,0,1,0,0,1
+430,ENSTA Paris,FR,1,0,1,0,0,1
+430,EPITA,FR,1,0,0,0,1,1
+430,Erciyes University,TR,1,0,1,0,0,1
+430,Film University Babelsberg Konrad Wolf,DE,1,1,0,0,0,1
+430,Frankfurt School of Finance & Management,DE,1,1,0,0,0,1
+430,Free University of Bozen-Bolzano,IT,1,0,1,0,0,1
+430,"HAWK University of Applied Sciences and Arts, Hildesheim/Holzminden/Göttingen",DE,1,0,0,1,0,1
+430,Hamburg University of Technology,DE,1,1,0,0,0,1
+430,Hanken School of Economics,FI,1,1,0,0,0,1
+430,"Helmut Schmidt University, Hamburg",DE,1,1,0,0,0,1
+430,INSA Rennes,FR,1,0,1,0,0,1
+430,ISAE-SUPAERO,FR,1,0,1,0,0,1
+430,"Institut Químic de Sarrià (IQS), Ramon Llull University",ES,1,1,0,0,0,1
+430,Interdisciplinary Transformation University Austria (IT:U),AT,1,1,0,0,0,1
+430,Istanbul Bilgi University,TR,1,0,0,1,0,1
+430,Iuav University of Venice,IT,1,1,0,0,0,0
+430,"JUNIA, Lille",FR,1,1,0,0,0,0
+430,Keele University,UK,1,1,0,0,0,0
+430,Kingston University London,UK,1,0,1,0,0,0
+430,Kristiania University of Applied Sciences,NO,1,0,1,0,0,1
+430,Lucerne University of Applied Sciences and Arts,CH,1,1,0,0,0,1
+430,Lumière University Lyon 2,FR,1,1,0,0,0,1
+430,Malmö University,SE,1,1,0,0,0,1
+430,Manchester Metropolitan University,UK,1,1,0,0,0,1
+430,Marche Polytechnic University,IT,1,1,0,0,0,0
+430,"Marie and Louis Pasteur University, Besançon",FR,1,1,0,0,0,1
+430,Munster Technological University (Cork),IE,1,1,0,0,0,0
+430,National Institute for Oriental Languages and Civilizations (INALCO),FR,1,0,0,1,0,1
+430,"National University of Political Studies and Public Administration (SNSPA), Bucharest",RO,1,0,1,0,0,1
+430,New Bulgarian University,BG,1,0,0,1,0,0
+430,Nord University,NO,1,0,1,0,0,0
+430,Northumbria University,UK,1,1,0,0,0,1
+430,Open University of Catalonia (UOC),ES,1,1,0,0,0,1
+430,Oxford Brookes University,UK,1,1,0,0,0,0
+430,"Porto School of Engineering (ISEP), Polytechnic of Porto",PT,1,1,0,0,0,0
+430,Poznań University of Technology,PL,1,1,0,0,0,1
+430,Rennes 2 University,FR,1,0,0,1,0,1
+430,Reykjavik University,IS,1,0,1,0,0,0
+430,Roskilde University,DK,1,1,0,0,0,1
+430,"Royal Danish Academy – Architecture, Design, Conservation",DK,1,0,0,1,0,1
+430,Semmelweis University,HU,1,1,0,0,0,0
+430,Sorbonne Nouvelle University,FR,1,0,0,1,0,1
+430,Sorbonne Paris North University,FR,1,0,0,0,1,1
+430,South East Technological University (Waterford),IE,1,1,0,0,0,0
+430,Södertörn University,SE,1,0,0,0,1,1
+430,TU Bergakademie Freiberg,DE,1,1,0,0,0,0
+430,Technical University of Cartagena,ES,1,0,0,0,1,1
+430,Toulouse Capitole University,FR,1,0,0,0,1,1
+430,Toulouse INP,FR,1,0,0,0,1,1
+430,UniDistance Suisse,CH,1,0,1,0,0,1
+430,University School for Advanced Studies IUSS Pavia,IT,1,0,1,0,0,1
+430,University of Agder,NO,1,0,0,0,1,1
+430,University of Angers,FR,1,1,0,0,0,1
+430,University of Applied Arts Vienna,AT,1,1,0,0,0,1
+430,University of Applied Sciences and Arts of Southern Switzerland (SUPSI),CH,1,1,0,0,0,0
+430,University of Arts Linz,AT,1,0,1,0,0,1
+430,University of Białystok,PL,1,0,0,0,1,1
+430,University of Camerino,IT,1,1,0,0,0,0
+430,University of Catania,IT,1,1,0,0,0,0
+430,"University of Chemistry and Technology, Prague",CZ,1,1,0,0,0,0
+430,University of Córdoba,ES,1,0,0,1,0,1
+430,University of East London,UK,1,1,0,0,0,1
+430,University of Eastern Piedmont,IT,1,1,0,0,0,0
+430,University of Haute-Alsace,FR,1,1,0,0,0,1
+430,University of Hertfordshire,UK,1,0,0,1,0,0
+430,University of Hull,UK,1,0,1,0,0,1
+430,University of Inland Norway,NO,1,1,0,0,0,1
+430,University of Las Palmas de Gran Canaria,ES,1,1,0,0,0,1
+430,University of Lincoln,UK,1,0,1,0,0,1
+430,University of Lleida,ES,1,0,0,1,0,0
+430,University of L’Aquila,IT,1,1,0,0,0,0
+430,University of Messina,IT,1,0,0,0,1,1
+430,University of Music and Performing Arts Vienna,AT,1,1,0,0,0,1
+430,University of Pau and the Adour Region,FR,1,0,0,1,0,0
+430,University of Primorska,SI,1,0,1,0,0,1
+430,University of Reims Champagne-Ardenne,FR,1,0,0,1,0,1
+430,University of Salento,IT,1,1,0,0,0,0
+430,University of Split,HR,1,1,0,0,0,1
+430,University of Szczecin,PL,1,1,0,0,0,1
+430,University of Teramo,IT,1,1,0,0,0,0
+430,University of Toulouse – Jean Jaurès,FR,1,0,0,1,0,1
+430,University of Tours,FR,1,0,0,1,0,1
+430,University of Valladolid,ES,1,0,0,0,1,0
+430,University of Veterinary Medicine Hannover,DE,1,1,0,0,0,1
+430,"University of Western Brittany, Brest",FR,1,0,1,0,0,1
+430,University of Wrocław,PL,1,0,0,1,0,1
+430,University of the Balearic Islands,ES,1,0,1,0,0,1
+430,University of the Bundeswehr Munich,DE,1,0,1,0,0,1
+430,University of the Littoral Opal Coast,FR,1,0,1,0,0,1
+430,Valencian International University (VIU),ES,1,0,0,0,1,1
+430,Warsaw University of Life Sciences (SGGW),PL,1,1,0,0,0,1
+430,Witten/Herdecke University,DE,1,1,0,0,0,1
+430,Zeppelin University,DE,1,0,1,0,0,1
+430,Zurich University of Applied Sciences (ZHAW),CH,1,1,0,0,0,1
+430,Zuyd University of Applied Sciences,NL,1,1,0,0,0,0
+430,"École Centrale Méditerranée, Marseille",FR,1,0,0,1,0,1
+430,École Centrale de Lyon,FR,1,0,1,0,0,0
+430,École nationale des chartes,FR,1,1,0,0,0,1
+430,École normale supérieure de Rennes,FR,1,0,1,0,0,1
+430,Óbuda University,HU,1,1,0,0,0,0
+430,Örebro University,SE,1,0,0,0,1,1

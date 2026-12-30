@@ -16,9 +16,9 @@ URL = "https://cordis.europa.eu/data/cordis-%sprojects-csv.zip"
 TYPES = ("StG", "CoG", "AdG", "SyG")
 TOP = 300
 TOP_CENTERS = 100
-POOL = 3        # a university needs this many grants since 2007 to be listed; every Greek one is kept for the national ranking
+POOL = 1        # every host with at least one grant since 2007 is in its national ranking, in every country
 DECADE = 10     # "past ten years" = the latest call year and the ten before it
-OUTSIDE = {"US", "AU", "CA", "NZ", "ZA"}   # not ranked
+OUTSIDE = {"US", "AU", "CA", "NZ", "ZA", "BR", "CL", "GH", "IN", "JP", "KE", "KR", "MG", "NA", "SG", "TZ", "UG"}   # not in the EU or associated with the ERC: partners in Synergy grants, not ranked
 csv.field_size_limit(10 ** 8)
 
 
@@ -193,7 +193,7 @@ def main():
         rows.sort(key=lambda r: (-r["total"], r["name"]))
         rank(rows, "total")
         rank(rows, "recent")
-        pool = [r for r in rows if r["total"] >= floor or r["country"] == "GR"]
+        pool = [r for r in rows if r["total"] >= floor]
         return pool, [[[x[3], x[4]] for x in r["list"]] for r in rows if r not in pool]
 
     open_hosts = [p for p in held if p not in skip and land.get(p) not in OUTSIDE]
@@ -205,7 +205,7 @@ def main():
     review += ["New research center, give it a name in config/centers.json, or list it in config/not_universities.json if it is a hospital: %s (%s), CORDIS %s, %d grants." % (r["name"], r["country"], r["id"], r["total"])
                for r in cpool if not r["known"]]
     review += ["Recorded as a company. If it is a research institute, add it to config/centers.json; if not, to config/not_universities.json: %s (%s), CORDIS %s, %d grants." % (name[p], land.get(p), p, len(held[p]))
-               for p in open_hosts if act.get(p) == "PRC" and len(held[p]) >= POOL and p not in centers and p not in unis]
+               for p in open_hosts if act.get(p) == "PRC" and len(held[p]) >= 3 and p not in centers and p not in unis]
     today = datetime.date.today()
     through = a.data_through or today.strftime("%B %Y")
     out = dict(updated=today.isoformat(), through=through, grants=len(grants), first=min(g["year"] for g in grants.values()), last=last, top_n=TOP, top_centers=TOP_CENTERS,

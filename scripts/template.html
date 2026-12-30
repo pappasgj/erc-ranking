@@ -141,7 +141,7 @@ footer p{margin:0 0 6px}
 <li><strong>Same institution:</strong> earlier names, merged universities and a host’s own schools or institutes are added together.</li>
 <li><strong>Universities:</strong> institutions that award degrees, in Europe and in countries associated with the ERC. The top 300 are listed.</li>
 <li><strong>Research centers:</strong> research organizations that CORDIS records as hosts of their own. The top 100 are listed. National organizations such as CNRS and Max Planck count as one, with all their institutes. University hospitals, other hospitals and companies are left out; cancer centers that mainly do research are included.</li>
-<li><strong>Ties and national rankings:</strong> ties share a rank, so slightly more than 300 or 100 are listed. National rankings go further down: they list hosts with at least three grants since 2007, and in Greece all with a grant.</li>
+<li><strong>Ties and national rankings:</strong> ties share a rank, so slightly more than 300 or 100 are listed. National rankings go further down: they list every university and research center with at least one grant since 2007.</li>
 <li><strong>Fields</strong> are the labels CORDIS gives each project, unchanged. They describe the topic, not the ERC panel. __TAGGED__ of grants have a label, fewer in the latest call year. A grant with several fields counts once in each.</li>
 <li><strong>Awardee names</strong> come from CORDIS and from the <a href="https://erc.europa.eu/support/document-library">official ERC winner lists</a>, matched by call and project. Where no name could be matched, the project name is shown. The host is the current one in CORDIS, so a winner may have moved from elsewhere.</li>
 <li><strong>Years</strong> are the years of the ERC calls. “Past ten years” moves forward by itself each year: it is the latest call year and the ten before it.</li>
@@ -183,7 +183,7 @@ footer p{margin:0 0 6px}
 var D=JSON.parse(document.getElementById('data').textContent),$=function(i){return document.getElementById(i)};
 var TEN=D.last-10,S={list:'europe',all:false,y0:D.first,y1:D.last,f:-1},open={};
 var T=['Starting','Consolidator','Advanced','Synergy'];
-var N={AT:'Austria',BE:'Belgium',CH:'Switzerland',CY:'Cyprus',CZ:'Czechia',DE:'Germany',DK:'Denmark',EE:'Estonia',ES:'Spain',FI:'Finland',FR:'France',HR:'Croatia',GR:'Greece',HU:'Hungary',IE:'Ireland',IL:'Israel',IS:'Iceland',LT:'Lithuania',LV:'Latvia',RO:'Romania',IT:'Italy',LU:'Luxembourg',NL:'Netherlands',NO:'Norway',PL:'Poland',PT:'Portugal',SE:'Sweden',SI:'Slovenia',TR:'Türkiye',UK:'United Kingdom'};
+var N={AT:'Austria',BG:'Bulgaria',MT:'Malta',RS:'Serbia',SK:'Slovakia',UA:'Ukraine',BE:'Belgium',CH:'Switzerland',CY:'Cyprus',CZ:'Czechia',DE:'Germany',DK:'Denmark',EE:'Estonia',ES:'Spain',FI:'Finland',FR:'France',HR:'Croatia',GR:'Greece',HU:'Hungary',IE:'Ireland',IL:'Israel',IS:'Iceland',LT:'Lithuania',LV:'Latvia',RO:'Romania',IT:'Italy',LU:'Luxembourg',NL:'Netherlands',NO:'Norway',PL:'Poland',PT:'Portugal',SE:'Sweden',SI:'Slovenia',TR:'Türkiye',UK:'United Kingdom'};
 var cn=function(c){return N[c]||c},nf=function(n){return n.toLocaleString('en-US')},pl=function(n,w){return nf(n)+' '+w+(n===1?'':'s')};
 var L={};[['europe',D.pool],['centers',D.centers]].forEach(function(x){L[x[0]]=x[1].map(function(r){return{name:r[0],country:r[1],list:r[2],kind:r[3]}})});
 var U=L.europe,W={europe:['University','university','universities','European universities'],centers:['Research center','research center','research centers','European research centers']},w=W.europe;

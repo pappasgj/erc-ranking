@@ -1527,5 +1527,669 @@
  "999865428": {
   "name": "University for Continuing Education Krems",
   "country": "AT"
+ },
+ "878967732": {
+  "name": "Interdisciplinary Transformation University Austria (IT:U)",
+  "country": "AT"
+ },
+ "999542321": {
+  "name": "University of Applied Arts Vienna",
+  "country": "AT"
+ },
+ "998777282": {
+  "name": "University of Arts Linz",
+  "country": "AT"
+ },
+ "958500457": {
+  "name": "University of Music and Performing Arts Vienna",
+  "country": "AT"
+ },
+ "998173069": {
+  "name": "New Bulgarian University",
+  "country": "BG"
+ },
+ "999887641": {
+  "name": "Sofia University “St. Kliment Ohridski”",
+  "country": "BG"
+ },
+ "998686781": {
+  "name": "Lucerne University of Applied Sciences and Arts",
+  "country": "CH"
+ },
+ "991795610": {
+  "name": "UniDistance Suisse",
+  "country": "CH"
+ },
+ "999587620": {
+  "name": "University of Applied Sciences and Arts of Southern Switzerland (SUPSI)",
+  "country": "CH"
+ },
+ "999861742": {
+  "name": "University of St. Gallen",
+  "country": "CH"
+ },
+ "987974004": {
+  "name": "University of Lucerne",
+  "country": "CH"
+ },
+ "998291506": {
+  "name": "Zurich University of Applied Sciences (ZHAW)",
+  "country": "CH"
+ },
+ "999597223": {
+  "name": "Cyprus University of Technology",
+  "country": "CY"
+ },
+ "965934440": {
+  "name": "The Cyprus Institute",
+  "country": "CY"
+ },
+ "999912570": {
+  "name": "Czech University of Life Sciences Prague",
+  "country": "CZ"
+ },
+ "999453663": {
+  "name": "University of Pardubice",
+  "country": "CZ"
+ },
+ "999867853": {
+  "name": "University of Chemistry and Technology, Prague",
+  "country": "CZ"
+ },
+ "999894722": {
+  "name": "Bauhaus-Universität Weimar",
+  "country": "DE"
+ },
+ "999897147": {
+  "name": "Constructor University, Bremen",
+  "country": "DE"
+ },
+ "893183276": {
+  "name": "Film University Babelsberg Konrad Wolf",
+  "country": "DE"
+ },
+ "998465718": {
+  "name": "Frankfurt School of Finance & Management",
+  "country": "DE"
+ },
+ "949641447": {
+  "name": "HAWK University of Applied Sciences and Arts, Hildesheim/Holzminden/Göttingen",
+  "country": "DE"
+ },
+ "983868285": {
+  "name": "Helmut Schmidt University, Hamburg",
+  "country": "DE"
+ },
+ "999854079": {
+  "name": "Witten/Herdecke University",
+  "country": "DE"
+ },
+ "999464430": {
+  "name": "University of Veterinary Medicine Hannover",
+  "country": "DE"
+ },
+ "999583934": {
+  "name": "TU Bergakademie Freiberg",
+  "country": "DE"
+ },
+ "999575204": {
+  "name": "Technische Universität Ilmenau",
+  "country": "DE"
+ },
+ "999838753": {
+  "name": "Hamburg University of Technology",
+  "country": "DE"
+ },
+ "999630009": {
+  "name": "University of the Bundeswehr Munich",
+  "country": "DE"
+ },
+ "999901900": {
+  "name": "University of Hohenheim",
+  "country": "DE"
+ },
+ "998210220": {
+  "name": "Zeppelin University",
+  "country": "DE"
+ },
+ "990942010": {
+  "name": "Royal Danish Academy – Architecture, Design, Conservation",
+  "country": "DK"
+ },
+ "999901803": {
+  "name": "Roskilde University",
+  "country": "DK"
+ },
+ "999857280": {
+  "name": "Estonian University of Life Sciences",
+  "country": "EE"
+ },
+ "999842536": {
+  "name": "Tallinn University of Technology",
+  "country": "EE"
+ },
+ "995992024": {
+  "name": "Open University of Catalonia (UOC)",
+  "country": "ES"
+ },
+ "954279017": {
+  "name": "Barcelona School of Economics",
+  "country": "ES"
+ },
+ "966400428": {
+  "name": "Catholic University of Murcia (UCAM)",
+  "country": "ES"
+ },
+ "988410019": {
+  "name": "IE University",
+  "country": "ES"
+ },
+ "998205952": {
+  "name": "Barcelona Institute of International Studies (IBEI)",
+  "country": "ES"
+ },
+ "998625865": {
+  "name": "Institut Químic de Sarrià (IQS), Ramon Llull University",
+  "country": "ES"
+ },
+ "998959642": {
+  "name": "University of Burgos",
+  "country": "ES"
+ },
+ "999872703": {
+  "name": "University of Córdoba",
+  "country": "ES"
+ },
+ "999929739": {
+  "name": "University of Las Palmas de Gran Canaria",
+  "country": "ES"
+ },
+ "999838559": {
+  "name": "University of Lleida",
+  "country": "ES"
+ },
+ "999862809": {
+  "name": "University of Valladolid",
+  "country": "ES"
+ },
+ "999863294": {
+  "name": "National University of Distance Education (UNED)",
+  "country": "ES"
+ },
+ "999828859": {
+  "name": "Technical University of Cartagena",
+  "country": "ES"
+ },
+ "999907817": {
+  "name": "Comillas Pontifical University",
+  "country": "ES"
+ },
+ "999846707": {
+  "name": "University of the Balearic Islands",
+  "country": "ES"
+ },
+ "919847606": {
+  "name": "Valencian International University (VIU)",
+  "country": "ES"
+ },
+ "999882985": {
+  "name": "Universitat Jaume I, Castellón",
+  "country": "ES"
+ },
+ "999880560": {
+  "name": "Rovira i Virgili University",
+  "country": "ES"
+ },
+ "999903355": {
+  "name": "Åbo Akademi University",
+  "country": "FI"
+ },
+ "986118976": {
+  "name": "Hanken School of Economics",
+  "country": "FI"
+ },
+ "986293091": {
+  "name": "ESSEC Business School",
+  "country": "FR"
+ },
+ "999878038": {
+  "name": "Centrale Lille Institut",
+  "country": "FR"
+ },
+ "933906883": {
+  "name": "CentraleSupélec",
+  "country": "FR"
+ },
+ "999645529": {
+  "name": "Conservatoire national des arts et métiers (Cnam)",
+  "country": "FR"
+ },
+ "999510311": {
+  "name": "École Centrale de Lyon",
+  "country": "FR"
+ },
+ "996648132": {
+  "name": "École Centrale Méditerranée, Marseille",
+  "country": "FR"
+ },
+ "943444408": {
+  "name": "École nationale des chartes",
+  "country": "FR"
+ },
+ "903730668": {
+  "name": "Chimie ParisTech",
+  "country": "FR"
+ },
+ "998265122": {
+  "name": "ENSTA Paris",
+  "country": "FR"
+ },
+ "944762056": {
+  "name": "École normale supérieure de Rennes",
+  "country": "FR"
+ },
+ "885698465": {
+  "name": "EPITA",
+  "country": "FR"
+ },
+ "970510415": {
+  "name": "National Institute for Oriental Languages and Civilizations (INALCO)",
+  "country": "FR"
+ },
+ "999611482": {
+  "name": "INSA Rennes",
+  "country": "FR"
+ },
+ "999836037": {
+  "name": "Toulouse INP",
+  "country": "FR"
+ },
+ "991798035": {
+  "name": "Bordeaux INP",
+  "country": "FR"
+ },
+ "999892491": {
+  "name": "ISAE-SUPAERO",
+  "country": "FR"
+ },
+ "999571712": {
+  "name": "JUNIA, Lille",
+  "country": "FR"
+ },
+ "996836312": {
+  "name": "Bordeaux Montaigne University",
+  "country": "FR"
+ },
+ "891878141": {
+  "name": "Clermont Auvergne University",
+  "country": "FR"
+ },
+ "999811011": {
+  "name": "University of Angers",
+  "country": "FR"
+ },
+ "999902676": {
+  "name": "University of Western Brittany, Brest",
+  "country": "FR"
+ },
+ "999861839": {
+  "name": "University of Haute-Alsace",
+  "country": "FR"
+ },
+ "999849811": {
+  "name": "University of Pau and the Adour Region",
+  "country": "FR"
+ },
+ "999888708": {
+  "name": "University of Reims Champagne-Ardenne",
+  "country": "FR"
+ },
+ "999867271": {
+  "name": "University of Tours",
+  "country": "FR"
+ },
+ "972682342": {
+  "name": "University of the Littoral Opal Coast",
+  "country": "FR"
+ },
+ "999855825": {
+  "name": "Lumière University Lyon 2",
+  "country": "FR"
+ },
+ "874634160": {
+  "name": "Marie and Louis Pasteur University, Besançon",
+  "country": "FR"
+ },
+ "999489941": {
+  "name": "Sorbonne Paris North University",
+  "country": "FR"
+ },
+ "999885119": {
+  "name": "Sorbonne Nouvelle University",
+  "country": "FR"
+ },
+ "999956220": {
+  "name": "Rennes 2 University",
+  "country": "FR"
+ },
+ "883736155": {
+  "name": "Toulouse Capitole University",
+  "country": "FR"
+ },
+ "999501096": {
+  "name": "University of Toulouse – Jean Jaurès",
+  "country": "FR"
+ },
+ "984247943": {
+  "name": "Paul-Valéry University of Montpellier",
+  "country": "FR"
+ },
+ "999558617": {
+  "name": "University of Zagreb",
+  "country": "HR"
+ },
+ "999862130": {
+  "name": "University of Rijeka",
+  "country": "HR"
+ },
+ "988690058": {
+  "name": "University of Split",
+  "country": "HR"
+ },
+ "986279123": {
+  "name": "Óbuda University",
+  "country": "HU"
+ },
+ "999860675": {
+  "name": "Semmelweis University",
+  "country": "HU"
+ },
+ "999595089": {
+  "name": "Munster Technological University (Cork)",
+  "country": "IE"
+ },
+ "999618660": {
+  "name": "South East Technological University (Waterford)",
+  "country": "IE"
+ },
+ "966834406": {
+  "name": "Reykjavik University",
+  "country": "IS"
+ },
+ "997963355": {
+  "name": "University School for Advanced Studies IUSS Pavia",
+  "country": "IT"
+ },
+ "999853982": {
+  "name": "Free University of Bozen-Bolzano",
+  "country": "IT"
+ },
+ "999431159": {
+  "name": "Polytechnic University of Bari",
+  "country": "IT"
+ },
+ "999440665": {
+  "name": "Campus Bio-Medico University of Rome",
+  "country": "IT"
+ },
+ "999905392": {
+  "name": "University of Eastern Piedmont",
+  "country": "IT"
+ },
+ "999859511": {
+  "name": "University of L’Aquila",
+  "country": "IT"
+ },
+ "999855243": {
+  "name": "University of Insubria",
+  "country": "IT"
+ },
+ "999841663": {
+  "name": "University of Cagliari",
+  "country": "IT"
+ },
+ "999845737": {
+  "name": "University of Camerino",
+  "country": "IT"
+ },
+ "999874061": {
+  "name": "University of Catania",
+  "country": "IT"
+ },
+ "999839626": {
+  "name": "University of Ferrara",
+  "country": "IT"
+ },
+ "999662601": {
+  "name": "University of Messina",
+  "country": "IT"
+ },
+ "998475709": {
+  "name": "University of Teramo",
+  "country": "IT"
+ },
+ "999866786": {
+  "name": "University of Chieti-Pescara “G. d’Annunzio”",
+  "country": "IT"
+ },
+ "999863585": {
+  "name": "University of Salento",
+  "country": "IT"
+ },
+ "998948293": {
+  "name": "Iuav University of Venice",
+  "country": "IT"
+ },
+ "999866689": {
+  "name": "Marche Polytechnic University",
+  "country": "IT"
+ },
+ "999887059": {
+  "name": "University of Malta",
+  "country": "MT"
+ },
+ "999416706": {
+  "name": "Zuyd University of Applied Sciences",
+  "country": "NL"
+ },
+ "896957352": {
+  "name": "Kristiania University of Applied Sciences",
+  "country": "NO"
+ },
+ "902765033": {
+  "name": "MF Norwegian School of Theology, Religion and Society",
+  "country": "NO"
+ },
+ "998222927": {
+  "name": "Nord University",
+  "country": "NO"
+ },
+ "986269617": {
+  "name": "BI Norwegian Business School",
+  "country": "NO"
+ },
+ "998822969": {
+  "name": "University of Agder",
+  "country": "NO"
+ },
+ "915857802": {
+  "name": "University of Inland Norway",
+  "country": "NO"
+ },
+ "998023689": {
+  "name": "University of Stavanger",
+  "country": "NO"
+ },
+ "999844573": {
+  "name": "AGH University of Krakow",
+  "country": "PL"
+ },
+ "999659691": {
+  "name": "Poznań University of Technology",
+  "country": "PL"
+ },
+ "999865137": {
+  "name": "Warsaw University of Life Sciences (SGGW)",
+  "country": "PL"
+ },
+ "999863488": {
+  "name": "University of Łódź",
+  "country": "PL"
+ },
+ "999851460": {
+  "name": "University of Szczecin",
+  "country": "PL"
+ },
+ "999847483": {
+  "name": "University of Białystok",
+  "country": "PL"
+ },
+ "999845155": {
+  "name": "University of Wrocław",
+  "country": "PL"
+ },
+ "999642813": {
+  "name": "Porto School of Engineering (ISEP), Polytechnic of Porto",
+  "country": "PT"
+ },
+ "999907623": {
+  "name": "Catholic University of Portugal",
+  "country": "PT"
+ },
+ "999872412": {
+  "name": "National University of Political Studies and Public Administration (SNSPA), Bucharest",
+  "country": "RO"
+ },
+ "999842342": {
+  "name": "Politehnica University of Bucharest",
+  "country": "RO"
+ },
+ "999603916": {
+  "name": "University of Bucharest",
+  "country": "RO"
+ },
+ "997205785": {
+  "name": "Stockholm School of Economics",
+  "country": "SE"
+ },
+ "999847192": {
+  "name": "Malmö University",
+  "country": "SE"
+ },
+ "999650088": {
+  "name": "Örebro University",
+  "country": "SE"
+ },
+ "998344080": {
+  "name": "Södertörn University",
+  "country": "SE"
+ },
+ "998802793": {
+  "name": "University of Primorska",
+  "country": "SI"
+ },
+ "999841566": {
+  "name": "Comenius University Bratislava",
+  "country": "SK"
+ },
+ "999882500": {
+  "name": "Boğaziçi University",
+  "country": "TR"
+ },
+ "996573830": {
+  "name": "Erciyes University",
+  "country": "TR"
+ },
+ "997830077": {
+  "name": "Istanbul Bilgi University",
+  "country": "TR"
+ },
+ "999866592": {
+  "name": "Istanbul Technical University",
+  "country": "TR"
+ },
+ "999896953": {
+  "name": "Aston University",
+  "country": "UK"
+ },
+ "999842730": {
+  "name": "City St George’s, University of London",
+  "country": "UK"
+ },
+ "999440762": {
+  "name": "Cranfield University",
+  "country": "UK"
+ },
+ "999847968": {
+  "name": "De Montfort University",
+  "country": "UK"
+ },
+ "999864652": {
+  "name": "Kingston University London",
+  "country": "UK"
+ },
+ "999867756": {
+  "name": "University of Greenwich",
+  "country": "UK"
+ },
+ "880344259": {
+  "name": "Northeastern University London",
+  "country": "UK"
+ },
+ "999446873": {
+  "name": "Oxford Brookes University",
+  "country": "UK"
+ },
+ "999847580": {
+  "name": "Manchester Metropolitan University",
+  "country": "UK"
+ },
+ "999824494": {
+  "name": "Nottingham Trent University",
+  "country": "UK"
+ },
+ "999911115": {
+  "name": "University of Hertfordshire",
+  "country": "UK"
+ },
+ "999876389": {
+  "name": "University of Stirling",
+  "country": "UK"
+ },
+ "999858250": {
+  "name": "University of Westminster",
+  "country": "UK"
+ },
+ "999899766": {
+  "name": "University of Bradford",
+  "country": "UK"
+ },
+ "999853594": {
+  "name": "University of East London",
+  "country": "UK"
+ },
+ "999903743": {
+  "name": "University of Hull",
+  "country": "UK"
+ },
+ "999862324": {
+  "name": "Keele University",
+  "country": "UK"
+ },
+ "999883858": {
+  "name": "University of Lancashire",
+  "country": "UK"
+ },
+ "999882694": {
+  "name": "University of Lincoln",
+  "country": "UK"
+ },
+ "999859705": {
+  "name": "Northumbria University",
+  "country": "UK"
+ },
+ "948314293": {
+  "name": "Aga Khan University (UK)",
+  "country": "UK"
  }
 }
