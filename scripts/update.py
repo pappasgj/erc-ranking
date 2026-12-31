@@ -206,16 +206,38 @@ def main():
                for r in cpool if not r["known"]]
     review += ["Recorded as a company. If it is a research institute, add it to config/centers.json; if not, to config/not_universities.json: %s (%s), CORDIS %s, %d grants." % (name[p], land.get(p), p, len(held[p]))
                for p in open_hosts if act.get(p) == "PRC" and len(held[p]) >= 3 and p not in centers and p not in unis]
+    # Countries: every grant counts once in each country with a host, hospitals and companies included.
+    # The country is the one CORDIS records for the host, even if the university has moved since (CEU: Hungary, not Austria).
+    nation, base = defaultdict(set), defaultdict(set)
+    for pid, org, nm, at, c in hosts:
+        c = {"EL": "GR"}.get(c, c) or land.get(merged.get(org, org), "")
+        if not c:
+            review.append("Host without a country: %s, CORDIS %s." % (nm, org))
+        elif c not in OUTSIDE:
+            nation[c].add(pid)
+    for r in pool + cpool:
+        base[r["country"]] |= held[r["id"]]
+    people_in = cfg("population.json")["people"]
+    review += ["No population for %s in config/population.json." % c for c in nation if c not in people_in and c != "UA"]
+    nations = [dict(country=c, total=len(g), recent=sum(grants[i]["year"] >= first_recent for i in g), population=people_in.get(c),
+                    per_million=round(len(g) / people_in[c] * 1e6, 1) if c in people_in else None) for c, g in nation.items()]
+    rank(nations, "total")
+    rank(nations, "per_million")
+    nations.sort(key=lambda r: (-r["total"], r["country"]))
+    other_grants = [[c, sorted([i, grants[i]["acronym"], TYPES.index(grants[i]["type"]), grants[i]["year"], sorted(grants[i].get("fields", ()))] for i in g)] for c, g in sorted((c, nation[c] - base[c]) for c in nation)]
+    not_there = {c: sorted(base[c] - nation[c]) for c in base if base[c] - nation[c]}
     today = datetime.date.today()
     through = a.data_through or today.strftime("%B %Y")
     out = dict(updated=today.isoformat(), through=through, grants=len(grants), first=min(g["year"] for g in grants.values()), last=last, top_n=TOP, top_centers=TOP_CENTERS,
-               pool=pool, centers=cpool, small_centers=csmall, field_names=field_names, tagged=sum("fields" in g for g in grants.values()), small=small)
+               pool=pool, centers=cpool, small_centers=csmall, nations=nations, other_grants=other_grants, not_there=not_there, field_names=field_names, tagged=sum("fields" in g for g in grants.values()), small=small)
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     json.dump(out, open(old_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     write_csv("european_universities.csv", ["rank", "university", "country", "erc_grants", *TYPES, "grants_%d_%d" % (first_recent, last)],
               [[r["total_rank"], r["name"], r["country"], r["total"], *[r["types"][t] for t in TYPES], r["recent"]] for r in pool])
     write_csv("european_research_centers.csv", ["rank", "research_center", "country", "kind", "erc_grants", *TYPES, "grants_%d_%d" % (first_recent, last)],
               [[r["total_rank"], r["name"], r["country"], r["kind"], r["total"], *[r["types"][t] for t in TYPES], r["recent"]] for r in cpool])
+    write_csv("countries.csv", ["rank_total", "country", "erc_grants", "population", "grants_per_million", "rank_per_million", "grants_%d_%d" % (first_recent, last)],
+              [[r["total_rank"], r["country"], r["total"], r["population"], r["per_million"], r["per_million_rank"], r["recent"]] for r in nations])
     with open(os.path.join(ROOT, "data", "review.md"), "w", encoding="utf-8") as f:
         f.write("# To check by hand (%s)\n\n" % today.isoformat() + ("".join("- %s\n" % x for x in review) or "Nothing new.\n"))
     print("%d grants, %d universities and %d research centers listed, %d items to review" % (len(grants), len(top), sum(r["total_rank"] <= TOP_CENTERS for r in cpool), len(review)))

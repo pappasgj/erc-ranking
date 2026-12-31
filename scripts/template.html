@@ -43,6 +43,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 .yrs i{font-style:normal;color:var(--soft);font-size:16px}
 .under{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 28px;margin-top:6px}
 .quick{display:flex;gap:24px}
+.quick[hidden]{display:none}
+.bar.two{grid-template-columns:minmax(0,420px) auto 1fr}
+.bar.two>:nth-child(2){padding-left:0;border-left:0}
 .quick button{min-height:44px;padding:0;border:0;background:none;font-size:16px;color:#195cb4}
 .quick button:hover{text-decoration:underline;text-underline-offset:4px}
 .quick button[aria-pressed=true]{color:var(--ink);font-weight:600}
@@ -97,7 +100,7 @@ h2{margin:0 0 8px;font-size:clamp(26px,4vw,34px);line-height:1.15;font-weight:75
 footer{background:var(--ink);color:#c9d6e6;padding:26px 0 34px;font-size:16px}
 footer a{color:#fff}
 footer p{margin:0 0 6px}
-@media (max-width:620px){header{padding:26px 0 24px}.tabs{gap:24px}.bar{grid-template-columns:1fr 1fr}.bar>:nth-child(n){padding:12px 0 8px 16px}.bar>:nth-child(odd){padding-left:0;padding-right:16px;border-left:0}.bar>:nth-child(n+3){border-top:1px solid var(--rule)}.yrs div{gap:6px}.yrs select{width:60px;padding-right:16px}.r{width:44px}.v{width:62px;font-size:17px}th,th.v{font-size:14px}.d td{padding:16px 14px 18px}.method{margin-top:40px;padding:36px 0 24px}.method section{display:block}.method h3{margin-bottom:8px}#ask{padding-top:18px}.note{font-size:16px}}
+@media (max-width:620px){header{padding:26px 0 24px}.tabs{gap:18px}.tabs button{font-size:18px;white-space:nowrap}.bar.two{grid-template-columns:1fr 1fr}.bar.two>:nth-child(2){padding-left:0;padding-right:16px;border:0}.bar.two>:nth-child(3){padding:12px 0 8px 16px;border-left:1px solid var(--rule);border-top:0}.bar{grid-template-columns:1fr 1fr}.bar>:nth-child(n){padding:12px 0 8px 16px}.bar>:nth-child(odd){padding-left:0;padding-right:16px;border-left:0}.bar>:nth-child(n+3){border-top:1px solid var(--rule)}.yrs div{gap:6px}.yrs select{width:60px;padding-right:16px}.r{width:44px}.v{width:62px;font-size:17px}th,th.v{font-size:14px}.d td{padding:16px 14px 18px}.method{margin-top:40px;padding:36px 0 24px}.method section{display:block}.method h3{margin-bottom:8px}#ask{padding-top:18px}.note{font-size:16px}}
 </style>
 </head>
 <body>
@@ -107,21 +110,22 @@ footer p{margin:0 0 6px}
 </div></header>
 <main>
 <section class="wrap" id="ask" aria-label="Ranking">
-<div class="tabs" role="group" aria-label="Ranking"><button data-l="europe">Universities</button><button data-l="centers">Research centers</button></div>
+<div class="tabs" role="group" aria-label="Ranking"><button data-l="europe">Universities</button><button data-l="centers">Research centers</button><button data-l="countries">Countries</button></div>
 <div class="bar">
-<label><span>Country</span><select id="c"></select></label>
+<label id="cl"><span>Country</span><select id="c"></select></label>
 <label><span>Field</span><select id="f"></select></label>
 <div class="yrs" role="group" aria-label="Years"><span>Years</span><div><select id="y0" aria-label="From year"></select><i>to</i><select id="y1" aria-label="To year"></select></div></div>
-<label class="find"><span id="ql">University</span><input id="q" type="search" placeholder="Search by name"></label>
+<label class="find" id="fl"><span id="ql">University</span><input id="q" type="search" placeholder="Search by name"></label>
 </div>
 <div class="under">
+<div class="quick" id="nq" role="group" aria-label="Rank by" hidden><button data-n="0">Total grants</button><button data-n="1">Grants per million people</button></div>
 <div class="quick" role="group" aria-label="Years"><button data-y="all">Since __FIRST__</button><button data-y="ten">Past ten years</button></div>
 </div>
 <p class="note" id="about"></p>
 <div id="cmp" hidden></div>
 <p class="hide" id="count" aria-live="polite"></p>
 <h2 class="hide" id="title"></h2>
-<table><thead><tr><th class="r">Rank</th><th id="h">University</th><th class="v on">Grants</th></tr></thead><tbody id="rows"></tbody></table>
+<table><thead><tr><th class="r">Rank</th><th id="h">University</th><th class="v on" id="vh">Grants</th></tr></thead><tbody id="rows"></tbody></table>
 <p id="none" hidden></p>
 <button id="more" hidden></button>
 <noscript><p>The rankings need JavaScript to show here. The same numbers are in the <a href="data/european_universities.csv">university</a> and <a href="data/european_research_centers.csv">research center</a> files.</p></noscript>
@@ -135,7 +139,8 @@ footer p{margin:0 0 6px}
 <ul>
 <li><strong>Included:</strong> Starting, Consolidator, Advanced and Synergy grants since the 2007 call, __GRANTS__ in all. Proof of Concept grants are left out.</li>
 <li><strong>Grants, not people:</strong> if one person wins a Starting and later an Advanced grant, that is two grants.</li>
-<li><strong>Two rankings:</strong> universities and research centers are ranked separately. They differ in size and role, and some research centers are national organizations with institutes across a country.</li>
+<li><strong>Countries:</strong> a grant counts for every country with a host, once per country. The country is the one CORDIS records, so the grants Central European University won in Budapest count for Hungary. Hospitals and companies are included here. Grants per million people use the population today: Eurostat for January 2025, the Office for National Statistics for the UK and the Central Bureau of Statistics for Israel. Small countries can move a lot with a few grants. Ukraine has no current figure.</li>
+<li><strong>Universities and research centers</strong> are ranked separately. They differ in size and role, and some research centers are national organizations with institutes across a country.</li>
 <li><strong>One official host:</strong> a grant counts only for the host institution recorded in <a href="https://cordis.europa.eu/">CORDIS</a>. Grants held by a research center (FORTH), a separate university hospital or a linked institute (ICCS at NTUA) do not count for the university, even if the winner teaches there. They do count for the research center.</li>
 <li><strong>Synergy grants</strong> have several hosts and count once for each.</li>
 <li><strong>Same institution:</strong> earlier names, merged universities and a host’s own schools or institutes are added together.</li>
@@ -152,7 +157,7 @@ footer p{margin:0 0 6px}
 <h3>Known gaps</h3>
 <div>
 <ul>
-<li>UK and Swiss hosts are undercounted: most of their grants from the 2021–23 calls (Switzerland to 2024) were paid nationally. Swiss numbers are also low for 2014. This matters more in the past-ten-years ranking.</li>
+<li>UK and Swiss hosts, and both countries, are undercounted: most of their grants from the 2021–23 calls (Switzerland to 2024) were paid nationally. Swiss numbers are also low for 2014. This matters more in the past-ten-years ranking.</li>
 <li>Advanced and Consolidator grants from the latest call year may not be in CORDIS yet.</li>
 <li>Many winners in French universities are hosted by CNRS or Inserm.</li>
 <li>Grants that ended early are included.</li>
@@ -171,7 +176,7 @@ footer p{margin:0 0 6px}
 <h3>Data</h3>
 <div>
 <p>Grants come from <a href="https://cordis.europa.eu/">CORDIS</a> and are refreshed every three months.</p>
-<p>Download: <a href="data/european_universities.csv">universities</a>, <a href="data/european_research_centers.csv">research centers</a>.</p>
+<p>Download: <a href="data/european_universities.csv">universities</a>, <a href="data/european_research_centers.csv">research centers</a>, <a href="data/countries.csv">countries</a>.</p>
 </div>
 </section>
 </div></section>
@@ -186,10 +191,13 @@ var T=['Starting','Consolidator','Advanced','Synergy'];
 var N={AT:'Austria',BG:'Bulgaria',MT:'Malta',RS:'Serbia',SK:'Slovakia',UA:'Ukraine',BE:'Belgium',CH:'Switzerland',CY:'Cyprus',CZ:'Czechia',DE:'Germany',DK:'Denmark',EE:'Estonia',ES:'Spain',FI:'Finland',FR:'France',HR:'Croatia',GR:'Greece',HU:'Hungary',IE:'Ireland',IL:'Israel',IS:'Iceland',LT:'Lithuania',LV:'Latvia',RO:'Romania',IT:'Italy',LU:'Luxembourg',NL:'Netherlands',NO:'Norway',PL:'Poland',PT:'Portugal',SE:'Sweden',SI:'Slovenia',TR:'Türkiye',UK:'United Kingdom'};
 var cn=function(c){return N[c]||c},nf=function(n){return n.toLocaleString('en-US')},pl=function(n,w){return nf(n)+' '+w+(n===1?'':'s')};
 var L={};[['europe',D.pool],['centers',D.centers]].forEach(function(x){L[x[0]]=x[1].map(function(r){return{name:r[0],country:r[1],list:r[2],kind:r[3]}})});
-var U=L.europe,W={europe:['University','university','universities','European universities'],centers:['Research center','research center','research centers','European research centers']},w=W.europe;
+(function(){var by={},add=function(c,l){var m=by[c]=by[c]||{};l.forEach(function(g){m[g[0]]=g})};
+ L.europe.concat(L.centers).forEach(function(u){add(u.country,u.list)});D.other.forEach(function(x){add(x[0],x[1])});Object.keys(D.not_there).forEach(function(c){D.not_there[c].forEach(function(i){delete by[c][i]})});
+ L.countries=Object.keys(by).map(function(c){return{name:cn(c),country:c,list:Object.keys(by[c]).map(function(i){return by[c][i]}),pop:D.people[c]}})})();
+var U=L.europe,W={europe:['University','university','universities','European universities'],centers:['Research center','research center','research centers','European research centers'],countries:['Country','country','countries','Countries']},w=W.europe;
 var opt=function(sel,v,t){var o=document.createElement('option');o.value=v;o.textContent=t;$(sel).appendChild(o)};
-function setList(n){S.list=n;U=L[n];w=W[n];open={};picked=[];$('ql').textContent=$('h').textContent=w[0];var c=$('c').value;$('c').textContent='';opt('c','','All countries');
- Object.keys(U.reduce(function(o,r){o[r.country]=1;return o},{})).sort(function(a,b){return cn(a).localeCompare(cn(b))}).forEach(function(c){opt('c',c,cn(c))});$('c').value=c;if($('c').selectedIndex<0)$('c').value=''}
+function setList(n){S.list=n;S.n=0;['cl','fl'].forEach(function(i){$(i).hidden=n==='countries'});$('nq').hidden=n!=='countries';document.querySelector('.bar').className=n==='countries'?'bar two':'bar';U=L[n];w=W[n];open={};picked=[];$('ql').textContent=$('h').textContent=w[0];var c=$('c').value;$('c').textContent='';opt('c','','All countries');
+ Object.keys(U.reduce(function(o,r){o[r.country]=1;return o},{})).sort(function(a,b){return cn(a).localeCompare(cn(b))}).forEach(function(c){opt('c',c,cn(c))});$('c').value=n==='countries'?'':c;if($('c').selectedIndex<0)$('c').value=''}
 var picked=[];setList('europe');
 for(var y=D.first;y<=D.last;y++){opt('y0',y,y);opt('y1',y,y)}
 function cap(t){return t[0].toUpperCase()+t.slice(1)}
@@ -201,19 +209,22 @@ D.fields.forEach(function(x,i){var o=document.createElement('option');o.value=i;
  else{o.textContent=cap(x[1]);$('g'+x[0].split('-')[0]).appendChild(o)}});
 function mix(l){var c={};l.forEach(function(g){g[4].forEach(function(i){if(D.fields[i][0].indexOf('-')>0)c[i]=(c[i]||0)+1})});
  return Object.keys(c).sort(function(a,b){return c[b]-c[a]}).slice(0,6).map(function(i){return D.fields[i][1]+' '+c[i]}).join('; ')}
-function TOPN(){return S.list==='europe'?D.top_n:D.top_centers}
+function TOPN(){return S.list==='europe'?D.top_n:S.list==='centers'?D.top_centers:1e9}
+function pm(n,u){return n/u.pop*1e6}
+function f1(x){return x.toFixed(1)}
 function rank(rows){rows.forEach(function(r){var up=0,same=0;rows.forEach(function(x){if(x.val>r.val)up++;else if(x.val===r.val)same++});r.rank=up+1;r.tied=same>1});return rows}
 function types(l){return T.map(function(t,i){var n=l.filter(function(g){return g[2]===i}).length;return n?n+' '+t:''}).filter(Boolean).join(', ')}
 function view(){
  var v={},rows;
  {
-  rows=rank(U.map(function(u){var l=within(u.list);return{u:u,l:l,val:l.length}}).filter(function(r){return r.val>0}));
-  (S.list==='europe'?D.small:D.small_centers).forEach(function(w){var n=w.filter(function(x){return x[0]>=S.y0&&x[0]<=S.y1&&(S.f<0||x[1].indexOf(S.f)>=0)}).length;if(n)rows.forEach(function(r){if(r.val<n)r.rank++;else if(r.val===n)r.tied=true})});
+  rows=rank(U.map(function(u){var l=within(u.list);return{u:u,l:l,val:S.n?u.pop?+f1(pm(l.length,u)):-1:l.length}}).filter(function(r){return r.l.length&&r.val>=0}));
+  (S.list==='europe'?D.small:S.list==='centers'?D.small_centers:[]).forEach(function(w){var n=w.filter(function(x){return x[0]>=S.y0&&x[0]<=S.y1&&(S.f<0||x[1].indexOf(S.f)>=0)}).length;if(n)rows.forEach(function(r){if(r.val<n)r.rank++;else if(r.val===n)r.tied=true})});
   rows.forEach(function(r){r.top=r.rank<=TOPN()});
   var cc=$('c').value;rows=rows.filter(function(r){return cc?r.u.country===cc:r.top});
   rows.forEach(function(r){r.name=r.u.name;r.country=r.u.country;r.sub=r.u.kind?', '+r.u.kind+' organization':''});
-  v.title=w[3]+' by total ERC grants';
-  v.about=(cc||S.f>=0?'':'The top '+TOPN()+' in Europe and countries associated with the ERC. ');
+  if(S.list==='countries')rows.forEach(function(r){r.eu='';r.sub=', '+(S.n?pl(r.l.length,'grant'):r.u.pop?f1(pm(r.l.length,r.u))+' per million people':'')});
+  v.title=w[3]+(S.n?' by ERC grants per million people':' by total ERC grants');
+  v.about=(S.list==='countries'?'Universities, research centers, hospitals and companies together. ':cc||S.f>=0?'':'The top '+TOPN()+' in Europe and countries associated with the ERC. ');
   v.uk=S.y0>=2012&&S.y1>=2021&&(!cc||cc==='UK'||cc==='CH');
  }
  rows.sort(function(x,y){return y.val-x.val||x.name.localeCompare(y.name)});v.rows=rows;return v}
@@ -227,12 +238,17 @@ function detail(r){
  var ax=el('div','ax');ax.appendChild(el('span','',D.first));ax.appendChild(el('span','',D.last));td.appendChild(ax);
  td.appendChild(el('p','',pl(r.l.length,'grant')+': '+types(r.l)+'.'));
  var mx2=mix(r.l);if(mx2)td.appendChild(el('p','','Main fields: '+mx2+'.'));
+ if(S.list==='countries'){td.appendChild(places(r.u));return tr}
  var named=r.l.filter(function(g){return g[5]}),rest=r.l.filter(function(g){return !g[5]});
  function lst(a0){var ul=el('ul');a0.forEach(function(g){var li=el('li'),a=el('a','',g[5]||g[1]||g[0]);a.href='https://cordis.europa.eu/project/id/'+g[0];li.appendChild(a);li.appendChild(document.createTextNode(', '+T[g[2]]+' '+g[3]));ul.appendChild(li)});return ul}
  if(named.length)td.appendChild(lst(named));
  if(rest.length){var dt=el('details'),sm=el('summary','',pl(rest.length,named.length?'more grant':'grant')+' without a published name yet');dt.appendChild(sm);dt.appendChild(el('p','s','Shown by project name.'));dt.appendChild(lst(rest));td.appendChild(dt)}
  var cb=el('button','cmp',picked.indexOf(r.name)<0?'Compare':'Remove from comparison');cb.disabled=picked.length>2&&picked.indexOf(r.name)<0;if(cb.disabled)cb.textContent='Comparing three already';cb.onclick=function(){pick(r.name)};td.insertBefore(cb,td.firstChild);
  var fx=el('p','fix'),fa=el('a','','Send a correction');fa.href='https://github.com/pappasgj/erc-ranking/issues/new?template=correction.yml&title='+encodeURIComponent('Correction: '+r.name);fx.appendChild(document.createTextNode('Something wrong for '+r.name+'? '));fx.appendChild(fa);fx.appendChild(document.createTextNode('.'));td.appendChild(fx);return tr}
+function places(u){var d=el('div');[['europe','Universities'],['centers','Research centers']].forEach(function(x){
+  var l=L[x[0]].filter(function(h){return h.country===u.country}).map(function(h){return[h.name,within(h.list).length]}).filter(function(h){return h[1]}).sort(function(a,b){return b[1]-a[1]||a[0].localeCompare(b[0])});if(!l.length)return;
+  d.appendChild(el('p','',x[1]+' with the most grants:'));var ul=el('ul');l.slice(0,5).forEach(function(h){ul.appendChild(el('li','',h[0]+', '+nf(h[1])))});d.appendChild(ul);
+  if(l.length>5){var p=el('p'),b=el('a','','See all '+l.length+' '+W[x[0]][2]+' in '+(u.country==='UK'||u.country==='NL'?'the ':'')+u.name);b.href='#'+x[0]+'/'+u.country;p.appendChild(b);d.appendChild(p)}});return d}
 function pick(n){var i=picked.indexOf(n);if(i<0)picked.push(n);else picked.splice(i,1);draw();if(i<0)$('cmp').scrollIntoView({block:'nearest'})}
 function compare(){
  var box=$('cmp'),mx=1,us=picked.map(function(n){var u=U.filter(function(x){return x.name===n})[0],by={};u.list.filter(inField).forEach(function(g){by[g[3]]=(by[g[3]]||0)+1;mx=Math.max(mx,by[g[3]])});return{u:u,by:by,n:within(u.list).length}});
@@ -250,7 +266,7 @@ function draw(){
  var v=view(),eu=true,q=$('q').value.trim().toLowerCase(),c=$('c').value,max=v.rows.length?v.rows[0].val:1;
  var when=S.y0===S.y1?'from the '+S.y0+' calls':'from the '+S.y0+'–'+S.y1+' calls';
  $('title').textContent=v.title+(S.f<0?'':' in '+D.fields[S.f][1])+(S.y0===D.first&&S.y1===D.last?'':', '+(S.y0===S.y1?S.y0:S.y0+'–'+S.y1));
- var ab=$('about');ab.textContent='';ab.appendChild(el('strong','','Counts grants, not people: one person with two grants counts twice.'));if(S.f>=0)ab.appendChild(document.createTextNode(' Field labels are from CORDIS. A grant with several fields counts in each.'));ab.appendChild(document.createTextNode(' '+v.about+(v.uk?' UK and Swiss '+w[2]+' are undercounted in these years.':'')));
+ var ab=$('about');ab.textContent='';ab.appendChild(el('strong','','Counts grants, not people: one person with two grants counts twice.'));if(S.f>=0)ab.appendChild(document.createTextNode(' Field labels are from CORDIS. A grant with several fields counts in each.'));ab.appendChild(document.createTextNode(' '+v.about+(v.uk?(S.list==='countries'?' The UK and Switzerland are undercounted in these years.':' UK and Swiss '+w[2]+' are undercounted in these years.'):'')));
  $('f').value=S.f;
  $('y0').value=S.y0;$('y1').value=S.y1;
  var rows=v.rows;if(eu)rows=rows.filter(function(r){return(!c||r.country===c)&&(!q||(r.name+' '+cn(r.country)).toLowerCase().indexOf(q)>=0)});
@@ -263,19 +279,20 @@ function draw(){
   var u=cell('u'),t=el('button','t',r.name);t.type='button';t.setAttribute('aria-expanded',!!open[r.name]);u.appendChild(t);var pre=r.eu==null?cn(r.country):r.eu?'European rank '+r.eu:'',sb=el('span','s',pre+(pre&&r.sub?', ':''));sb.appendChild(el('span','',r.sub.slice(2)));u.appendChild(sb);
   t.onclick=function(){var o=open[r.name]=!open[r.name];t.setAttribute('aria-expanded',o);if(o)tr.after(detail(r));else tr.nextSibling.remove()};
   tr.style.setProperty('--w',r.val/max*100+'%');
-  cell('v on',r.l.length);b.appendChild(tr);
+  cell('v on',S.n?f1(r.val):nf(r.l.length));b.appendChild(tr);
   if(open[r.name])b.appendChild(detail(r))});
- $('none').hidden=rows.length>0;$('none').textContent='No '+w[1]+' matches.';press('[data-l]',function(x){return x.dataset.l===S.list});$('more').hidden=!eu||!!filt||rows.length<=cut.length&&!S.all;
+ $('vh').textContent=S.n?'Per million':'Grants';press('[data-n]',function(x){return +x.dataset.n===S.n});$('none').hidden=rows.length>0;$('none').textContent='No '+w[1]+' matches.';press('[data-l]',function(x){return x.dataset.l===S.list});$('more').hidden=!eu||!!filt||rows.length<=cut.length&&!S.all;
  $('count').textContent=$('title').textContent+'. '+rows.length+' '+(rows.length===1?w[1]:w[2])+'.';
  $('more').textContent=S.all?'Show the first 50':'Show all '+rows.length+' '+w[2];
  press('[data-y]',function(x){return S.y1===D.last&&S.y0===(x.dataset.y==='ten'?TEN:D.first)})}
-function hash(){var h=location.hash.slice(1).split('/'),m=(h[0]||'').match(/^(europe|centers)(-faculty)?$/);if(!m)return;
+function hash(){var h=location.hash.slice(1).split('/'),m=(h[0]||'').match(/^(europe|centers|countries)(-faculty)?$/);if(!m)return;
  setList(m[1]);S.y0=D.first;S.y1=D.last;S.f=-1;$('c').value='';
- h.slice(1).forEach(function(x){var y=x.match(/^(\d{4})-(\d{4})$/);if(x==='ten')S.y0=TEN;else if(/^f[\d-]+$/.test(x))D.fields.forEach(function(z,i){if('f'+z[0]===x)S.f=i});else if(y&&+y[1]>=D.first&&+y[2]<=D.last&&+y[1]<=+y[2]){S.y0=+y[1];S.y1=+y[2]}else if(U.some(function(u){return u.country===x}))$('c').value=x})}
+ h.slice(1).forEach(function(x){var y=x.match(/^(\d{4})-(\d{4})$/);if(x==='ten')S.y0=TEN;else if(x==='per-million'&&S.list==='countries')S.n=1;else if(/^f[\d-]+$/.test(x))D.fields.forEach(function(z,i){if('f'+z[0]===x)S.f=i});else if(y&&+y[1]>=D.first&&+y[2]<=D.last&&+y[1]<=+y[2]){S.y0=+y[1];S.y1=+y[2]}else if(U.some(function(u){return u.country===x}))$('c').value=x})}
 function go(){S.all=false;open={};var c=$('c').value,y=S.y1===D.last&&S.y0===D.first?'':S.y1===D.last&&S.y0===TEN?'/ten':'/'+S.y0+'-'+S.y1;
- try{history.replaceState(null,'','#'+S.list+(S.f<0?'':'/f'+D.fields[S.f][0])+y+(c?'/'+c:''))}catch(e){}draw()}
+ try{history.replaceState(null,'','#'+S.list+(S.f<0?'':'/f'+D.fields[S.f][0])+y+(S.n?'/per-million':'')+(c?'/'+c:''))}catch(e){}draw()}
 document.querySelector('[data-y=ten]').textContent='Past ten years ('+TEN+'–'+D.last+')';
 document.querySelectorAll('[data-l]').forEach(function(x){x.onclick=function(){if(x.dataset.l!==S.list){setList(x.dataset.l);$('q').value='';go()}}});
+document.querySelectorAll('[data-n]').forEach(function(x){x.onclick=function(){S.n=+x.dataset.n;go()}});
 document.querySelectorAll('[data-y]').forEach(function(x){x.onclick=function(){S.y0=x.dataset.y==='ten'?TEN:D.first;S.y1=D.last;go()}});
 $('y0').onchange=function(){S.y0=+this.value;if(S.y1<S.y0)S.y1=S.y0;go()};$('y1').onchange=function(){S.y1=+this.value;if(S.y0>S.y1)S.y0=S.y1;go()};
 $('q').oninput=draw;$('c').onchange=go;$('f').onchange=function(){S.f=+this.value;go()};$('more').onclick=function(){S.all=!S.all;draw()};

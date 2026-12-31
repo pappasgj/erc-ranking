@@ -27,6 +27,9 @@ def main():
     slim["small"], slim["small_centers"] = rest(d["small"]), rest(d["small_centers"])
     row = lambda r: [r["name"], r["country"], [g[:4] + [code(g[4])] + ([g[5]] if g[5] else []) for g in r["list"]], r["kind"]]
     slim["pool"], slim["centers"] = [row(r) for r in d["pool"]], [row(r) for r in d["centers"]]
+    slim["people"] = {r["country"]: r["population"] for r in d["nations"]}
+    slim["not_there"] = d["not_there"]
+    slim["other"] = [[c, [g[:4] + [code(g[4])] for g in l]] for c, l in d["other_grants"]]
     html = html.replace("__DATA__", json.dumps(slim, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c"))
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(html)
     print("built index.html")

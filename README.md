@@ -1,6 +1,6 @@
 # ERC ranking
 
-Universities and research centers ranked by European Research Council grants: the top 300 universities and the top 100 research centers in Europe and countries associated with the ERC, with national rankings. The method is described on the page itself.
+Universities and research centers ranked by European Research Council grants: the top 300 universities and the top 100 research centers in Europe and countries associated with the ERC, with national rankings, and countries by total grants and grants per million people. The method is described on the page itself.
 
 GitHub Pages serves the site from the root of `main`.
 
@@ -28,6 +28,7 @@ A grant counts only for its official host in CORDIS.
 | `config/awardees.csv` | Winners' names by CORDIS project number |
 | `.github/ISSUE_TEMPLATE/correction.yml` | The correction form |
 | `config/centers.json` | Research centers: name, country and kind (national or international organization) by CORDIS organisation number |
+| `config/population.json` | Population by country (Eurostat; national statistics offices for the UK and Israel), for grants per million people |
 | `config/universities.json` | Universities: names and countries by CORDIS organisation number |
 | `config/not_universities.json` | Hosts left out of both rankings, such as hospitals and companies |
 | `config/merged_records.json` | Records of the same institution that are added together |
