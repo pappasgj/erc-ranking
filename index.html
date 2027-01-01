@@ -200,7 +200,7 @@ var L={};[['europe',D.pool],['centers',D.centers]].forEach(function(x){L[x[0]]=x
  L.countries=Object.keys(by).map(function(c){return{name:cn(c),country:c,list:Object.keys(by[c]).map(function(i){return by[c][i]}),pop:D.people[c]}})})();
 var U=L.europe,W={europe:['University','university','universities','European universities'],centers:['Research center','research center','research centers','European research centers'],countries:['Country','country','countries','Countries']},w=W.europe;
 var opt=function(sel,v,t){var o=document.createElement('option');o.value=v;o.textContent=t;$(sel).appendChild(o)};
-function setList(n){S.list=n;S.n=0;['cl','fl'].forEach(function(i){$(i).hidden=n==='countries'});$('nq').hidden=n!=='countries';document.querySelector('.bar').className=n==='countries'?'bar two':'bar';U=L[n];w=W[n];open={};picked=[];$('ql').textContent=$('h').textContent=w[0];var c=$('c').value;$('c').textContent='';opt('c','','All countries');
+function setList(n){S.list=n;S.n=0;S.t=-1;['cl','fl'].forEach(function(i){$(i).hidden=n==='countries'});$('nq').hidden=n!=='countries';document.querySelector('.bar').className=n==='countries'?'bar two':'bar';U=L[n];w=W[n];open={};picked=[];$('ql').textContent=$('h').textContent=w[0];var c=$('c').value;$('c').textContent='';opt('c','','All countries');
  Object.keys(U.reduce(function(o,r){o[r.country]=1;return o},{})).sort(function(a,b){return cn(a).localeCompare(cn(b))}).forEach(function(c){opt('c',c,cn(c))});$('c').value=n==='countries'?'':c;if($('c').selectedIndex<0)$('c').value=''}
 var picked=[];setList('europe');
 for(var y=D.first;y<=D.last;y++){opt('y0',y,y);opt('y1',y,y)}
