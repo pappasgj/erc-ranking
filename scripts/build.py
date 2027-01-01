@@ -23,7 +23,7 @@ def main():
     order = sorted(names, key=lambda k: (names[k.split("-")[0]], "-" in k, names[k]))
     slim["fields"] = [[k, names[k]] for k in order]
     code = lambda ks: [order.index(k) for k in ks]
-    rest = lambda l: [[[y, code(ks)] for y, ks in w] for w in l]
+    rest = lambda l: [[[x[0], code(x[1])] + list(x[2:]) for x in w] for w in l]
     slim["small"], slim["small_centers"] = rest(d["small"]), rest(d["small_centers"])
     row = lambda r: [r["name"], r["country"], [g[:4] + [code(g[4])] + ([g[5]] if g[5] else []) for g in r["list"]], r["kind"]]
     slim["pool"], slim["centers"] = [row(r) for r in d["pool"]], [row(r) for r in d["centers"]]

@@ -121,6 +121,7 @@ footer p{margin:0 0 6px}
 </div>
 <div class="under">
 <div class="quick" id="nq" role="group" aria-label="Rank by" hidden><button data-n="0">Total grants</button><button data-n="1">Grants per million people</button></div>
+<div class="quick" role="group" aria-label="Grant type"><button data-t="-1">All grants</button><button data-t="0">Starting</button><button data-t="1">Consolidator</button><button data-t="2">Advanced</button><button data-t="3">Synergy</button></div>
 <div class="quick" role="group" aria-label="Years"><button data-y="all">Since 2007</button><button data-y="ten">Past ten years</button></div>
 </div>
 <p class="note" id="about"></p>
@@ -140,6 +141,7 @@ footer p{margin:0 0 6px}
 <div>
 <ul>
 <li><strong>Included:</strong> Starting, Consolidator, Advanced and Synergy grants since the 2007 call, 16,841 in all. Proof of Concept grants are left out.</li>
+<li><strong>By grant type:</strong> the buttons All grants, Starting, Consolidator, Advanced and Synergy rank by one type of grant at a time. Starting and Consolidator grants go to researchers 2–12 years after their PhD, Advanced grants to established research leaders; ranks by type show where early-career and senior researchers choose to work.</li>
 <li><strong>Grants, not people:</strong> if one person wins a Starting and later an Advanced grant, that is two grants.</li>
 <li><strong>Countries:</strong> a grant counts for every country with a host, once per country. The country is the one CORDIS records, so the grants Central European University won in Budapest count for Hungary. Hospitals and companies are included here. Grants per million people use the population today: Eurostat for January 2025, the Office for National Statistics for the UK and the Central Bureau of Statistics for Israel. Small countries can move a lot with a few grants. Ukraine has no current figure.</li>
 <li><strong>Universities and research centers</strong> are ranked separately. They differ in size and role, and some research centers are national organizations with institutes across a country.</li>
@@ -188,7 +190,7 @@ footer p{margin:0 0 6px}
 <script>
 (function(){
 var D=JSON.parse(document.getElementById('data').textContent),$=function(i){return document.getElementById(i)};
-var TEN=D.last-10,S={list:'europe',all:false,y0:D.first,y1:D.last,f:-1},open={};
+var TEN=D.last-10,S={list:'europe',all:false,y0:D.first,y1:D.last,f:-1,t:-1},open={};
 var T=['Starting','Consolidator','Advanced','Synergy'];
 var N={AT:'Austria',BG:'Bulgaria',MT:'Malta',RS:'Serbia',SK:'Slovakia',UA:'Ukraine',BE:'Belgium',CH:'Switzerland',CY:'Cyprus',CZ:'Czechia',DE:'Germany',DK:'Denmark',EE:'Estonia',ES:'Spain',FI:'Finland',FR:'France',HR:'Croatia',GR:'Greece',HU:'Hungary',IE:'Ireland',IL:'Israel',IS:'Iceland',LT:'Lithuania',LV:'Latvia',RO:'Romania',IT:'Italy',LU:'Luxembourg',NL:'Netherlands',NO:'Norway',PL:'Poland',PT:'Portugal',SE:'Sweden',SI:'Slovenia',TR:'Türkiye',UK:'United Kingdom'};
 var cn=function(c){return N[c]||c},nf=function(n){return n.toLocaleString('en-US')},pl=function(n,w){return nf(n)+' '+w+(n===1?'':'s')};
@@ -203,7 +205,7 @@ function setList(n){S.list=n;S.n=0;['cl','fl'].forEach(function(i){$(i).hidden=n
 var picked=[];setList('europe');
 for(var y=D.first;y<=D.last;y++){opt('y0',y,y);opt('y1',y,y)}
 function cap(t){return t[0].toUpperCase()+t.slice(1)}
-function inField(g){return S.f<0||g[4].indexOf(S.f)>=0}
+function inField(g){return(S.f<0||g[4].indexOf(S.f)>=0)&&(S.t<0||g[2]===S.t)}
 function within(l){return l.filter(function(g){return g[3]>=S.y0&&g[3]<=S.y1&&inField(g)})}
 opt('f',-1,'All fields');
 D.fields.forEach(function(x,i){var o=document.createElement('option');o.value=i;
@@ -220,12 +222,12 @@ function view(){
  var v={},rows;
  {
   rows=rank(U.map(function(u){var l=within(u.list);return{u:u,l:l,val:S.n?u.pop?+f1(pm(l.length,u)):-1:l.length}}).filter(function(r){return r.l.length&&r.val>=0}));
-  (S.list==='europe'?D.small:S.list==='centers'?D.small_centers:[]).forEach(function(w){var n=w.filter(function(x){return x[0]>=S.y0&&x[0]<=S.y1&&(S.f<0||x[1].indexOf(S.f)>=0)}).length;if(n)rows.forEach(function(r){if(r.val<n)r.rank++;else if(r.val===n)r.tied=true})});
+  (S.list==='europe'?D.small:S.list==='centers'?D.small_centers:[]).forEach(function(w){var n=w.filter(function(x){return x[0]>=S.y0&&x[0]<=S.y1&&(S.f<0||x[1].indexOf(S.f)>=0)&&(S.t<0||x[2]===S.t)}).length;if(n)rows.forEach(function(r){if(r.val<n)r.rank++;else if(r.val===n)r.tied=true})});
   rows.forEach(function(r){r.top=r.rank<=TOPN()});
   var cc=$('c').value;rows=rows.filter(function(r){return cc?r.u.country===cc:r.top});
   rows.forEach(function(r){r.name=r.u.name;r.country=r.u.country;r.sub=r.u.kind?', '+r.u.kind+' organization':''});
   if(S.list==='countries')rows.forEach(function(r){r.eu='';r.sub=', '+(S.n?pl(r.l.length,'grant'):r.u.pop?f1(pm(r.l.length,r.u))+' per million people':'')});
-  v.title=w[3]+(S.n?' by ERC grants per million people':' by total ERC grants');
+  var gt=S.t<0?'ERC grants':'ERC '+T[S.t]+' Grants';v.title=w[3]+(S.n?' by '+gt+' per million people':' by total '+gt);
   v.about=(S.list==='countries'?'Universities, research centers, hospitals and companies together. ':cc||S.f>=0?'':'The top '+TOPN()+' in Europe and countries associated with the ERC. ');
   v.uk=S.y0>=2012&&S.y1>=2021&&(!cc||cc==='UK'||cc==='CH');
  }
@@ -283,18 +285,19 @@ function draw(){
   tr.style.setProperty('--w',r.val/max*100+'%');
   cell('v on',S.n?f1(r.val):nf(r.l.length));b.appendChild(tr);
   if(open[r.name])b.appendChild(detail(r))});
- $('vh').textContent=S.n?'Per million':'Grants';press('[data-n]',function(x){return +x.dataset.n===S.n});$('none').hidden=rows.length>0;$('none').textContent='No '+w[1]+' matches.';press('[data-l]',function(x){return x.dataset.l===S.list});$('more').hidden=!eu||!!filt||rows.length<=cut.length&&!S.all;
+ $('vh').textContent=S.n?'Per million':'Grants';press('[data-n]',function(x){return +x.dataset.n===S.n});press('[data-t]',function(x){return +x.dataset.t===S.t});$('none').hidden=rows.length>0;$('none').textContent='No '+w[1]+' matches.';press('[data-l]',function(x){return x.dataset.l===S.list});$('more').hidden=!eu||!!filt||rows.length<=cut.length&&!S.all;
  $('count').textContent=$('title').textContent+'. '+rows.length+' '+(rows.length===1?w[1]:w[2])+'.';
  $('more').textContent=S.all?'Show the first 50':'Show all '+rows.length+' '+w[2];
  press('[data-y]',function(x){return S.y1===D.last&&S.y0===(x.dataset.y==='ten'?TEN:D.first)})}
 function hash(){var h=location.hash.slice(1).split('/'),m=(h[0]||'').match(/^(europe|centers|countries)(-faculty)?$/);if(!m)return;
- setList(m[1]);S.y0=D.first;S.y1=D.last;S.f=-1;$('c').value='';
- h.slice(1).forEach(function(x){var y=x.match(/^(\d{4})-(\d{4})$/);if(x==='ten')S.y0=TEN;else if(x==='per-million'&&S.list==='countries')S.n=1;else if(/^f[\d-]+$/.test(x))D.fields.forEach(function(z,i){if('f'+z[0]===x)S.f=i});else if(y&&+y[1]>=D.first&&+y[2]<=D.last&&+y[1]<=+y[2]){S.y0=+y[1];S.y1=+y[2]}else if(U.some(function(u){return u.country===x}))$('c').value=x})}
+ setList(m[1]);S.y0=D.first;S.y1=D.last;S.f=-1;S.t=-1;$('c').value='';
+ h.slice(1).forEach(function(x){var y=x.match(/^(\d{4})-(\d{4})$/);if(x==='ten')S.y0=TEN;else if(T.some(function(t,i){if(t.toLowerCase()===x){S.t=i;return true}}));else if(x==='per-million'&&S.list==='countries')S.n=1;else if(/^f[\d-]+$/.test(x))D.fields.forEach(function(z,i){if('f'+z[0]===x)S.f=i});else if(y&&+y[1]>=D.first&&+y[2]<=D.last&&+y[1]<=+y[2]){S.y0=+y[1];S.y1=+y[2]}else if(U.some(function(u){return u.country===x}))$('c').value=x})}
 function go(){S.all=false;open={};var c=$('c').value,y=S.y1===D.last&&S.y0===D.first?'':S.y1===D.last&&S.y0===TEN?'/ten':'/'+S.y0+'-'+S.y1;
- try{history.replaceState(null,'','#'+S.list+(S.f<0?'':'/f'+D.fields[S.f][0])+y+(S.n?'/per-million':'')+(c?'/'+c:''))}catch(e){}draw()}
+ try{history.replaceState(null,'','#'+S.list+(S.t<0?'':'/'+T[S.t].toLowerCase())+(S.f<0?'':'/f'+D.fields[S.f][0])+y+(S.n?'/per-million':'')+(c?'/'+c:''))}catch(e){}draw()}
 document.querySelector('[data-y=ten]').textContent='Past ten years ('+TEN+'–'+D.last+')';
 document.querySelectorAll('[data-l]').forEach(function(x){x.onclick=function(){if(x.dataset.l!==S.list){setList(x.dataset.l);$('q').value='';go()}}});
 document.querySelectorAll('[data-n]').forEach(function(x){x.onclick=function(){S.n=+x.dataset.n;go()}});
+document.querySelectorAll('[data-t]').forEach(function(x){x.onclick=function(){S.t=+x.dataset.t;go()}});
 document.querySelectorAll('[data-y]').forEach(function(x){x.onclick=function(){S.y0=x.dataset.y==='ten'?TEN:D.first;S.y1=D.last;go()}});
 $('y0').onchange=function(){S.y0=+this.value;if(S.y1<S.y0)S.y1=S.y0;go()};$('y1').onchange=function(){S.y1=+this.value;if(S.y0>S.y1)S.y0=S.y1;go()};
 $('q').oninput=draw;$('c').onchange=go;$('f').onchange=function(){S.f=+this.value;go()};$('more').onclick=function(){S.all=!S.all;draw()};

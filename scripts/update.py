@@ -194,7 +194,7 @@ def main():
         rank(rows, "total")
         rank(rows, "recent")
         pool = [r for r in rows if r["total"] >= floor]
-        return pool, [[[x[3], x[4]] for x in r["list"]] for r in rows if r not in pool]
+        return pool, [[[x[3], x[4], x[2]] for x in r["list"]] for r in rows if r not in pool]
 
     open_hosts = [p for p in held if p not in skip and land.get(p) not in OUTSIDE]
     pool, small = ranking([p for p in open_hosts if p in unis or act.get(p) == "HES" and p not in centers], unis, POOL)
